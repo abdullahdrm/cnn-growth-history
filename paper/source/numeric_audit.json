@@ -1,0 +1,2962 @@
+[
+  {
+    "claim": "Table2 CLEAN.accuracy PROGRESSIVE_P5 mean",
+    "source": "evaluations[*].CLEAN.accuracy; five-seed mean",
+    "value": 0.71494,
+    "paper_value": "0.7149",
+    "absolute_difference": 4.0000000000040004e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 CLEAN.accuracy PROGRESSIVE_P5 SD",
+    "source": "evaluations[*].CLEAN.accuracy; sample SD",
+    "value": 0.0020839865642560966,
+    "paper_value": "0.0021",
+    "absolute_difference": 1.601343574390325e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 CLEAN.accuracy ONE_SHOT_P5 mean",
+    "source": "evaluations[*].CLEAN.accuracy; five-seed mean",
+    "value": 0.71442,
+    "paper_value": "0.7144",
+    "absolute_difference": 2.0000000000020002e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 CLEAN.accuracy ONE_SHOT_P5 SD",
+    "source": "evaluations[*].CLEAN.accuracy; sample SD",
+    "value": 0.0011077003204838524,
+    "paper_value": "0.0011",
+    "absolute_difference": 7.700320483852371e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 CLEAN.accuracy delta",
+    "source": "paired evaluations.CLEAN.accuracy",
+    "value": 0.0005199999999999649,
+    "paper_value": "0.0005",
+    "absolute_difference": 1.9999999999964924e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI CLEAN.accuracy low",
+    "source": "paired t95 df4 CLEAN.accuracy",
+    "value": -0.0024592174546169917,
+    "paper_value": "-0.0025",
+    "absolute_difference": 4.0782545383008344e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI CLEAN.accuracy high",
+    "source": "paired t95 df4 CLEAN.accuracy",
+    "value": 0.0034992174546169216,
+    "paper_value": "0.0035",
+    "absolute_difference": 7.825453830784951e-07,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 CLEAN.cross_entropy PROGRESSIVE_P5 mean",
+    "source": "evaluations[*].CLEAN.cross_entropy; five-seed mean",
+    "value": 1.2269314347856208,
+    "paper_value": "1.2269",
+    "absolute_difference": 3.1434785620731986e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 CLEAN.cross_entropy PROGRESSIVE_P5 SD",
+    "source": "evaluations[*].CLEAN.cross_entropy; sample SD",
+    "value": 0.010119771239881508,
+    "paper_value": "0.0101",
+    "absolute_difference": 1.977123988150878e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 CLEAN.cross_entropy ONE_SHOT_P5 mean",
+    "source": "evaluations[*].CLEAN.cross_entropy; five-seed mean",
+    "value": 1.2088767830583156,
+    "paper_value": "1.2089",
+    "absolute_difference": 2.3216941684500725e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 CLEAN.cross_entropy ONE_SHOT_P5 SD",
+    "source": "evaluations[*].CLEAN.cross_entropy; sample SD",
+    "value": 0.009495940081218882,
+    "paper_value": "0.0095",
+    "absolute_difference": 4.0599187811178605e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 CLEAN.cross_entropy delta",
+    "source": "paired evaluations.CLEAN.cross_entropy",
+    "value": 0.018054651727305294,
+    "paper_value": "0.0181",
+    "absolute_difference": 4.53482726947077e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI CLEAN.cross_entropy low",
+    "source": "paired t95 df4 CLEAN.cross_entropy",
+    "value": 0.0017171206537171142,
+    "paper_value": "0.0017",
+    "absolute_difference": 1.712065371711432e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI CLEAN.cross_entropy high",
+    "source": "paired t95 df4 CLEAN.cross_entropy",
+    "value": 0.03439218280089347,
+    "paper_value": "0.0344",
+    "absolute_difference": 7.817199106530115e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 ALIGNED.accuracy PROGRESSIVE_P5 mean",
+    "source": "evaluations[*].ALIGNED.accuracy; five-seed mean",
+    "value": 0.8214599999999999,
+    "paper_value": "0.8215",
+    "absolute_difference": 4.0000000000151026e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 ALIGNED.accuracy PROGRESSIVE_P5 SD",
+    "source": "evaluations[*].ALIGNED.accuracy; sample SD",
+    "value": 0.003562723677188567,
+    "paper_value": "0.0036",
+    "absolute_difference": 3.7276322811433116e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 ALIGNED.accuracy ONE_SHOT_P5 mean",
+    "source": "evaluations[*].ALIGNED.accuracy; five-seed mean",
+    "value": 0.8234999999999999,
+    "paper_value": "0.8235",
+    "absolute_difference": 1.1102230246251565e-16,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 ALIGNED.accuracy ONE_SHOT_P5 SD",
+    "source": "evaluations[*].ALIGNED.accuracy; sample SD",
+    "value": 0.0024899799195977463,
+    "paper_value": "0.0025",
+    "absolute_difference": 1.0020080402253773e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 ALIGNED.accuracy delta",
+    "source": "paired evaluations.ALIGNED.accuracy",
+    "value": -0.0020399999999999975,
+    "paper_value": "-0.0020",
+    "absolute_difference": 3.99999999999975e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI ALIGNED.accuracy low",
+    "source": "paired t95 df4 ALIGNED.accuracy",
+    "value": -0.006820487019936933,
+    "paper_value": "-0.0068",
+    "absolute_difference": 2.0487019936933637e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI ALIGNED.accuracy high",
+    "source": "paired t95 df4 ALIGNED.accuracy",
+    "value": 0.002740487019936938,
+    "paper_value": "0.0027",
+    "absolute_difference": 4.0487019936938026e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 ALIGNED.cross_entropy PROGRESSIVE_P5 mean",
+    "source": "evaluations[*].ALIGNED.cross_entropy; five-seed mean",
+    "value": 0.7232698023361747,
+    "paper_value": "0.7233",
+    "absolute_difference": 3.019766382539313e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 ALIGNED.cross_entropy PROGRESSIVE_P5 SD",
+    "source": "evaluations[*].ALIGNED.cross_entropy; sample SD",
+    "value": 0.008202442744819884,
+    "paper_value": "0.0082",
+    "absolute_difference": 2.442744819882922e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 ALIGNED.cross_entropy ONE_SHOT_P5 mean",
+    "source": "evaluations[*].ALIGNED.cross_entropy; five-seed mean",
+    "value": 0.7098052468089383,
+    "paper_value": "0.7098",
+    "absolute_difference": 5.246808938319525e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 ALIGNED.cross_entropy ONE_SHOT_P5 SD",
+    "source": "evaluations[*].ALIGNED.cross_entropy; sample SD",
+    "value": 0.011749843144086374,
+    "paper_value": "0.0117",
+    "absolute_difference": 4.9843144086373845e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 ALIGNED.cross_entropy delta",
+    "source": "paired evaluations.ALIGNED.cross_entropy",
+    "value": 0.013464555527236332,
+    "paper_value": "0.0135",
+    "absolute_difference": 3.544447276366755e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI ALIGNED.cross_entropy low",
+    "source": "paired t95 df4 ALIGNED.cross_entropy",
+    "value": -0.0028967795989859133,
+    "paper_value": "-0.0029",
+    "absolute_difference": 3.2204010140864797e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI ALIGNED.cross_entropy high",
+    "source": "paired t95 df4 ALIGNED.cross_entropy",
+    "value": 0.02982589065345858,
+    "paper_value": "0.0298",
+    "absolute_difference": 2.589065345857955e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 INDEPENDENT.accuracy PROGRESSIVE_P5 mean",
+    "source": "evaluations[*].INDEPENDENT.accuracy; five-seed mean",
+    "value": 0.69854,
+    "paper_value": "0.6985",
+    "absolute_difference": 4.0000000000040004e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 INDEPENDENT.accuracy PROGRESSIVE_P5 SD",
+    "source": "evaluations[*].INDEPENDENT.accuracy; sample SD",
+    "value": 0.0019641792178922792,
+    "paper_value": "0.0020",
+    "absolute_difference": 3.582078210772081e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 INDEPENDENT.accuracy ONE_SHOT_P5 mean",
+    "source": "evaluations[*].INDEPENDENT.accuracy; five-seed mean",
+    "value": 0.69924,
+    "paper_value": "0.6992",
+    "absolute_difference": 3.999999999992898e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 INDEPENDENT.accuracy ONE_SHOT_P5 SD",
+    "source": "evaluations[*].INDEPENDENT.accuracy; sample SD",
+    "value": 0.00201940585321528,
+    "paper_value": "0.0020",
+    "absolute_difference": 1.9405853215279795e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 INDEPENDENT.accuracy delta",
+    "source": "paired evaluations.INDEPENDENT.accuracy",
+    "value": -0.0006999999999999674,
+    "paper_value": "-0.0007",
+    "absolute_difference": 3.2634485391813683e-17,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI INDEPENDENT.accuracy low",
+    "source": "paired t95 df4 INDEPENDENT.accuracy",
+    "value": -0.004413592632246322,
+    "paper_value": "-0.0044",
+    "absolute_difference": 1.3592632246321908e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI INDEPENDENT.accuracy high",
+    "source": "paired t95 df4 INDEPENDENT.accuracy",
+    "value": 0.003013592632246387,
+    "paper_value": "0.0030",
+    "absolute_difference": 1.359263224638696e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 INDEPENDENT.cross_entropy PROGRESSIVE_P5 mean",
+    "source": "evaluations[*].INDEPENDENT.cross_entropy; five-seed mean",
+    "value": 1.3049051331345398,
+    "paper_value": "1.3049",
+    "absolute_difference": 5.133134539869744e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 INDEPENDENT.cross_entropy PROGRESSIVE_P5 SD",
+    "source": "evaluations[*].INDEPENDENT.cross_entropy; sample SD",
+    "value": 0.005590560934028629,
+    "paper_value": "0.0056",
+    "absolute_difference": 9.439065971370703e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 INDEPENDENT.cross_entropy ONE_SHOT_P5 mean",
+    "source": "evaluations[*].INDEPENDENT.cross_entropy; five-seed mean",
+    "value": 1.2830277796326846,
+    "paper_value": "1.2830",
+    "absolute_difference": 2.777963268463246e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 INDEPENDENT.cross_entropy ONE_SHOT_P5 SD",
+    "source": "evaluations[*].INDEPENDENT.cross_entropy; sample SD",
+    "value": 0.005141735031263171,
+    "paper_value": "0.0051",
+    "absolute_difference": 4.1735031263170214e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 INDEPENDENT.cross_entropy delta",
+    "source": "paired evaluations.INDEPENDENT.cross_entropy",
+    "value": 0.021877353501855268,
+    "paper_value": "0.0219",
+    "absolute_difference": 2.2646498144731492e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI INDEPENDENT.cross_entropy low",
+    "source": "paired t95 df4 INDEPENDENT.cross_entropy",
+    "value": 0.014184826834728263,
+    "paper_value": "0.0142",
+    "absolute_difference": 1.5173165271737538e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI INDEPENDENT.cross_entropy high",
+    "source": "paired t95 df4 INDEPENDENT.cross_entropy",
+    "value": 0.029569880168982272,
+    "paper_value": "0.0296",
+    "absolute_difference": 3.0119831017728915e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 WRONG.accuracy PROGRESSIVE_P5 mean",
+    "source": "evaluations[*].WRONG.accuracy; five-seed mean",
+    "value": 0.67564,
+    "paper_value": "0.6756",
+    "absolute_difference": 4.0000000000040004e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 WRONG.accuracy PROGRESSIVE_P5 SD",
+    "source": "evaluations[*].WRONG.accuracy; sample SD",
+    "value": 0.0024223955085823927,
+    "paper_value": "0.0024",
+    "absolute_difference": 2.239550858239292e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 WRONG.accuracy ONE_SHOT_P5 mean",
+    "source": "evaluations[*].WRONG.accuracy; five-seed mean",
+    "value": 0.6786000000000001,
+    "paper_value": "0.6786",
+    "absolute_difference": 1.1102230246251565e-16,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 WRONG.accuracy ONE_SHOT_P5 SD",
+    "source": "evaluations[*].WRONG.accuracy; sample SD",
+    "value": 0.002691653766738964,
+    "paper_value": "0.0027",
+    "absolute_difference": 8.346233261036142e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 WRONG.accuracy delta",
+    "source": "paired evaluations.WRONG.accuracy",
+    "value": -0.002960000000000007,
+    "paper_value": "-0.0030",
+    "absolute_difference": 3.9999999999993166e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI WRONG.accuracy low",
+    "source": "paired t95 df4 WRONG.accuracy",
+    "value": -0.007886606060308273,
+    "paper_value": "-0.0079",
+    "absolute_difference": 1.3393939691727641e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI WRONG.accuracy high",
+    "source": "paired t95 df4 WRONG.accuracy",
+    "value": 0.0019666060603082593,
+    "paper_value": "0.0020",
+    "absolute_difference": 3.3393939691740704e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 WRONG.cross_entropy PROGRESSIVE_P5 mean",
+    "source": "evaluations[*].WRONG.cross_entropy; five-seed mean",
+    "value": 1.4168724042413872,
+    "paper_value": "1.4169",
+    "absolute_difference": 2.75957586128861e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 WRONG.cross_entropy PROGRESSIVE_P5 SD",
+    "source": "evaluations[*].WRONG.cross_entropy; sample SD",
+    "value": 0.01057805843346512,
+    "paper_value": "0.0106",
+    "absolute_difference": 2.1941566534880788e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 WRONG.cross_entropy ONE_SHOT_P5 mean",
+    "source": "evaluations[*].WRONG.cross_entropy; five-seed mean",
+    "value": 1.3967351537402926,
+    "paper_value": "1.3967",
+    "absolute_difference": 3.5153740292503954e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 WRONG.cross_entropy ONE_SHOT_P5 SD",
+    "source": "evaluations[*].WRONG.cross_entropy; sample SD",
+    "value": 0.009062052874547862,
+    "paper_value": "0.0091",
+    "absolute_difference": 3.794712545213824e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 WRONG.cross_entropy delta",
+    "source": "paired evaluations.WRONG.cross_entropy",
+    "value": 0.02013725050109443,
+    "paper_value": "0.0201",
+    "absolute_difference": 3.725050109442893e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI WRONG.cross_entropy low",
+    "source": "paired t95 df4 WRONG.cross_entropy",
+    "value": 0.006404772898752249,
+    "paper_value": "0.0064",
+    "absolute_difference": 4.772898752248948e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI WRONG.cross_entropy high",
+    "source": "paired t95 df4 WRONG.cross_entropy",
+    "value": 0.03386972810343661,
+    "paper_value": "0.0339",
+    "absolute_difference": 3.0271896563391354e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 S_true PROGRESSIVE_P5 mean",
+    "source": "evaluations[*].S_true; five-seed mean",
+    "value": 0.1626386897905207,
+    "paper_value": "0.1626",
+    "absolute_difference": 3.8689790520712863e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 S_true PROGRESSIVE_P5 SD",
+    "source": "evaluations[*].S_true; sample SD",
+    "value": 0.0027539348739297194,
+    "paper_value": "0.0028",
+    "absolute_difference": 4.60651260702806e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 S_true ONE_SHOT_P5 mean",
+    "source": "evaluations[*].S_true; five-seed mean",
+    "value": 0.1619191612703779,
+    "paper_value": "0.1619",
+    "absolute_difference": 1.916127037790427e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 S_true ONE_SHOT_P5 SD",
+    "source": "evaluations[*].S_true; sample SD",
+    "value": 0.0034917487184093618,
+    "paper_value": "0.0035",
+    "absolute_difference": 8.251281590638312e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 S_true delta",
+    "source": "paired evaluations.S_true",
+    "value": 0.0007195285201428425,
+    "paper_value": "0.0007",
+    "absolute_difference": 1.9528520142842527e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI S_true low",
+    "source": "paired t95 df4 S_true",
+    "value": -0.0045256884986134595,
+    "paper_value": "-0.0045",
+    "absolute_difference": 2.5688498613459822e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI S_true high",
+    "source": "paired t95 df4 S_true",
+    "value": 0.0059647455388991445,
+    "paper_value": "0.0060",
+    "absolute_difference": 3.52544611008556e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 G_wrong PROGRESSIVE_P5 mean",
+    "source": "evaluations[*].G_wrong; five-seed mean",
+    "value": 0.14582,
+    "paper_value": "0.1458",
+    "absolute_difference": 1.9999999999992246e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 G_wrong PROGRESSIVE_P5 SD",
+    "source": "evaluations[*].G_wrong; sample SD",
+    "value": 0.002384743172754671,
+    "paper_value": "0.0024",
+    "absolute_difference": 1.5256827245328612e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 G_wrong ONE_SHOT_P5 mean",
+    "source": "evaluations[*].G_wrong; five-seed mean",
+    "value": 0.14489999999999997,
+    "paper_value": "0.1449",
+    "absolute_difference": 2.7755575615628914e-17,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 G_wrong ONE_SHOT_P5 SD",
+    "source": "evaluations[*].G_wrong; sample SD",
+    "value": 0.004008116764766192,
+    "paper_value": "0.0040",
+    "absolute_difference": 8.116764766192067e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 G_wrong delta",
+    "source": "paired evaluations.G_wrong",
+    "value": 0.0009200000000000097,
+    "paper_value": "0.0009",
+    "absolute_difference": 2.0000000000009702e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI G_wrong low",
+    "source": "paired t95 df4 G_wrong",
+    "value": -0.0021771988719093533,
+    "paper_value": "-0.0022",
+    "absolute_difference": 2.280112809064684e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI G_wrong high",
+    "source": "paired t95 df4 G_wrong",
+    "value": 0.004017198871909372,
+    "paper_value": "0.0040",
+    "absolute_difference": 1.7198871909372346e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 G_clean PROGRESSIVE_P5 mean",
+    "source": "evaluations[*].G_clean; five-seed mean",
+    "value": 0.0393,
+    "paper_value": "0.0393",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 G_clean PROGRESSIVE_P5 SD",
+    "source": "evaluations[*].G_clean; sample SD",
+    "value": 0.002887040006650415,
+    "paper_value": "0.0029",
+    "absolute_difference": 1.2959993349584767e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 G_clean ONE_SHOT_P5 mean",
+    "source": "evaluations[*].G_clean; five-seed mean",
+    "value": 0.03582000000000003,
+    "paper_value": "0.0358",
+    "absolute_difference": 2.000000000003388e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 G_clean ONE_SHOT_P5 SD",
+    "source": "evaluations[*].G_clean; sample SD",
+    "value": 0.0020969024774652807,
+    "paper_value": "0.0021",
+    "absolute_difference": 3.0975225347191354e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 G_clean delta",
+    "source": "paired evaluations.G_clean",
+    "value": 0.003479999999999972,
+    "paper_value": "0.0035",
+    "absolute_difference": 2.0000000000028242e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI G_clean low",
+    "source": "paired t95 df4 G_clean",
+    "value": 0.000575461527397085,
+    "paper_value": "0.0006",
+    "absolute_difference": 2.4538472602914974e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI G_clean high",
+    "source": "paired t95 df4 G_clean",
+    "value": 0.006384538472602858,
+    "paper_value": "0.0064",
+    "absolute_difference": 1.546152739714205e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 flip_rate PROGRESSIVE_P5 mean",
+    "source": "evaluations[*].flip_rate; five-seed mean",
+    "value": 0.21222000000000002,
+    "paper_value": "0.2122",
+    "absolute_difference": 2.0000000000020002e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 flip_rate PROGRESSIVE_P5 SD",
+    "source": "evaluations[*].flip_rate; sample SD",
+    "value": 0.0019044684297724727,
+    "paper_value": "0.0019",
+    "absolute_difference": 4.468429772472695e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 flip_rate ONE_SHOT_P5 mean",
+    "source": "evaluations[*].flip_rate; five-seed mean",
+    "value": 0.21150000000000002,
+    "paper_value": "0.2115",
+    "absolute_difference": 2.7755575615628914e-17,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 flip_rate ONE_SHOT_P5 SD",
+    "source": "evaluations[*].flip_rate; sample SD",
+    "value": 0.0018641351882307303,
+    "paper_value": "0.0019",
+    "absolute_difference": 3.586481176926968e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 flip_rate delta",
+    "source": "paired evaluations.flip_rate",
+    "value": 0.000720000000000004,
+    "paper_value": "0.0007",
+    "absolute_difference": 2.0000000000003956e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI flip_rate low",
+    "source": "paired t95 df4 flip_rate",
+    "value": -0.00348189077151629,
+    "paper_value": "-0.0035",
+    "absolute_difference": 1.810922848370991e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI flip_rate high",
+    "source": "paired t95 df4 flip_rate",
+    "value": 0.004921890771516298,
+    "paper_value": "0.0049",
+    "absolute_difference": 2.1890771516298e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 wrong_superclass_attraction PROGRESSIVE_P5 mean",
+    "source": "evaluations[*].wrong_superclass_attraction; five-seed mean",
+    "value": 0.09632,
+    "paper_value": "0.0963",
+    "absolute_difference": 2.0000000000006124e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 wrong_superclass_attraction PROGRESSIVE_P5 SD",
+    "source": "evaluations[*].wrong_superclass_attraction; sample SD",
+    "value": 0.001684339633209406,
+    "paper_value": "0.0017",
+    "absolute_difference": 1.5660366790593797e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 wrong_superclass_attraction ONE_SHOT_P5 mean",
+    "source": "evaluations[*].wrong_superclass_attraction; five-seed mean",
+    "value": 0.09788,
+    "paper_value": "0.0979",
+    "absolute_difference": 2.0000000000006124e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 wrong_superclass_attraction ONE_SHOT_P5 SD",
+    "source": "evaluations[*].wrong_superclass_attraction; sample SD",
+    "value": 0.0021440615662802207,
+    "paper_value": "0.0021",
+    "absolute_difference": 4.406156628022082e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table2 wrong_superclass_attraction delta",
+    "source": "paired evaluations.wrong_superclass_attraction",
+    "value": -0.001560000000000003,
+    "paper_value": "-0.0016",
+    "absolute_difference": 3.999999999999707e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI wrong_superclass_attraction low",
+    "source": "paired t95 df4 wrong_superclass_attraction",
+    "value": -0.005122731935657844,
+    "paper_value": "-0.0051",
+    "absolute_difference": 2.273193565784353e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "CI wrong_superclass_attraction high",
+    "source": "paired t95 df4 wrong_superclass_attraction",
+    "value": 0.0020027319356578374,
+    "paper_value": "0.0020",
+    "absolute_difference": 2.7319356578374074e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Table3 Paired P/O mean",
+    "source": "representations.pairs stage2/spatial",
+    "value": 0.019293536602768092,
+    "paper_value": "0.01929",
+    "absolute_difference": 3.536602768090813e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Table3 Paired P/O sd",
+    "source": "representations.pairs stage2/spatial",
+    "value": 0.0020448763096901097,
+    "paper_value": "0.00204",
+    "absolute_difference": 4.8763096901095065e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Table3 Within P mean",
+    "source": "representations.pairs stage2/spatial",
+    "value": 0.02848915527430316,
+    "paper_value": "0.02849",
+    "absolute_difference": 8.447256968427408e-07,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Table3 Within P sd",
+    "source": "representations.pairs stage2/spatial",
+    "value": 0.0022911728104893173,
+    "paper_value": "0.00229",
+    "absolute_difference": 1.172810489317392e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Table3 Within O mean",
+    "source": "representations.pairs stage2/spatial",
+    "value": 0.02601623233229918,
+    "paper_value": "0.02602",
+    "absolute_difference": 3.7676677008199877e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Table3 Within O sd",
+    "source": "representations.pairs stage2/spatial",
+    "value": 0.0013801025901304753,
+    "paper_value": "0.00138",
+    "absolute_difference": 1.0259013047539053e-07,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Table3 Within deep-random mean",
+    "source": "representations.pairs stage2/spatial",
+    "value": 0.022117726400628857,
+    "paper_value": "0.02212",
+    "absolute_difference": 2.2735993711435476e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Table3 Within deep-random sd",
+    "source": "representations.pairs stage2/spatial",
+    "value": 0.0021386118118707515,
+    "paper_value": "0.00214",
+    "absolute_difference": 1.3881881292484612e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Table3 Within deep-zerores mean",
+    "source": "representations.pairs stage2/spatial",
+    "value": 0.025193842709783653,
+    "paper_value": "0.02519",
+    "absolute_difference": 3.8427097836524204e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Table3 Within deep-zerores sd",
+    "source": "representations.pairs stage2/spatial",
+    "value": 0.0008737813217128042,
+    "paper_value": "0.00087",
+    "absolute_difference": 3.781321712804193e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Appendix 11_PROGRESSIVE_P5 CLEAN accuracy",
+    "source": "evaluations.11_PROGRESSIVE_P5.CLEAN.accuracy",
+    "value": 0.7115,
+    "paper_value": "0.7115",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_PROGRESSIVE_P5 ALIGNED accuracy",
+    "source": "evaluations.11_PROGRESSIVE_P5.ALIGNED.accuracy",
+    "value": 0.8175,
+    "paper_value": "0.8175",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_PROGRESSIVE_P5 INDEPENDENT accuracy",
+    "source": "evaluations.11_PROGRESSIVE_P5.INDEPENDENT.accuracy",
+    "value": 0.6962,
+    "paper_value": "0.6962",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_PROGRESSIVE_P5 WRONG accuracy",
+    "source": "evaluations.11_PROGRESSIVE_P5.WRONG.accuracy",
+    "value": 0.6744,
+    "paper_value": "0.6744",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_PROGRESSIVE_P5 S_true",
+    "source": "evaluations.11_PROGRESSIVE_P5.S_true",
+    "value": 0.16125043541688594,
+    "paper_value": "0.1613",
+    "absolute_difference": 4.956458311405898e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_PROGRESSIVE_P5 flip_rate",
+    "source": "evaluations.11_PROGRESSIVE_P5.flip_rate",
+    "value": 0.2127,
+    "paper_value": "0.2127",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_PROGRESSIVE_P5 wrong_superclass_attraction",
+    "source": "evaluations.11_PROGRESSIVE_P5.wrong_superclass_attraction",
+    "value": 0.0968,
+    "paper_value": "0.0968",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_ONE_SHOT_P5 CLEAN accuracy",
+    "source": "evaluations.11_ONE_SHOT_P5.CLEAN.accuracy",
+    "value": 0.7143,
+    "paper_value": "0.7143",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_ONE_SHOT_P5 ALIGNED accuracy",
+    "source": "evaluations.11_ONE_SHOT_P5.ALIGNED.accuracy",
+    "value": 0.8252,
+    "paper_value": "0.8252",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_ONE_SHOT_P5 INDEPENDENT accuracy",
+    "source": "evaluations.11_ONE_SHOT_P5.INDEPENDENT.accuracy",
+    "value": 0.7022,
+    "paper_value": "0.7022",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_ONE_SHOT_P5 WRONG accuracy",
+    "source": "evaluations.11_ONE_SHOT_P5.WRONG.accuracy",
+    "value": 0.6812,
+    "paper_value": "0.6812",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_ONE_SHOT_P5 S_true",
+    "source": "evaluations.11_ONE_SHOT_P5.S_true",
+    "value": 0.1587235959387944,
+    "paper_value": "0.1587",
+    "absolute_difference": 2.3595938794390703e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_ONE_SHOT_P5 flip_rate",
+    "source": "evaluations.11_ONE_SHOT_P5.flip_rate",
+    "value": 0.2107,
+    "paper_value": "0.2107",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_ONE_SHOT_P5 wrong_superclass_attraction",
+    "source": "evaluations.11_ONE_SHOT_P5.wrong_superclass_attraction",
+    "value": 0.0946,
+    "paper_value": "0.0946",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_DEEP_FROM_START_RANDOM CLEAN accuracy",
+    "source": "evaluations.11_DEEP_FROM_START_RANDOM.CLEAN.accuracy",
+    "value": 0.7199,
+    "paper_value": "0.7199",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_DEEP_FROM_START_RANDOM ALIGNED accuracy",
+    "source": "evaluations.11_DEEP_FROM_START_RANDOM.ALIGNED.accuracy",
+    "value": 0.8197,
+    "paper_value": "0.8197",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_DEEP_FROM_START_RANDOM INDEPENDENT accuracy",
+    "source": "evaluations.11_DEEP_FROM_START_RANDOM.INDEPENDENT.accuracy",
+    "value": 0.7067,
+    "paper_value": "0.7067",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_DEEP_FROM_START_RANDOM WRONG accuracy",
+    "source": "evaluations.11_DEEP_FROM_START_RANDOM.WRONG.accuracy",
+    "value": 0.6815,
+    "paper_value": "0.6815",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_DEEP_FROM_START_RANDOM S_true",
+    "source": "evaluations.11_DEEP_FROM_START_RANDOM.S_true",
+    "value": 0.15476926255615334,
+    "paper_value": "0.1548",
+    "absolute_difference": 3.0737443846656776e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_DEEP_FROM_START_RANDOM flip_rate",
+    "source": "evaluations.11_DEEP_FROM_START_RANDOM.flip_rate",
+    "value": 0.2069,
+    "paper_value": "0.2069",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_DEEP_FROM_START_RANDOM wrong_superclass_attraction",
+    "source": "evaluations.11_DEEP_FROM_START_RANDOM.wrong_superclass_attraction",
+    "value": 0.0892,
+    "paper_value": "0.0892",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_DEEP_FROM_START_ZERORES CLEAN accuracy",
+    "source": "evaluations.11_DEEP_FROM_START_ZERORES.CLEAN.accuracy",
+    "value": 0.7111,
+    "paper_value": "0.7111",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_DEEP_FROM_START_ZERORES ALIGNED accuracy",
+    "source": "evaluations.11_DEEP_FROM_START_ZERORES.ALIGNED.accuracy",
+    "value": 0.8194,
+    "paper_value": "0.8194",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_DEEP_FROM_START_ZERORES INDEPENDENT accuracy",
+    "source": "evaluations.11_DEEP_FROM_START_ZERORES.INDEPENDENT.accuracy",
+    "value": 0.697,
+    "paper_value": "0.6970",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_DEEP_FROM_START_ZERORES WRONG accuracy",
+    "source": "evaluations.11_DEEP_FROM_START_ZERORES.WRONG.accuracy",
+    "value": 0.673,
+    "paper_value": "0.6730",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_DEEP_FROM_START_ZERORES S_true",
+    "source": "evaluations.11_DEEP_FROM_START_ZERORES.S_true",
+    "value": 0.16237630794950267,
+    "paper_value": "0.1624",
+    "absolute_difference": 2.369205049732037e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_DEEP_FROM_START_ZERORES flip_rate",
+    "source": "evaluations.11_DEEP_FROM_START_ZERORES.flip_rate",
+    "value": 0.2171,
+    "paper_value": "0.2171",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_DEEP_FROM_START_ZERORES wrong_superclass_attraction",
+    "source": "evaluations.11_DEEP_FROM_START_ZERORES.wrong_superclass_attraction",
+    "value": 0.0997,
+    "paper_value": "0.0997",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_SHALLOW_CONTINUE CLEAN accuracy",
+    "source": "evaluations.11_SHALLOW_CONTINUE.CLEAN.accuracy",
+    "value": 0.6991,
+    "paper_value": "0.6991",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_SHALLOW_CONTINUE ALIGNED accuracy",
+    "source": "evaluations.11_SHALLOW_CONTINUE.ALIGNED.accuracy",
+    "value": 0.8213,
+    "paper_value": "0.8213",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_SHALLOW_CONTINUE INDEPENDENT accuracy",
+    "source": "evaluations.11_SHALLOW_CONTINUE.INDEPENDENT.accuracy",
+    "value": 0.6821,
+    "paper_value": "0.6821",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_SHALLOW_CONTINUE WRONG accuracy",
+    "source": "evaluations.11_SHALLOW_CONTINUE.WRONG.accuracy",
+    "value": 0.6509,
+    "paper_value": "0.6509",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_SHALLOW_CONTINUE S_true",
+    "source": "evaluations.11_SHALLOW_CONTINUE.S_true",
+    "value": 0.18088277225564775,
+    "paper_value": "0.1809",
+    "absolute_difference": 1.7227744352255048e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_SHALLOW_CONTINUE flip_rate",
+    "source": "evaluations.11_SHALLOW_CONTINUE.flip_rate",
+    "value": 0.246,
+    "paper_value": "0.2460",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 11_SHALLOW_CONTINUE wrong_superclass_attraction",
+    "source": "evaluations.11_SHALLOW_CONTINUE.wrong_superclass_attraction",
+    "value": 0.1215,
+    "paper_value": "0.1215",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_PROGRESSIVE_P5 CLEAN accuracy",
+    "source": "evaluations.22_PROGRESSIVE_P5.CLEAN.accuracy",
+    "value": 0.7156,
+    "paper_value": "0.7156",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_PROGRESSIVE_P5 ALIGNED accuracy",
+    "source": "evaluations.22_PROGRESSIVE_P5.ALIGNED.accuracy",
+    "value": 0.8266,
+    "paper_value": "0.8266",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_PROGRESSIVE_P5 INDEPENDENT accuracy",
+    "source": "evaluations.22_PROGRESSIVE_P5.INDEPENDENT.accuracy",
+    "value": 0.6984,
+    "paper_value": "0.6984",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_PROGRESSIVE_P5 WRONG accuracy",
+    "source": "evaluations.22_PROGRESSIVE_P5.WRONG.accuracy",
+    "value": 0.679,
+    "paper_value": "0.6790",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_PROGRESSIVE_P5 S_true",
+    "source": "evaluations.22_PROGRESSIVE_P5.S_true",
+    "value": 0.16635281190235512,
+    "paper_value": "0.1664",
+    "absolute_difference": 4.718809764486798e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_PROGRESSIVE_P5 flip_rate",
+    "source": "evaluations.22_PROGRESSIVE_P5.flip_rate",
+    "value": 0.2121,
+    "paper_value": "0.2121",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_PROGRESSIVE_P5 wrong_superclass_attraction",
+    "source": "evaluations.22_PROGRESSIVE_P5.wrong_superclass_attraction",
+    "value": 0.0962,
+    "paper_value": "0.0962",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_ONE_SHOT_P5 CLEAN accuracy",
+    "source": "evaluations.22_ONE_SHOT_P5.CLEAN.accuracy",
+    "value": 0.7127,
+    "paper_value": "0.7127",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_ONE_SHOT_P5 ALIGNED accuracy",
+    "source": "evaluations.22_ONE_SHOT_P5.ALIGNED.accuracy",
+    "value": 0.8238,
+    "paper_value": "0.8238",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_ONE_SHOT_P5 INDEPENDENT accuracy",
+    "source": "evaluations.22_ONE_SHOT_P5.INDEPENDENT.accuracy",
+    "value": 0.6979,
+    "paper_value": "0.6979",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_ONE_SHOT_P5 WRONG accuracy",
+    "source": "evaluations.22_ONE_SHOT_P5.WRONG.accuracy",
+    "value": 0.6755,
+    "paper_value": "0.6755",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_ONE_SHOT_P5 S_true",
+    "source": "evaluations.22_ONE_SHOT_P5.S_true",
+    "value": 0.1658608854465474,
+    "paper_value": "0.1659",
+    "absolute_difference": 3.911455345259607e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_ONE_SHOT_P5 flip_rate",
+    "source": "evaluations.22_ONE_SHOT_P5.flip_rate",
+    "value": 0.2105,
+    "paper_value": "0.2105",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_ONE_SHOT_P5 wrong_superclass_attraction",
+    "source": "evaluations.22_ONE_SHOT_P5.wrong_superclass_attraction",
+    "value": 0.099,
+    "paper_value": "0.0990",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_DEEP_FROM_START_RANDOM CLEAN accuracy",
+    "source": "evaluations.22_DEEP_FROM_START_RANDOM.CLEAN.accuracy",
+    "value": 0.7176,
+    "paper_value": "0.7176",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_DEEP_FROM_START_RANDOM ALIGNED accuracy",
+    "source": "evaluations.22_DEEP_FROM_START_RANDOM.ALIGNED.accuracy",
+    "value": 0.8195,
+    "paper_value": "0.8195",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_DEEP_FROM_START_RANDOM INDEPENDENT accuracy",
+    "source": "evaluations.22_DEEP_FROM_START_RANDOM.INDEPENDENT.accuracy",
+    "value": 0.7064,
+    "paper_value": "0.7064",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_DEEP_FROM_START_RANDOM WRONG accuracy",
+    "source": "evaluations.22_DEEP_FROM_START_RANDOM.WRONG.accuracy",
+    "value": 0.6852,
+    "paper_value": "0.6852",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_DEEP_FROM_START_RANDOM S_true",
+    "source": "evaluations.22_DEEP_FROM_START_RANDOM.S_true",
+    "value": 0.1527722649686477,
+    "paper_value": "0.1528",
+    "absolute_difference": 2.7735031352282835e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_DEEP_FROM_START_RANDOM flip_rate",
+    "source": "evaluations.22_DEEP_FROM_START_RANDOM.flip_rate",
+    "value": 0.2008,
+    "paper_value": "0.2008",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_DEEP_FROM_START_RANDOM wrong_superclass_attraction",
+    "source": "evaluations.22_DEEP_FROM_START_RANDOM.wrong_superclass_attraction",
+    "value": 0.0852,
+    "paper_value": "0.0852",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_DEEP_FROM_START_ZERORES CLEAN accuracy",
+    "source": "evaluations.22_DEEP_FROM_START_ZERORES.CLEAN.accuracy",
+    "value": 0.7159,
+    "paper_value": "0.7159",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_DEEP_FROM_START_ZERORES ALIGNED accuracy",
+    "source": "evaluations.22_DEEP_FROM_START_ZERORES.ALIGNED.accuracy",
+    "value": 0.828,
+    "paper_value": "0.8280",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_DEEP_FROM_START_ZERORES INDEPENDENT accuracy",
+    "source": "evaluations.22_DEEP_FROM_START_ZERORES.INDEPENDENT.accuracy",
+    "value": 0.7044,
+    "paper_value": "0.7044",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_DEEP_FROM_START_ZERORES WRONG accuracy",
+    "source": "evaluations.22_DEEP_FROM_START_ZERORES.WRONG.accuracy",
+    "value": 0.6806,
+    "paper_value": "0.6806",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_DEEP_FROM_START_ZERORES S_true",
+    "source": "evaluations.22_DEEP_FROM_START_ZERORES.S_true",
+    "value": 0.1662211526745307,
+    "paper_value": "0.1662",
+    "absolute_difference": 2.1152674530705573e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_DEEP_FROM_START_ZERORES flip_rate",
+    "source": "evaluations.22_DEEP_FROM_START_ZERORES.flip_rate",
+    "value": 0.2144,
+    "paper_value": "0.2144",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_DEEP_FROM_START_ZERORES wrong_superclass_attraction",
+    "source": "evaluations.22_DEEP_FROM_START_ZERORES.wrong_superclass_attraction",
+    "value": 0.0978,
+    "paper_value": "0.0978",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_SHALLOW_CONTINUE CLEAN accuracy",
+    "source": "evaluations.22_SHALLOW_CONTINUE.CLEAN.accuracy",
+    "value": 0.6962,
+    "paper_value": "0.6962",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_SHALLOW_CONTINUE ALIGNED accuracy",
+    "source": "evaluations.22_SHALLOW_CONTINUE.ALIGNED.accuracy",
+    "value": 0.8239,
+    "paper_value": "0.8239",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_SHALLOW_CONTINUE INDEPENDENT accuracy",
+    "source": "evaluations.22_SHALLOW_CONTINUE.INDEPENDENT.accuracy",
+    "value": 0.6828,
+    "paper_value": "0.6828",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_SHALLOW_CONTINUE WRONG accuracy",
+    "source": "evaluations.22_SHALLOW_CONTINUE.WRONG.accuracy",
+    "value": 0.6561,
+    "paper_value": "0.6561",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_SHALLOW_CONTINUE S_true",
+    "source": "evaluations.22_SHALLOW_CONTINUE.S_true",
+    "value": 0.17962105710547108,
+    "paper_value": "0.1796",
+    "absolute_difference": 2.1057105471067317e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_SHALLOW_CONTINUE flip_rate",
+    "source": "evaluations.22_SHALLOW_CONTINUE.flip_rate",
+    "value": 0.241,
+    "paper_value": "0.2410",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 22_SHALLOW_CONTINUE wrong_superclass_attraction",
+    "source": "evaluations.22_SHALLOW_CONTINUE.wrong_superclass_attraction",
+    "value": 0.1144,
+    "paper_value": "0.1144",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_PROGRESSIVE_P5 CLEAN accuracy",
+    "source": "evaluations.33_PROGRESSIVE_P5.CLEAN.accuracy",
+    "value": 0.7156,
+    "paper_value": "0.7156",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_PROGRESSIVE_P5 ALIGNED accuracy",
+    "source": "evaluations.33_PROGRESSIVE_P5.ALIGNED.accuracy",
+    "value": 0.8217,
+    "paper_value": "0.8217",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_PROGRESSIVE_P5 INDEPENDENT accuracy",
+    "source": "evaluations.33_PROGRESSIVE_P5.INDEPENDENT.accuracy",
+    "value": 0.7008,
+    "paper_value": "0.7008",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_PROGRESSIVE_P5 WRONG accuracy",
+    "source": "evaluations.33_PROGRESSIVE_P5.WRONG.accuracy",
+    "value": 0.6774,
+    "paper_value": "0.6774",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_PROGRESSIVE_P5 S_true",
+    "source": "evaluations.33_PROGRESSIVE_P5.S_true",
+    "value": 0.15996720371228723,
+    "paper_value": "0.1600",
+    "absolute_difference": 3.2796287712771877e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_PROGRESSIVE_P5 flip_rate",
+    "source": "evaluations.33_PROGRESSIVE_P5.flip_rate",
+    "value": 0.21,
+    "paper_value": "0.2100",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_PROGRESSIVE_P5 wrong_superclass_attraction",
+    "source": "evaluations.33_PROGRESSIVE_P5.wrong_superclass_attraction",
+    "value": 0.0946,
+    "paper_value": "0.0946",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_ONE_SHOT_P5 CLEAN accuracy",
+    "source": "evaluations.33_ONE_SHOT_P5.CLEAN.accuracy",
+    "value": 0.7154,
+    "paper_value": "0.7154",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_ONE_SHOT_P5 ALIGNED accuracy",
+    "source": "evaluations.33_ONE_SHOT_P5.ALIGNED.accuracy",
+    "value": 0.8229,
+    "paper_value": "0.8229",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_ONE_SHOT_P5 INDEPENDENT accuracy",
+    "source": "evaluations.33_ONE_SHOT_P5.INDEPENDENT.accuracy",
+    "value": 0.6995,
+    "paper_value": "0.6995",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_ONE_SHOT_P5 WRONG accuracy",
+    "source": "evaluations.33_ONE_SHOT_P5.WRONG.accuracy",
+    "value": 0.6812,
+    "paper_value": "0.6812",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_ONE_SHOT_P5 S_true",
+    "source": "evaluations.33_ONE_SHOT_P5.S_true",
+    "value": 0.16286744001179626,
+    "paper_value": "0.1629",
+    "absolute_difference": 3.255998820372863e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_ONE_SHOT_P5 flip_rate",
+    "source": "evaluations.33_ONE_SHOT_P5.flip_rate",
+    "value": 0.2118,
+    "paper_value": "0.2118",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_ONE_SHOT_P5 wrong_superclass_attraction",
+    "source": "evaluations.33_ONE_SHOT_P5.wrong_superclass_attraction",
+    "value": 0.0971,
+    "paper_value": "0.0971",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_DEEP_FROM_START_RANDOM CLEAN accuracy",
+    "source": "evaluations.33_DEEP_FROM_START_RANDOM.CLEAN.accuracy",
+    "value": 0.7194,
+    "paper_value": "0.7194",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_DEEP_FROM_START_RANDOM ALIGNED accuracy",
+    "source": "evaluations.33_DEEP_FROM_START_RANDOM.ALIGNED.accuracy",
+    "value": 0.8244,
+    "paper_value": "0.8244",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_DEEP_FROM_START_RANDOM INDEPENDENT accuracy",
+    "source": "evaluations.33_DEEP_FROM_START_RANDOM.INDEPENDENT.accuracy",
+    "value": 0.7055,
+    "paper_value": "0.7055",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_DEEP_FROM_START_RANDOM WRONG accuracy",
+    "source": "evaluations.33_DEEP_FROM_START_RANDOM.WRONG.accuracy",
+    "value": 0.6815,
+    "paper_value": "0.6815",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_DEEP_FROM_START_RANDOM S_true",
+    "source": "evaluations.33_DEEP_FROM_START_RANDOM.S_true",
+    "value": 0.157496266487478,
+    "paper_value": "0.1575",
+    "absolute_difference": 3.7335125220028242e-06,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_DEEP_FROM_START_RANDOM flip_rate",
+    "source": "evaluations.33_DEEP_FROM_START_RANDOM.flip_rate",
+    "value": 0.2089,
+    "paper_value": "0.2089",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_DEEP_FROM_START_RANDOM wrong_superclass_attraction",
+    "source": "evaluations.33_DEEP_FROM_START_RANDOM.wrong_superclass_attraction",
+    "value": 0.0942,
+    "paper_value": "0.0942",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_DEEP_FROM_START_ZERORES CLEAN accuracy",
+    "source": "evaluations.33_DEEP_FROM_START_ZERORES.CLEAN.accuracy",
+    "value": 0.7165,
+    "paper_value": "0.7165",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_DEEP_FROM_START_ZERORES ALIGNED accuracy",
+    "source": "evaluations.33_DEEP_FROM_START_ZERORES.ALIGNED.accuracy",
+    "value": 0.8232,
+    "paper_value": "0.8232",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_DEEP_FROM_START_ZERORES INDEPENDENT accuracy",
+    "source": "evaluations.33_DEEP_FROM_START_ZERORES.INDEPENDENT.accuracy",
+    "value": 0.7017,
+    "paper_value": "0.7017",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_DEEP_FROM_START_ZERORES WRONG accuracy",
+    "source": "evaluations.33_DEEP_FROM_START_ZERORES.WRONG.accuracy",
+    "value": 0.6805,
+    "paper_value": "0.6805",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_DEEP_FROM_START_ZERORES S_true",
+    "source": "evaluations.33_DEEP_FROM_START_ZERORES.S_true",
+    "value": 0.161540224405664,
+    "paper_value": "0.1615",
+    "absolute_difference": 4.0224405664007756e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_DEEP_FROM_START_ZERORES flip_rate",
+    "source": "evaluations.33_DEEP_FROM_START_ZERORES.flip_rate",
+    "value": 0.2102,
+    "paper_value": "0.2102",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_DEEP_FROM_START_ZERORES wrong_superclass_attraction",
+    "source": "evaluations.33_DEEP_FROM_START_ZERORES.wrong_superclass_attraction",
+    "value": 0.0937,
+    "paper_value": "0.0937",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_SHALLOW_CONTINUE CLEAN accuracy",
+    "source": "evaluations.33_SHALLOW_CONTINUE.CLEAN.accuracy",
+    "value": 0.7001,
+    "paper_value": "0.7001",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_SHALLOW_CONTINUE ALIGNED accuracy",
+    "source": "evaluations.33_SHALLOW_CONTINUE.ALIGNED.accuracy",
+    "value": 0.8196,
+    "paper_value": "0.8196",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_SHALLOW_CONTINUE INDEPENDENT accuracy",
+    "source": "evaluations.33_SHALLOW_CONTINUE.INDEPENDENT.accuracy",
+    "value": 0.6804,
+    "paper_value": "0.6804",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_SHALLOW_CONTINUE WRONG accuracy",
+    "source": "evaluations.33_SHALLOW_CONTINUE.WRONG.accuracy",
+    "value": 0.6534,
+    "paper_value": "0.6534",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_SHALLOW_CONTINUE S_true",
+    "source": "evaluations.33_SHALLOW_CONTINUE.S_true",
+    "value": 0.17873196695602228,
+    "paper_value": "0.1787",
+    "absolute_difference": 3.19669560222835e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_SHALLOW_CONTINUE flip_rate",
+    "source": "evaluations.33_SHALLOW_CONTINUE.flip_rate",
+    "value": 0.2407,
+    "paper_value": "0.2407",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 33_SHALLOW_CONTINUE wrong_superclass_attraction",
+    "source": "evaluations.33_SHALLOW_CONTINUE.wrong_superclass_attraction",
+    "value": 0.119,
+    "paper_value": "0.1190",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_PROGRESSIVE_P5 CLEAN accuracy",
+    "source": "evaluations.44_PROGRESSIVE_P5.CLEAN.accuracy",
+    "value": 0.7149,
+    "paper_value": "0.7149",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_PROGRESSIVE_P5 ALIGNED accuracy",
+    "source": "evaluations.44_PROGRESSIVE_P5.ALIGNED.accuracy",
+    "value": 0.8188,
+    "paper_value": "0.8188",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_PROGRESSIVE_P5 INDEPENDENT accuracy",
+    "source": "evaluations.44_PROGRESSIVE_P5.INDEPENDENT.accuracy",
+    "value": 0.7002,
+    "paper_value": "0.7002",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_PROGRESSIVE_P5 WRONG accuracy",
+    "source": "evaluations.44_PROGRESSIVE_P5.WRONG.accuracy",
+    "value": 0.6736,
+    "paper_value": "0.6736",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_PROGRESSIVE_P5 S_true",
+    "source": "evaluations.44_PROGRESSIVE_P5.S_true",
+    "value": 0.16473738992411435,
+    "paper_value": "0.1647",
+    "absolute_difference": 3.738992411433939e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_PROGRESSIVE_P5 flip_rate",
+    "source": "evaluations.44_PROGRESSIVE_P5.flip_rate",
+    "value": 0.2151,
+    "paper_value": "0.2151",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_PROGRESSIVE_P5 wrong_superclass_attraction",
+    "source": "evaluations.44_PROGRESSIVE_P5.wrong_superclass_attraction",
+    "value": 0.0989,
+    "paper_value": "0.0989",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_ONE_SHOT_P5 CLEAN accuracy",
+    "source": "evaluations.44_ONE_SHOT_P5.CLEAN.accuracy",
+    "value": 0.7154,
+    "paper_value": "0.7154",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_ONE_SHOT_P5 ALIGNED accuracy",
+    "source": "evaluations.44_ONE_SHOT_P5.ALIGNED.accuracy",
+    "value": 0.8196,
+    "paper_value": "0.8196",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_ONE_SHOT_P5 INDEPENDENT accuracy",
+    "source": "evaluations.44_ONE_SHOT_P5.INDEPENDENT.accuracy",
+    "value": 0.6997,
+    "paper_value": "0.6997",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_ONE_SHOT_P5 WRONG accuracy",
+    "source": "evaluations.44_ONE_SHOT_P5.WRONG.accuracy",
+    "value": 0.6789,
+    "paper_value": "0.6789",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_ONE_SHOT_P5 S_true",
+    "source": "evaluations.44_ONE_SHOT_P5.S_true",
+    "value": 0.15785591874901345,
+    "paper_value": "0.1579",
+    "absolute_difference": 4.4081250986566234e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_ONE_SHOT_P5 flip_rate",
+    "source": "evaluations.44_ONE_SHOT_P5.flip_rate",
+    "value": 0.2099,
+    "paper_value": "0.2099",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_ONE_SHOT_P5 wrong_superclass_attraction",
+    "source": "evaluations.44_ONE_SHOT_P5.wrong_superclass_attraction",
+    "value": 0.0985,
+    "paper_value": "0.0985",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_DEEP_FROM_START_RANDOM CLEAN accuracy",
+    "source": "evaluations.44_DEEP_FROM_START_RANDOM.CLEAN.accuracy",
+    "value": 0.7181,
+    "paper_value": "0.7181",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_DEEP_FROM_START_RANDOM ALIGNED accuracy",
+    "source": "evaluations.44_DEEP_FROM_START_RANDOM.ALIGNED.accuracy",
+    "value": 0.8235,
+    "paper_value": "0.8235",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_DEEP_FROM_START_RANDOM INDEPENDENT accuracy",
+    "source": "evaluations.44_DEEP_FROM_START_RANDOM.INDEPENDENT.accuracy",
+    "value": 0.7018,
+    "paper_value": "0.7018",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_DEEP_FROM_START_RANDOM WRONG accuracy",
+    "source": "evaluations.44_DEEP_FROM_START_RANDOM.WRONG.accuracy",
+    "value": 0.6816,
+    "paper_value": "0.6816",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_DEEP_FROM_START_RANDOM S_true",
+    "source": "evaluations.44_DEEP_FROM_START_RANDOM.S_true",
+    "value": 0.15593899938146102,
+    "paper_value": "0.1559",
+    "absolute_difference": 3.899938146101345e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_DEEP_FROM_START_RANDOM flip_rate",
+    "source": "evaluations.44_DEEP_FROM_START_RANDOM.flip_rate",
+    "value": 0.2107,
+    "paper_value": "0.2107",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_DEEP_FROM_START_RANDOM wrong_superclass_attraction",
+    "source": "evaluations.44_DEEP_FROM_START_RANDOM.wrong_superclass_attraction",
+    "value": 0.0895,
+    "paper_value": "0.0895",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_DEEP_FROM_START_ZERORES CLEAN accuracy",
+    "source": "evaluations.44_DEEP_FROM_START_ZERORES.CLEAN.accuracy",
+    "value": 0.7192,
+    "paper_value": "0.7192",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_DEEP_FROM_START_ZERORES ALIGNED accuracy",
+    "source": "evaluations.44_DEEP_FROM_START_ZERORES.ALIGNED.accuracy",
+    "value": 0.8305,
+    "paper_value": "0.8305",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_DEEP_FROM_START_ZERORES INDEPENDENT accuracy",
+    "source": "evaluations.44_DEEP_FROM_START_ZERORES.INDEPENDENT.accuracy",
+    "value": 0.7034,
+    "paper_value": "0.7034",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_DEEP_FROM_START_ZERORES WRONG accuracy",
+    "source": "evaluations.44_DEEP_FROM_START_ZERORES.WRONG.accuracy",
+    "value": 0.6818,
+    "paper_value": "0.6818",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_DEEP_FROM_START_ZERORES S_true",
+    "source": "evaluations.44_DEEP_FROM_START_ZERORES.S_true",
+    "value": 0.16406658285139972,
+    "paper_value": "0.1641",
+    "absolute_difference": 3.341714860027878e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_DEEP_FROM_START_ZERORES flip_rate",
+    "source": "evaluations.44_DEEP_FROM_START_ZERORES.flip_rate",
+    "value": 0.2117,
+    "paper_value": "0.2117",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_DEEP_FROM_START_ZERORES wrong_superclass_attraction",
+    "source": "evaluations.44_DEEP_FROM_START_ZERORES.wrong_superclass_attraction",
+    "value": 0.0949,
+    "paper_value": "0.0949",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_SHALLOW_CONTINUE CLEAN accuracy",
+    "source": "evaluations.44_SHALLOW_CONTINUE.CLEAN.accuracy",
+    "value": 0.6954,
+    "paper_value": "0.6954",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_SHALLOW_CONTINUE ALIGNED accuracy",
+    "source": "evaluations.44_SHALLOW_CONTINUE.ALIGNED.accuracy",
+    "value": 0.8182,
+    "paper_value": "0.8182",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_SHALLOW_CONTINUE INDEPENDENT accuracy",
+    "source": "evaluations.44_SHALLOW_CONTINUE.INDEPENDENT.accuracy",
+    "value": 0.678,
+    "paper_value": "0.6780",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_SHALLOW_CONTINUE WRONG accuracy",
+    "source": "evaluations.44_SHALLOW_CONTINUE.WRONG.accuracy",
+    "value": 0.6515,
+    "paper_value": "0.6515",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_SHALLOW_CONTINUE S_true",
+    "source": "evaluations.44_SHALLOW_CONTINUE.S_true",
+    "value": 0.178112726935359,
+    "paper_value": "0.1781",
+    "absolute_difference": 1.2726935359003155e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_SHALLOW_CONTINUE flip_rate",
+    "source": "evaluations.44_SHALLOW_CONTINUE.flip_rate",
+    "value": 0.2402,
+    "paper_value": "0.2402",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 44_SHALLOW_CONTINUE wrong_superclass_attraction",
+    "source": "evaluations.44_SHALLOW_CONTINUE.wrong_superclass_attraction",
+    "value": 0.1138,
+    "paper_value": "0.1138",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_PROGRESSIVE_P5 CLEAN accuracy",
+    "source": "evaluations.55_PROGRESSIVE_P5.CLEAN.accuracy",
+    "value": 0.7171,
+    "paper_value": "0.7171",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_PROGRESSIVE_P5 ALIGNED accuracy",
+    "source": "evaluations.55_PROGRESSIVE_P5.ALIGNED.accuracy",
+    "value": 0.8227,
+    "paper_value": "0.8227",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_PROGRESSIVE_P5 INDEPENDENT accuracy",
+    "source": "evaluations.55_PROGRESSIVE_P5.INDEPENDENT.accuracy",
+    "value": 0.6971,
+    "paper_value": "0.6971",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_PROGRESSIVE_P5 WRONG accuracy",
+    "source": "evaluations.55_PROGRESSIVE_P5.WRONG.accuracy",
+    "value": 0.6738,
+    "paper_value": "0.6738",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_PROGRESSIVE_P5 S_true",
+    "source": "evaluations.55_PROGRESSIVE_P5.S_true",
+    "value": 0.160885607996961,
+    "paper_value": "0.1609",
+    "absolute_difference": 1.4392003038987689e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_PROGRESSIVE_P5 flip_rate",
+    "source": "evaluations.55_PROGRESSIVE_P5.flip_rate",
+    "value": 0.2112,
+    "paper_value": "0.2112",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_PROGRESSIVE_P5 wrong_superclass_attraction",
+    "source": "evaluations.55_PROGRESSIVE_P5.wrong_superclass_attraction",
+    "value": 0.0951,
+    "paper_value": "0.0951",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_ONE_SHOT_P5 CLEAN accuracy",
+    "source": "evaluations.55_ONE_SHOT_P5.CLEAN.accuracy",
+    "value": 0.7143,
+    "paper_value": "0.7143",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_ONE_SHOT_P5 ALIGNED accuracy",
+    "source": "evaluations.55_ONE_SHOT_P5.ALIGNED.accuracy",
+    "value": 0.826,
+    "paper_value": "0.8260",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_ONE_SHOT_P5 INDEPENDENT accuracy",
+    "source": "evaluations.55_ONE_SHOT_P5.INDEPENDENT.accuracy",
+    "value": 0.6969,
+    "paper_value": "0.6969",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_ONE_SHOT_P5 WRONG accuracy",
+    "source": "evaluations.55_ONE_SHOT_P5.WRONG.accuracy",
+    "value": 0.6762,
+    "paper_value": "0.6762",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_ONE_SHOT_P5 S_true",
+    "source": "evaluations.55_ONE_SHOT_P5.S_true",
+    "value": 0.16428796620573793,
+    "paper_value": "0.1643",
+    "absolute_difference": 1.203379426206741e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_ONE_SHOT_P5 flip_rate",
+    "source": "evaluations.55_ONE_SHOT_P5.flip_rate",
+    "value": 0.2146,
+    "paper_value": "0.2146",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_ONE_SHOT_P5 wrong_superclass_attraction",
+    "source": "evaluations.55_ONE_SHOT_P5.wrong_superclass_attraction",
+    "value": 0.1002,
+    "paper_value": "0.1002",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_DEEP_FROM_START_RANDOM CLEAN accuracy",
+    "source": "evaluations.55_DEEP_FROM_START_RANDOM.CLEAN.accuracy",
+    "value": 0.7183,
+    "paper_value": "0.7183",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_DEEP_FROM_START_RANDOM ALIGNED accuracy",
+    "source": "evaluations.55_DEEP_FROM_START_RANDOM.ALIGNED.accuracy",
+    "value": 0.8209,
+    "paper_value": "0.8209",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_DEEP_FROM_START_RANDOM INDEPENDENT accuracy",
+    "source": "evaluations.55_DEEP_FROM_START_RANDOM.INDEPENDENT.accuracy",
+    "value": 0.7029,
+    "paper_value": "0.7029",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_DEEP_FROM_START_RANDOM WRONG accuracy",
+    "source": "evaluations.55_DEEP_FROM_START_RANDOM.WRONG.accuracy",
+    "value": 0.6849,
+    "paper_value": "0.6849",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_DEEP_FROM_START_RANDOM S_true",
+    "source": "evaluations.55_DEEP_FROM_START_RANDOM.S_true",
+    "value": 0.15638597744196692,
+    "paper_value": "0.1564",
+    "absolute_difference": 1.4022558033094379e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_DEEP_FROM_START_RANDOM flip_rate",
+    "source": "evaluations.55_DEEP_FROM_START_RANDOM.flip_rate",
+    "value": 0.2024,
+    "paper_value": "0.2024",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_DEEP_FROM_START_RANDOM wrong_superclass_attraction",
+    "source": "evaluations.55_DEEP_FROM_START_RANDOM.wrong_superclass_attraction",
+    "value": 0.0902,
+    "paper_value": "0.0902",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_DEEP_FROM_START_ZERORES CLEAN accuracy",
+    "source": "evaluations.55_DEEP_FROM_START_ZERORES.CLEAN.accuracy",
+    "value": 0.7084,
+    "paper_value": "0.7084",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_DEEP_FROM_START_ZERORES ALIGNED accuracy",
+    "source": "evaluations.55_DEEP_FROM_START_ZERORES.ALIGNED.accuracy",
+    "value": 0.8206,
+    "paper_value": "0.8206",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_DEEP_FROM_START_ZERORES INDEPENDENT accuracy",
+    "source": "evaluations.55_DEEP_FROM_START_ZERORES.INDEPENDENT.accuracy",
+    "value": 0.6917,
+    "paper_value": "0.6917",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_DEEP_FROM_START_ZERORES WRONG accuracy",
+    "source": "evaluations.55_DEEP_FROM_START_ZERORES.WRONG.accuracy",
+    "value": 0.6729,
+    "paper_value": "0.6729",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_DEEP_FROM_START_ZERORES S_true",
+    "source": "evaluations.55_DEEP_FROM_START_ZERORES.S_true",
+    "value": 0.16407214608200216,
+    "paper_value": "0.1641",
+    "absolute_difference": 2.7853917997838762e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_DEEP_FROM_START_ZERORES flip_rate",
+    "source": "evaluations.55_DEEP_FROM_START_ZERORES.flip_rate",
+    "value": 0.2161,
+    "paper_value": "0.2161",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_DEEP_FROM_START_ZERORES wrong_superclass_attraction",
+    "source": "evaluations.55_DEEP_FROM_START_ZERORES.wrong_superclass_attraction",
+    "value": 0.0921,
+    "paper_value": "0.0921",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_SHALLOW_CONTINUE CLEAN accuracy",
+    "source": "evaluations.55_SHALLOW_CONTINUE.CLEAN.accuracy",
+    "value": 0.695,
+    "paper_value": "0.6950",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_SHALLOW_CONTINUE ALIGNED accuracy",
+    "source": "evaluations.55_SHALLOW_CONTINUE.ALIGNED.accuracy",
+    "value": 0.8206,
+    "paper_value": "0.8206",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_SHALLOW_CONTINUE INDEPENDENT accuracy",
+    "source": "evaluations.55_SHALLOW_CONTINUE.INDEPENDENT.accuracy",
+    "value": 0.68,
+    "paper_value": "0.6800",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_SHALLOW_CONTINUE WRONG accuracy",
+    "source": "evaluations.55_SHALLOW_CONTINUE.WRONG.accuracy",
+    "value": 0.6558,
+    "paper_value": "0.6558",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_SHALLOW_CONTINUE S_true",
+    "source": "evaluations.55_SHALLOW_CONTINUE.S_true",
+    "value": 0.1810316633844571,
+    "paper_value": "0.1810",
+    "absolute_difference": 3.166338445709238e-05,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_SHALLOW_CONTINUE flip_rate",
+    "source": "evaluations.55_SHALLOW_CONTINUE.flip_rate",
+    "value": 0.2416,
+    "paper_value": "0.2416",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Appendix 55_SHALLOW_CONTINUE wrong_superclass_attraction",
+    "source": "evaluations.55_SHALLOW_CONTINUE.wrong_superclass_attraction",
+    "value": 0.1161,
+    "paper_value": "0.1161",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.0000001000000005e-05
+  },
+  {
+    "claim": "Paired seed11 CLEAN.accuracy",
+    "source": "evaluations.11_PROGRESSIVE_P5 - 11_ONE_SHOT_P5",
+    "value": -0.0028000000000000247,
+    "paper_value": "-0.00280",
+    "absolute_difference": 2.47198095326695e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed11 S_true",
+    "source": "evaluations.11_PROGRESSIVE_P5 - 11_ONE_SHOT_P5",
+    "value": 0.0025268394780915415,
+    "paper_value": "0.00253",
+    "absolute_difference": 3.1605219084586064e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed11 G_wrong",
+    "source": "evaluations.11_PROGRESSIVE_P5 - 11_ONE_SHOT_P5",
+    "value": -0.0009000000000000119,
+    "paper_value": "-0.00090",
+    "absolute_difference": 1.1926223897340549e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed11 G_clean",
+    "source": "evaluations.11_PROGRESSIVE_P5 - 11_ONE_SHOT_P5",
+    "value": 0.0040000000000000036,
+    "paper_value": "0.00400",
+    "absolute_difference": 3.469446951953614e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed11 flip_rate",
+    "source": "evaluations.11_PROGRESSIVE_P5 - 11_ONE_SHOT_P5",
+    "value": 0.0020000000000000018,
+    "paper_value": "0.00200",
+    "absolute_difference": 1.734723475976807e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed11 wrong_superclass_attraction",
+    "source": "evaluations.11_PROGRESSIVE_P5 - 11_ONE_SHOT_P5",
+    "value": 0.0021999999999999936,
+    "paper_value": "0.00220",
+    "absolute_difference": 6.5052130349130266e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed22 CLEAN.accuracy",
+    "source": "evaluations.22_PROGRESSIVE_P5 - 22_ONE_SHOT_P5",
+    "value": 0.0029000000000000137,
+    "paper_value": "0.00290",
+    "absolute_difference": 1.3877787807814457e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed22 S_true",
+    "source": "evaluations.22_PROGRESSIVE_P5 - 22_ONE_SHOT_P5",
+    "value": 0.0004919264558077285,
+    "paper_value": "0.00049",
+    "absolute_difference": 1.9264558077285512e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed22 G_wrong",
+    "source": "evaluations.22_PROGRESSIVE_P5 - 22_ONE_SHOT_P5",
+    "value": -0.0007000000000000339,
+    "paper_value": "-0.00070",
+    "absolute_difference": 3.393552799879629e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed22 G_clean",
+    "source": "evaluations.22_PROGRESSIVE_P5 - 22_ONE_SHOT_P5",
+    "value": -0.0006000000000000449,
+    "paper_value": "-0.00060",
+    "absolute_difference": 4.4994390158148434e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed22 flip_rate",
+    "source": "evaluations.22_PROGRESSIVE_P5 - 22_ONE_SHOT_P5",
+    "value": 0.001600000000000018,
+    "paper_value": "0.00160",
+    "absolute_difference": 1.7997756063259374e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed22 wrong_superclass_attraction",
+    "source": "evaluations.22_PROGRESSIVE_P5 - 22_ONE_SHOT_P5",
+    "value": -0.002800000000000011,
+    "paper_value": "-0.00280",
+    "absolute_difference": 1.0842021724855044e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed33 CLEAN.accuracy",
+    "source": "evaluations.33_PROGRESSIVE_P5 - 33_ONE_SHOT_P5",
+    "value": 0.00019999999999997797,
+    "paper_value": "0.00020",
+    "absolute_difference": 2.2036409155767878e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed33 S_true",
+    "source": "evaluations.33_PROGRESSIVE_P5 - 33_ONE_SHOT_P5",
+    "value": -0.002900236299509029,
+    "paper_value": "-0.00290",
+    "absolute_difference": 2.3629950902936958e-07,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed33 G_wrong",
+    "source": "evaluations.33_PROGRESSIVE_P5 - 33_ONE_SHOT_P5",
+    "value": 0.0026000000000000467,
+    "paper_value": "0.00260",
+    "absolute_difference": 4.683753385137379e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed33 G_clean",
+    "source": "evaluations.33_PROGRESSIVE_P5 - 33_ONE_SHOT_P5",
+    "value": 0.0040000000000000036,
+    "paper_value": "0.00400",
+    "absolute_difference": 3.469446951953614e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed33 flip_rate",
+    "source": "evaluations.33_PROGRESSIVE_P5 - 33_ONE_SHOT_P5",
+    "value": -0.001799999999999996,
+    "paper_value": "-0.00180",
+    "absolute_difference": 3.903127820947816e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed33 wrong_superclass_attraction",
+    "source": "evaluations.33_PROGRESSIVE_P5 - 33_ONE_SHOT_P5",
+    "value": -0.0025000000000000022,
+    "paper_value": "-0.00250",
+    "absolute_difference": 2.168404344971009e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed44 CLEAN.accuracy",
+    "source": "evaluations.44_PROGRESSIVE_P5 - 44_ONE_SHOT_P5",
+    "value": -0.000500000000000056,
+    "paper_value": "-0.00050",
+    "absolute_difference": 5.594483210025203e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed44 S_true",
+    "source": "evaluations.44_PROGRESSIVE_P5 - 44_ONE_SHOT_P5",
+    "value": 0.006881471175100906,
+    "paper_value": "0.00688",
+    "absolute_difference": 1.4711751009062815e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed44 G_wrong",
+    "source": "evaluations.44_PROGRESSIVE_P5 - 44_ONE_SHOT_P5",
+    "value": 0.0044999999999999485,
+    "paper_value": "0.00450",
+    "absolute_difference": 5.117434254131581e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed44 G_clean",
+    "source": "evaluations.44_PROGRESSIVE_P5 - 44_ONE_SHOT_P5",
+    "value": 0.0047999999999999154,
+    "paper_value": "0.00480",
+    "absolute_difference": 8.413408858487514e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed44 flip_rate",
+    "source": "evaluations.44_PROGRESSIVE_P5 - 44_ONE_SHOT_P5",
+    "value": 0.00520000000000001,
+    "paper_value": "0.00520",
+    "absolute_difference": 1.0408340855860843e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed44 wrong_superclass_attraction",
+    "source": "evaluations.44_PROGRESSIVE_P5 - 44_ONE_SHOT_P5",
+    "value": 0.0003999999999999976,
+    "paper_value": "0.00040",
+    "absolute_difference": 2.439454888092385e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed55 CLEAN.accuracy",
+    "source": "evaluations.55_PROGRESSIVE_P5 - 55_ONE_SHOT_P5",
+    "value": 0.0027999999999999137,
+    "paper_value": "0.00280",
+    "absolute_difference": 8.630249292984615e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed55 S_true",
+    "source": "evaluations.55_PROGRESSIVE_P5 - 55_ONE_SHOT_P5",
+    "value": -0.0034023582087769344,
+    "paper_value": "-0.00340",
+    "absolute_difference": 2.35820877693459e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed55 G_wrong",
+    "source": "evaluations.55_PROGRESSIVE_P5 - 55_ONE_SHOT_P5",
+    "value": -0.0008999999999999009,
+    "paper_value": "-0.00090",
+    "absolute_difference": 9.90960785651751e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed55 G_clean",
+    "source": "evaluations.55_PROGRESSIVE_P5 - 55_ONE_SHOT_P5",
+    "value": 0.005199999999999982,
+    "paper_value": "0.00520",
+    "absolute_difference": 1.734723475976807e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed55 flip_rate",
+    "source": "evaluations.55_PROGRESSIVE_P5 - 55_ONE_SHOT_P5",
+    "value": -0.003400000000000014,
+    "paper_value": "-0.00340",
+    "absolute_difference": 1.431146867680866e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Paired seed55 wrong_superclass_attraction",
+    "source": "evaluations.55_PROGRESSIVE_P5 - 55_ONE_SHOT_P5",
+    "value": -0.005099999999999993,
+    "paper_value": "-0.00510",
+    "absolute_difference": 6.938893903907228e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Exposure seed11 PROGRESSIVE_P5 block_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.11_PROGRESSIVE_P5.history / growth_events",
+    "value": 891.0,
+    "paper_value": "891",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed11 PROGRESSIVE_P5 full_depth_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.11_PROGRESSIVE_P5.history / growth_events",
+    "value": 80.0,
+    "paper_value": "80",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed11 ONE_SHOT_P5 block_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.11_ONE_SHOT_P5.history / growth_events",
+    "value": 932.0,
+    "paper_value": "932",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed11 ONE_SHOT_P5 full_depth_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.11_ONE_SHOT_P5.history / growth_events",
+    "value": 105.0,
+    "paper_value": "105",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed22 PROGRESSIVE_P5 block_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.22_PROGRESSIVE_P5.history / growth_events",
+    "value": 961.0,
+    "paper_value": "961",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed22 PROGRESSIVE_P5 full_depth_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.22_PROGRESSIVE_P5.history / growth_events",
+    "value": 80.0,
+    "paper_value": "80",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed22 ONE_SHOT_P5 block_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.22_ONE_SHOT_P5.history / growth_events",
+    "value": 1020.0,
+    "paper_value": "1020",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed22 ONE_SHOT_P5 full_depth_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.22_ONE_SHOT_P5.history / growth_events",
+    "value": 112.0,
+    "paper_value": "112",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed33 PROGRESSIVE_P5 block_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.33_PROGRESSIVE_P5.history / growth_events",
+    "value": 901.0,
+    "paper_value": "901",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed33 PROGRESSIVE_P5 full_depth_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.33_PROGRESSIVE_P5.history / growth_events",
+    "value": 80.0,
+    "paper_value": "80",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed33 ONE_SHOT_P5 block_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.33_ONE_SHOT_P5.history / growth_events",
+    "value": 964.0,
+    "paper_value": "964",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed33 ONE_SHOT_P5 full_depth_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.33_ONE_SHOT_P5.history / growth_events",
+    "value": 112.0,
+    "paper_value": "112",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed44 PROGRESSIVE_P5 block_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.44_PROGRESSIVE_P5.history / growth_events",
+    "value": 925.0,
+    "paper_value": "925",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed44 PROGRESSIVE_P5 full_depth_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.44_PROGRESSIVE_P5.history / growth_events",
+    "value": 80.0,
+    "paper_value": "80",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed44 ONE_SHOT_P5 block_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.44_ONE_SHOT_P5.history / growth_events",
+    "value": 984.0,
+    "paper_value": "984",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed44 ONE_SHOT_P5 full_depth_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.44_ONE_SHOT_P5.history / growth_events",
+    "value": 108.0,
+    "paper_value": "108",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed55 PROGRESSIVE_P5 block_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.55_PROGRESSIVE_P5.history / growth_events",
+    "value": 876.0,
+    "paper_value": "876",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed55 PROGRESSIVE_P5 full_depth_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.55_PROGRESSIVE_P5.history / growth_events",
+    "value": 80.0,
+    "paper_value": "80",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed55 ONE_SHOT_P5 block_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.55_ONE_SHOT_P5.history / growth_events",
+    "value": 940.0,
+    "paper_value": "940",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Exposure seed55 ONE_SHOT_P5 full_depth_epochs",
+    "source": "FINAL_RUN_MANIFEST.runs.55_ONE_SHOT_P5.history / growth_events",
+    "value": 112.0,
+    "paper_value": "112",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.500000000001
+  },
+  {
+    "claim": "Temporal seed11 S_true common_tail_start",
+    "source": "development_behavior.11_P/common_tail_start - 11_O/common_tail_start",
+    "value": -0.02050682947833643,
+    "paper_value": "-0.02051",
+    "absolute_difference": 3.170521663570236e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed11 S_true final_tail",
+    "source": "development_behavior.11_P/final_tail - 11_O/final_tail",
+    "value": -0.002835501348193714,
+    "paper_value": "-0.00284",
+    "absolute_difference": 4.498651806285944e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed11 G_wrong common_tail_start",
+    "source": "development_behavior.11_P/common_tail_start - 11_O/common_tail_start",
+    "value": -0.01599999999999996,
+    "paper_value": "-0.01600",
+    "absolute_difference": 4.163336342344337e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed11 G_wrong final_tail",
+    "source": "development_behavior.11_P/final_tail - 11_O/final_tail",
+    "value": -0.011599999999999944,
+    "paper_value": "-0.01160",
+    "absolute_difference": 5.551115123125783e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed11 wrong_superclass_attraction common_tail_start",
+    "source": "development_behavior.11_P/common_tail_start - 11_O/common_tail_start",
+    "value": -0.007999999999999952,
+    "paper_value": "-0.00800",
+    "absolute_difference": 4.85722573273506e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed11 wrong_superclass_attraction final_tail",
+    "source": "development_behavior.11_P/final_tail - 11_O/final_tail",
+    "value": -0.004199999999999995,
+    "paper_value": "-0.00420",
+    "absolute_difference": 4.336808689942018e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed22 S_true common_tail_start",
+    "source": "development_behavior.22_P/common_tail_start - 22_O/common_tail_start",
+    "value": -0.04888191438207423,
+    "paper_value": "-0.04888",
+    "absolute_difference": 1.914382074232057e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed22 S_true final_tail",
+    "source": "development_behavior.22_P/final_tail - 22_O/final_tail",
+    "value": 0.006547954418383906,
+    "paper_value": "0.00655",
+    "absolute_difference": 2.045581616094694e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed22 G_wrong common_tail_start",
+    "source": "development_behavior.22_P/common_tail_start - 22_O/common_tail_start",
+    "value": -0.054400000000000004,
+    "paper_value": "-0.05440",
+    "absolute_difference": 6.938893903907228e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed22 G_wrong final_tail",
+    "source": "development_behavior.22_P/final_tail - 22_O/final_tail",
+    "value": 0.015999999999999903,
+    "paper_value": "0.01600",
+    "absolute_difference": 9.71445146547012e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed22 wrong_superclass_attraction common_tail_start",
+    "source": "development_behavior.22_P/common_tail_start - 22_O/common_tail_start",
+    "value": -0.018399999999999972,
+    "paper_value": "-0.01840",
+    "absolute_difference": 2.7755575615628914e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed22 wrong_superclass_attraction final_tail",
+    "source": "development_behavior.22_P/final_tail - 22_O/final_tail",
+    "value": 0.007599999999999996,
+    "paper_value": "0.00760",
+    "absolute_difference": 4.336808689942018e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed33 S_true common_tail_start",
+    "source": "development_behavior.33_P/common_tail_start - 33_O/common_tail_start",
+    "value": -0.04685921241530833,
+    "paper_value": "-0.04686",
+    "absolute_difference": 7.875846916721718e-07,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed33 S_true final_tail",
+    "source": "development_behavior.33_P/final_tail - 33_O/final_tail",
+    "value": 0.00014789598399672643,
+    "paper_value": "0.00015",
+    "absolute_difference": 2.1040160032735546e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed33 G_wrong common_tail_start",
+    "source": "development_behavior.33_P/common_tail_start - 33_O/common_tail_start",
+    "value": -0.06220000000000003,
+    "paper_value": "-0.06220",
+    "absolute_difference": 3.469446951953614e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed33 G_wrong final_tail",
+    "source": "development_behavior.33_P/final_tail - 33_O/final_tail",
+    "value": 0.007200000000000095,
+    "paper_value": "0.00720",
+    "absolute_difference": 9.540979117872439e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed33 wrong_superclass_attraction common_tail_start",
+    "source": "development_behavior.33_P/common_tail_start - 33_O/common_tail_start",
+    "value": -0.137,
+    "paper_value": "-0.13700",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed33 wrong_superclass_attraction final_tail",
+    "source": "development_behavior.33_P/final_tail - 33_O/final_tail",
+    "value": -0.0034000000000000002,
+    "paper_value": "-0.00340",
+    "absolute_difference": 4.336808689942018e-19,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed44 S_true common_tail_start",
+    "source": "development_behavior.44_P/common_tail_start - 44_O/common_tail_start",
+    "value": -0.005106994661067177,
+    "paper_value": "-0.00511",
+    "absolute_difference": 3.0053389328231483e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed44 S_true final_tail",
+    "source": "development_behavior.44_P/final_tail - 44_O/final_tail",
+    "value": 0.00631362260755533,
+    "paper_value": "0.00631",
+    "absolute_difference": 3.622607555330698e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed44 G_wrong common_tail_start",
+    "source": "development_behavior.44_P/common_tail_start - 44_O/common_tail_start",
+    "value": 0.009599999999999997,
+    "paper_value": "0.00960",
+    "absolute_difference": 1.734723475976807e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed44 G_wrong final_tail",
+    "source": "development_behavior.44_P/final_tail - 44_O/final_tail",
+    "value": 0.010000000000000009,
+    "paper_value": "0.01000",
+    "absolute_difference": 8.673617379884035e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed44 wrong_superclass_attraction common_tail_start",
+    "source": "development_behavior.44_P/common_tail_start - 44_O/common_tail_start",
+    "value": 0.02100000000000002,
+    "paper_value": "0.02100",
+    "absolute_difference": 1.734723475976807e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed44 wrong_superclass_attraction final_tail",
+    "source": "development_behavior.44_P/final_tail - 44_O/final_tail",
+    "value": -0.0023999999999999994,
+    "paper_value": "-0.00240",
+    "absolute_difference": 4.336808689942018e-19,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed55 S_true common_tail_start",
+    "source": "development_behavior.55_P/common_tail_start - 55_O/common_tail_start",
+    "value": -0.022601298351423826,
+    "paper_value": "-0.02260",
+    "absolute_difference": 1.2983514238278093e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed55 S_true final_tail",
+    "source": "development_behavior.55_P/final_tail - 55_O/final_tail",
+    "value": -0.007680098758256398,
+    "paper_value": "-0.00768",
+    "absolute_difference": 9.875825639823338e-08,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed55 G_wrong common_tail_start",
+    "source": "development_behavior.55_P/common_tail_start - 55_O/common_tail_start",
+    "value": -0.03199999999999997,
+    "paper_value": "-0.03200",
+    "absolute_difference": 2.7755575615628914e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed55 G_wrong final_tail",
+    "source": "development_behavior.55_P/final_tail - 55_O/final_tail",
+    "value": -0.009199999999999986,
+    "paper_value": "-0.00920",
+    "absolute_difference": 1.3877787807814457e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed55 wrong_superclass_attraction common_tail_start",
+    "source": "development_behavior.55_P/common_tail_start - 55_O/common_tail_start",
+    "value": -0.04600000000000004,
+    "paper_value": "-0.04600",
+    "absolute_difference": 4.163336342344337e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Temporal seed55 wrong_superclass_attraction final_tail",
+    "source": "development_behavior.55_P/final_tail - 55_O/final_tail",
+    "value": -0.0068000000000000005,
+    "paper_value": "-0.00680",
+    "absolute_difference": 8.673617379884035e-19,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Text macro CleanP",
+    "source": "generated paper_numbers.json/macros/CleanP",
+    "value": 71.494,
+    "paper_value": "71.494",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 0.000500000001
+  },
+  {
+    "claim": "Text macro CleanO",
+    "source": "generated paper_numbers.json/macros/CleanO",
+    "value": 71.44200000000001,
+    "paper_value": "71.442",
+    "absolute_difference": 1.4210854715202004e-14,
+    "rounding_tolerance": 0.000500000001
+  },
+  {
+    "claim": "Text macro DeltaS",
+    "source": "generated paper_numbers.json/macros/DeltaS",
+    "value": 0.0007195285201428425,
+    "paper_value": "0.00072",
+    "absolute_difference": 4.71479857157525e-07,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Text macro DeltaG",
+    "source": "generated paper_numbers.json/macros/DeltaG",
+    "value": 0.0009200000000000097,
+    "paper_value": "0.00092",
+    "absolute_difference": 9.64939933512099e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Text macro DeltaAttraction",
+    "source": "generated paper_numbers.json/macros/DeltaAttraction",
+    "value": -0.001560000000000003,
+    "paper_value": "-0.00156",
+    "absolute_difference": 3.0357660829594124e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Text macro PairedD",
+    "source": "generated paper_numbers.json/macros/PairedD",
+    "value": 0.019293536602768092,
+    "paper_value": "0.01929",
+    "absolute_difference": 3.536602768090813e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Text macro SeedReference",
+    "source": "generated paper_numbers.json/macros/SeedReference",
+    "value": 0.02725269380330117,
+    "paper_value": "0.02725",
+    "absolute_difference": 2.6938033011701668e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Text macro DExcess",
+    "source": "generated paper_numbers.json/macros/DExcess",
+    "value": -0.007959157200533078,
+    "paper_value": "-0.00796",
+    "absolute_difference": 8.427994669223809e-07,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Text macro DevSStart",
+    "source": "generated paper_numbers.json/macros/DevSStart",
+    "value": -0.028791249857641997,
+    "paper_value": "-0.02879",
+    "absolute_difference": 1.2498576419973928e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Text macro DevSEnd",
+    "source": "generated paper_numbers.json/macros/DevSEnd",
+    "value": 0.0004987745806971699,
+    "paper_value": "0.00050",
+    "absolute_difference": 1.2254193028300763e-06,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Text macro DevGStart",
+    "source": "generated paper_numbers.json/macros/DevGStart",
+    "value": -0.030999999999999993,
+    "paper_value": "-0.03100",
+    "absolute_difference": 6.938893903907228e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Text macro DevGEnd",
+    "source": "generated paper_numbers.json/macros/DevGEnd",
+    "value": 0.0024800000000000156,
+    "paper_value": "0.00248",
+    "absolute_difference": 1.5612511283791264e-17,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Text macro DevAStart",
+    "source": "generated paper_numbers.json/macros/DevAStart",
+    "value": -0.03767999999999999,
+    "paper_value": "-0.03768",
+    "absolute_difference": 6.938893903907228e-18,
+    "rounding_tolerance": 5.000001000000001e-06
+  },
+  {
+    "claim": "Text macro DevAEnd",
+    "source": "generated paper_numbers.json/macros/DevAEnd",
+    "value": -0.00184,
+    "paper_value": "-0.00184",
+    "absolute_difference": 0.0,
+    "rounding_tolerance": 5.000001000000001e-06
+  }
+]

@@ -1,0 +1,130 @@
+\section{Exact growth times and training recipe}
+\label{app:growth}
+Table~\ref{tab:growth} gives completed global epochs at insertion. The inserted block becomes active for training in the next epoch. Stage 4 insertion defines common-tail entry, so the final epoch is exactly 80 epochs later. The first event also defines the shared prefix for P, O, and S.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Observed progressive growth times. All events satisfy P5 naturally; forced events are zero for every seed.}
+\label{tab:growth}\input{tables/growth}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=.92\linewidth]{figures/fig2_growth.pdf}
+\caption{Active progressive block counts for all seeds. Labels identify each stage's insertion epoch; shading denotes the common 80-epoch tail. One-shot growth, omitted from the curves, reaches eight blocks at the first event of each row.}
+\label{fig:growth}
+\end{figure}
+
+Normalization uses RGB means $(0.5071,0.4867,0.4408)$ and standard deviations $(0.2675,0.2565,0.2761)$. Image values are scaled to $[0,1]$ before normalization. The ordered palette maps superclass IDs 0--19 to the uint8 RGB triples in Table~\ref{tab:palette}. The dataset's fine-to-coarse mapping is used without redefining superclass identities.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Fixed cue palette. The patch is inserted after spatial augmentation and before normalization.}
+\label{tab:palette}
+\begin{tabular}{rrrrrrrr}
+\toprule
+ID & R & G & B & ID & R & G & B \\
+\midrule
+0&230&25&75&10&0&128&128\\
+1&60&180&75&11&220&190&255\\
+2&255&225&25&12&170&110&40\\
+3&0&130&200&13&255&250&200\\
+4&245&130&48&14&128&0&0\\
+5&145&30&180&15&170&255&195\\
+6&70&240&240&16&128&128&0\\
+7&240&50&230&17&255&215&180\\
+8&210&245&60&18&0&0&128\\
+9&250&190&212&19&128&128&128\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For completed epoch $e\in\{1,\ldots,5\}$, the warmup learning rate is $0.01+0.09(e-1)/4$. For tail position $k\in\{1,\ldots,80\}$, it is
+\begin{equation}
+\eta_k=10^{-5}+\frac{0.1-10^{-5}}{2}\left[1+\cos\left(\pi\frac{k-1}{79}\right)\right].
+\end{equation}
+Thus the first and last tail epochs use the two stated endpoints exactly. The 50-epoch growth cap is a fallback only; natural P5 takes precedence if both conditions coincide.
+
+The split and probe RNG seeds are 41001 and 41002. Initialization, insertion, minibatch, augmentation, and cue streams have separate configured bases 42000 through 46000; the evaluation-cue seed is 47001. Namespace construction and saved indices, rather than these scalar values alone, define the realized plans. The locked JSON and source specify the complete construction.
+
+\FloatBarrier
+\section{Every final seed and paired difference}
+\label{app:seeds}
+Table~\ref{tab:allseeds} preserves all final runs. Accuracies are proportions, not percentages. P, O, DR, DZ, and S refer to Table~\ref{tab:arms}. No row is an intermediate checkpoint or a development evaluation. Cross-entropy and the remaining endpoints for every run are included in the machine-readable evaluation records.
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4.5pt}
+\caption{Final official-test seed-level observations for all 25 runs. Attraction is the fraction of wrong-cue predictions assigned to the wrong cue's superclass.}
+\label{tab:allseeds}\input{tables/all_seeds}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{All five primary paired differences, P minus O. The sign consistency screen uses unrounded values.}
+\label{tab:pairedseeds}\input{tables/paired_seeds}
+\end{table}
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{figures/fig4_conditions.pdf}
+\caption{Final test accuracies under each cue condition. Points show seeds; connected horizontal marks show arm means. The full percentage axis retains the size of cue interventions relative to the small between-arm differences.}
+\label{fig:conditions}
+\end{figure}
+
+\FloatBarrier
+\section{Additional geometry and temporal diagnostics}
+\label{app:geometry}
+Table~\ref{tab:additional} reports the prespecified primary endpoint with selected secondary layouts. Spatial features and pooled features answer different questions. Pairwise distances share training runs and are not independent replicates; no endpoint search or new success threshold is applied here.
+
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Mean CKA dissimilarities at other endpoints and under GAP. P/O uses five paired seeds; each within-arm mean uses ten dependent pairs.}
+\label{tab:additional}\input{tables/additional_cka}
+\end{table}
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{figures/fig7_drift.pdf}
+\caption{Stage-2 spatial drift from the shared shallow checkpoint, including the shallow continuation control. The initial self-distance is zero by construction. Lines join saved observations and are not continuously sampled trajectories. Drift can occur without adding depth, as shown by S.}
+\label{fig:drift}
+\end{figure}
+
+The two development behavior endpoints in Table~\ref{tab:temporal} evaluate the same fixed development sample. They complement the final official-test result without using test observations for intermediate checkpoint selection. Tail-start differences are not substituted for the prespecified final endpoints.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Development P-minus-O differences at common-tail entry and completion. The two observations do not establish intermediate behavior.}
+\label{tab:temporal}\input{tables/temporal}
+\end{table}
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=\linewidth]{figures/fig9_learning.pdf}
+\caption{All five primary-arm optimization histories. Training loss is measured with sampled training cues and augmentation; development loss is clean. Every seed is shown, so curves are not selected for visual effect. The shared prefix is logically present in both histories but physically trained once.}
+\label{fig:learning}
+\end{figure}
+
+\FloatBarrier
+\section{Resource accounting and verification}
+\label{app:compute}
+The hardware is an Apple M4 with 24 GB memory; the recorded environment uses Python 3.12.13, PyTorch 2.14.0, and torchvision 0.29.0, with MPS float32 training. CPU process time and synchronized wall time are distinct quantities. Timing reflects this sequential local execution and can include host interruptions; it is not a controlled hardware-efficiency benchmark.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Logical architecture exposure derived from saved epoch histories. Block-epochs sum the number of active residual blocks across completed training epochs.}
+\label{tab:compute}\input{tables/compute}
+\end{table}
+
+\begin{figure}[htbp]
+\centering\includegraphics[width=.90\linewidth]{figures/fig8_compute.pdf}
+\caption{Exposure and recorded physical wall time for all runs. P/O are matched in global epochs, not block-epochs or full-depth epochs. O and S reuse a shared prefix, so their physical times exclude its execution. The three panels must not be interpreted as equivalent compute measures.}
+\label{fig:compute}
+\end{figure}
+
+\FloatBarrier
+The historical final-delivery audit independently recomputed metrics from 100 final prediction archives (25 runs $\times$ four conditions), with maximum behavioral discrepancy zero. It recomputed the five primary P/O and twenty within-P/O stage-2 Gram comparisons, with maximum CKA discrepancy $1.89\times10^{-15}$, and checked 110 checkpoint/snapshot hashes. Exact save/resume and insertion tests were recorded separately. These checks establish consistency with stored artifacts; they do not enlarge the five-seed experiment.
+
+Publication preparation leaves scientific sources and outcomes unchanged. The compact archive's \texttt{verify\_paper.py} recomputes aggregate results and rounding, checks decision rules, and validates its included file-hash manifest. The figure generator recreates nine figures and the tables from stored observations. Full model re-evaluation requires CIFAR-100 data and trained states outside this package.
+
+The authoritative configuration SHA256 is
+\begin{center}\small\ttfamily
+75cf381d6cdd8717090aec348f6bc8eeed48\\
+38da95fe8423a75761019faf4f29
+\end{center}
+This canonical-JSON hash identifies the locked configuration; supplementary file hashes identify the distributed copies. Source-at-lock files and documented amendments distinguish pre-result decisions from later reporting.

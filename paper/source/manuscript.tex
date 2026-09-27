@@ -1,0 +1,208 @@
+\begin{abstract}
+Does adding residual blocks gradually leave a persistent signature in cue reliance when the final architecture and subsequent training schedule are shared? We compare progressive and one-shot growth from the same shallow checkpoint on CIFAR-100, using a synthetic superclass-color cue and five paired training seeds. Blocks are inserted as identity maps, data and augmentation plans are matched by global epoch, and both arms receive an 80-epoch common training tail after the progressive arm reaches full depth. Three additional controls bring the study to 25 completed runs. At the start of the common tail, progressive growth has lower development-set cue sensitivity; these differences are much smaller at the tail's end. Final clean test accuracy is \CleanP\% versus \CleanO\%. Progressive-minus-one-shot differences in true-class probability sensitivity, aligned-to-wrong accuracy gap, and wrong-superclass attraction are \DeltaS, \DeltaG, and \DeltaAttraction. None meets the effect-size and seed-consistency screens fixed before the main results. Primary stage-2 spatial CKA distance is \PairedD, below the symmetric across-seed reference of \SeedReference. This is bounded negative evidence for persistent separation under the tested protocol, not an equivalence result. Unequal full-depth exposure, shared initialization, five seeds, and one artificial cue limit the interpretation. We release a reproducible manuscript package with all seed-level results and explicit numerical provenance.
+\end{abstract}
+
+\section{Introduction}
+Neural networks that end with the same architecture can arrive there through different training histories. Growing depth during training changes when parameters begin learning, which intermediate representations they receive, and how long the full architecture is optimized. Function-preserving transformations make it possible to study such histories without an immediate discontinuity in predictions \citep{chen2016net2net,wei2016morphism}. They do not, however, imply that subsequent optimization or cue use is preserved.
+
+We study a narrow version of this question: after a shared shallow training prefix, does adding four residual blocks one at a time produce a lasting difference from inserting all four together? The endpoint architecture, global-epoch data plans, and final learning-rate schedule are matched. The intervention is the growth schedule, including the differences in block age and full-depth exposure that it creates. We measure both responses to a controlled input cue and representation similarity, because neither accuracy nor a geometric similarity score alone identifies how predictions depend on that cue.
+
+The task is CIFAR-100 fine-label classification with a small color patch correlated with the label's superclass. The patch narrows the possible fine labels but does not determine the target by itself. Changing only the patch at evaluation makes cue response directly measurable. Our two primary arms branch from an identical checkpoint, use identity-initialized residual insertions, and continue for 80 common epochs after progressive growth finishes. Deep-from-start and shallow-continuation arms provide context without replacing this paired comparison.
+
+The main result is a separation between early and final observations. At common-tail entry, development-set cue-response differences favor less cue sensitivity in the progressive arm. After the tail, the three prespecified final behavioral differences are small and inconsistent in sign across seeds. The primary geometric difference is also below its prespecified reference. Smaller differences in cross-entropy and the clean-to-wrong accuracy gap remain and are reported rather than treated as proof that the two procedures are identical.
+
+Our contribution is a controlled empirical result with an auditable boundary on its interpretation: a paired growth-history experiment, a joint behavioral and geometric evaluation, and complete accounting for all five seeds. We do not propose a new general growth mechanism or establish that growth history is irrelevant. The experimental protocol was locked locally before the main paired results were observed; it was not externally preregistered. The decision thresholds were practical screens for allocating further research effort, not significance tests.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=.86\linewidth]{figures/fig1_concept.pdf}
+\caption{Primary comparison. Both arms inherit the same shallow weights, optimizer state, and batch-normalization state. Progressive growth adds one identity block per clean-development plateau event; one-shot growth adds all four at the first event. The common tail aligns later training, while earlier block ages and full-depth exposure remain different.}
+\label{fig:concept}
+\end{figure}
+
+\section{Related work}
+\paragraph{Growing networks.}
+Residual learning provides the architectural basis for this experiment \citep{he2016resnet}. Net2Net and Network Morphism established transformations that preserve network functions while changing architecture \citep{chen2016net2net,wei2016morphism}. Gradual DropIn introduces layers during training \citep{smith2015dropin}, and AutoGrow searches depth by expanding shallow convolutional networks, including residual architectures \citep{wen2020autogrow}. AutoGrow's comparison of growth policies also cautions against assuming that growth after a plateau is intrinsically preferable. Greedy layerwise learning trains successive modules using auxiliary objectives \citep{belilovsky2019greedy}; our active parameters remain jointly trained with a single classification objective. Automated progressive learning studies efficient vision-Transformer training \citep{li2022autoprog}. These are direct precedents for growth and staged learning. Our fixed target and shared-checkpoint comparison ask a different empirical question from depth discovery or acceleration.
+
+\paragraph{History and inductive bias.}
+Critical-learning-period experiments show that early training conditions can influence later learning \citep{achille2019critical}, and deep-linear models isolate dependencies on depth, data structure, and feature competition \citep{kleinman2024critical}. Implicit-bias analysis shows how optimization can select solutions under specific assumptions, for example separable linear prediction \citep{soudry2018implicit}. These results motivate history-sensitive evaluation but are not theorems about our BN-equipped residual model. MIDAS studies an inductive bias of stacking in language models, including downstream reasoning behavior \citep{saunshi2024midas}. Analysis of depth-grown Transformers examines depth utilization and residual-stream structure \citep{kapl2025depth}. Their tasks, transformations, and architectures differ from identity insertion here; our experiment neither tests their mechanisms nor contradicts their findings.
+
+\paragraph{Recent growth studies and scope.}
+Work appearing in 2025 examines when and how to expand pretrained-model capacity \citep{wang2025grow}. In 2026, \citet{kapl2026looping} connect depth growth and looping through iterative computation in language models; \citet{butkus2026breadth} optimize breadth, depth, and recurrent time under resource costs; and \citet{lillo2026stability} analyze the integration and optimization stability of newly grown capacity. The last study is particularly relevant to our inability to separate block age from growth history. These studies preclude a broad novelty claim about growth-induced bias or resource-dependent solutions. Our contribution is the specific paired CIFAR-100 characterization and its negative final screens. The search was updated through September 2026 but remains targeted rather than systematic.
+
+\paragraph{Cue reliance and representation similarity.}
+Shortcut learning motivates examining behavior under changes to a predictive cue \citep{geirhos2020shortcut}. Group-shift analysis separates average performance from worst-group generalization \citep{sagawa2020groupdro}, while background interventions test contextual image dependence \citep{xiao2020background}. Our artificial superclass patch measures a narrower intervention and does not reproduce those benchmarks. Linear CKA compares representations across models \citep{kornblith2019cka}; wide/deep network analysis shows why geometry must be interpreted in relation to architecture and dominant components \citep{nguyen2021wide}. CKA also has documented sensitivities and can change without corresponding behavioral change \citep{davari2022cka}. Analytical work distinguishes functional and representational similarity \citep{braun2025solutions}. We therefore keep cue response, accuracy, representation geometry, and parameter identity as separate claims.
+
+\section{Research question and hypothesis}
+The primary question is whether sequential identity-initialized residual growth leaves persistent behavioral or geometric differences relative to one-shot growth from an identical shallow checkpoint. The locally designated hypothesis H2 concerns this paired schedule contrast. Persistence is operationalized at the final checkpoint after the common 80-epoch tail, not at any favorable intermediate timepoint. The prespecified screens in Section~\ref{sec:metrics} define the practical signal that would warrant further replication. They do not form a mathematical null hypothesis of identical solutions. The O-versus-DZ contrast, designated H1 in the experiment records, is secondary and addresses a different history comparison.
+
+\section{Experimental design}
+\label{sec:design}
+\subsection{Data and cue intervention}
+CIFAR-100 contains 100 fine classes grouped into 20 superclasses \citep{krizhevsky2009cifar}. From the official training set, a stratified split assigns 425 images per fine class to training, 50 to development, and 25 to a fixed representation probe: 42,500, 5,000, and 2,500 images, respectively. The official 10,000-image test set is opened only after all 25 training runs complete. We use all test examples at the final checkpoint and do not select checkpoints by test performance.
+
+Training applies a random $32\times32$ crop after four pixels of zero padding, then horizontal flipping with probability 0.5. A $4\times4$ patch is placed at the top left after augmentation and before normalization. Its color encodes the true superclass with probability 0.9; otherwise it encodes one of the other 19 superclasses uniformly. The target always remains the fine label. A fixed 20-color palette, normalization constants, split indices, and independent random streams are included in the supplementary package.
+
+Evaluation has four conditions: \clean\ has no patch; \cuealigned\ uses the true superclass; \indep\ samples uniformly from all 20 superclass IDs; and \wrong\ uses $(c+1)\bmod20$ for true superclass $c$. All pixels outside the patch are identical between paired conditions. The wrong-cue mapping is fixed rather than averaged over all wrong classes. These conditions measure controlled cue response and do not establish general out-of-distribution robustness.
+
+Split indices are disjoint, but source images contain four exact-pixel train/development duplicate pairs and two train/probe pairs. Eight further pairs occur within training. These were recorded in the pre-run data audit; splits were not changed after observing results. A train/test pixel-duplicate scan was not performed. Thus index separation should not be read as a claim of complete content-level separation.
+
+\subsection{Architecture and function-preserving insertion}
+The network uses torchvision-style ResNet BasicBlocks trained from scratch. A $3\times3$ convolution with 64 channels, stride 1, batch normalization (BN), and ReLU replaces the ImageNet stem; there is no initial max pool. Four stages have widths 64, 128, 256, and 512. The base has block counts $[1,1,1,1]$ and the target $[2,2,2,2]$. All transition blocks are present from the start. Growth inserts each stage's second, shape-preserving block in stage order 1 through 4.
+
+In a newly inserted block, the final BN scale and bias are zero. Its residual branch is therefore initially zero and, on its nonnegative post-ReLU input $x$,
+\begin{equation}
+\operatorname{ReLU}(x+F(x))=\operatorname{ReLU}(x)=x.
+\end{equation}
+Other branch weights use standard Kaiming initialization. Insertions preserve existing parameters and optimizer momentum; each new parameter is registered once with fresh optimizer state. Logits and existing endpoints are checked after every insertion on a fixed 16-image development batch with absolute and relative tolerances $10^{-5}$. Training- and evaluation-mode identity checks preserve diagnostic BN state. Identity at insertion is an implementation property, not evidence that later training trajectories coincide.
+
+\section{Growth protocol}
+\label{sec:schedules}
+The plateau rule, denoted P5, monitors clean development cross-entropy. Epoch 5 initializes the best loss; subsequent epochs count as improving only if they reduce it by at least $10^{-4}$. Five consecutive nonimproving epochs trigger growth. After insertion, the best loss is reset to the recomputed clean development loss and patience to zero. A cap of 50 epochs since the previous insertion, or epoch 0 for the first insertion, forces growth if needed. No forced insertion occurred in these runs.
+
+At the first trigger, a single shallow checkpoint is shared between the primary arms and the shallow control. \Pmethod\ adds one block per P5 event. \Omethod\ inserts all four at the first event. The shared checkpoint includes weights, BN state, optimizer state, and data state. Added blocks have predetermined per-seed, per-stage initialization. Let $g_s$ be the epoch of the progressive arm's fourth insertion for seed $s$. All five arms for that seed terminate at $g_s+80$ and use the same 80-epoch cosine tail beginning at $g_s+1$.
+
+\begin{table}[t]
+\centering\small
+\caption{All experimental arms. Only P versus O is the primary growth-history comparison. DR, DZ, and S provide explanatory context.}
+\label{tab:arms}
+\begin{tabular}{@{}lp{.32\linewidth}p{.43\linewidth}@{}}
+\toprule
+Arm & Initial state & Depth schedule \\
+\midrule
+P: Progressive & Shared trained shallow prefix & One identity block at each P5 event \\
+O: One-shot & Same prefix as P & Four identity blocks at the first P5 event \\
+DR: Deep-random & Deep from epoch 0 & Standard random residual initialization \\
+DZ: Deep-zerores & Deep from epoch 0 & Second blocks start with zero residuals \\
+S: Shallow & Same prefix as P & Remains $[1,1,1,1]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:arms} describes the three contextual controls. Common stem, first blocks, and classifier initialization are shared within a seed, including the deep-from-start controls. The shallow arm has a different final parameter count and is not a matched-architecture comparator. Differences between O and DZ address training before the shared checkpoint; they cannot substitute for P versus O.
+
+\subsection{Optimization, pairing, and protocol integrity}
+We use seeds 11, 22, 33, 44, and 55, and SGD with batch size 128, momentum 0.9, Nesterov updates, and weight decay $5\times10^{-4}$ on all active trainable parameters, including BN and biases. The final minibatch contains four examples and is retained. Learning rate increases linearly from 0.01 to 0.1 over epochs 1--5, stays at 0.1 during growth, and follows a cosine schedule from 0.1 to $10^{-5}$ over the common tail. Insertion does not restart the learning rate.
+
+Independent PCG64 random-stream namespaces govern initialization, insertion, sample order, augmentation, and cue assignments. Within a seed, arms consume identical plans at the same global epoch; growth cannot advance the data random stream. Plans and completed minibatch cursors are checkpointed and hashed. Training uses float32 on an Apple M4 MPS backend. We do not claim bitwise reproducibility across hardware.
+
+The local protocol lock predates the main paired results. An operational process handoff and a technical correction canonicalizing the equivalent device names \texttt{mps} and \texttt{mps:0} were documented after lock, while only the initial shared-prefix epochs had been observed. Neither altered the model, data, schedule, metrics, or decision margins. Original and amended sources are retained. All five seeds and five arms completed; there was no seed replacement, accuracy gate, or test-based repair.
+
+\section{Metrics and prespecified screens}
+\label{sec:metrics}
+\subsection{Behavior}
+For image $i$ with fine label $y_i$, write $p_i^a(y_i)$ and $p_i^w(y_i)$ for true-label probabilities under aligned and wrong cues. In addition to fine-label accuracy and natural-log cross-entropy in all four conditions, we measure
+\begin{align}
+\st &= \frac{1}{N}\sum_{i=1}^N |p_i^a(y_i)-p_i^w(y_i)|,\\
+\gw &= \operatorname{acc}(\cuealigned)-\operatorname{acc}(\wrong),\qquad
+\gc = \operatorname{acc}(\clean)-\operatorname{acc}(\wrong),\\
+\att &= \frac{1}{N}\sum_{i=1}^N \mathbf{1}\{c(\hat y_i^w)=w_i\}.
+\end{align}
+Here $c(\hat y_i^w)$ is the predicted fine label's superclass and $w_i$ is the wrong cue ID. Prediction flip is the fraction of images whose aligned and wrong fine-label predictions differ. Lower sensitivity alone need not mean a better classifier: a model can be insensitive because it fails to learn either signal.
+
+For endpoint $m$, the paired difference is $\Delta_{s,m}=m(P_s)-m(O_s)$. A behavioral screen passes if at least one of $\st$, $\gw$, and $\att$ has an absolute mean paired difference of at least 0.02, 0.02, or 0.03, respectively, with at least four of five seed differences sharing the mean's sign. We apply the margin to $|\overline{\Delta}_m|$, not to the mean of absolute differences. A zero difference does not count toward sign consistency. A clean accuracy difference of at least 0.02 flags possible optimization/performance confounding.
+
+These practical margins were fixed before the main results. They are neither calibrated hypothesis tests nor equivalence bounds. We report sample standard deviations and descriptive paired 95\% intervals $\overline{\Delta}\pm t_{.975,4}s_\Delta/\sqrt{5}$. With only five training seeds, the independent, approximately normal seed-difference assumptions are difficult to assess. These intervals have no multiplicity correction and support no familywise significance claim. The split and test sample are fixed across seeds, so they do not quantify uncertainty over datasets.
+
+\subsection{Representation geometry}
+The primary representation is the output of stage 2 on all 2,500 fixed clean probe images. Each image is a row in $X\in\mathbb{R}^{2500\times(CHW)}$; spatial locations are flattened into features, not treated as independent observations. Let $H=I-\mathbf{1}\mathbf{1}^{\mathsf T}/N$, $K=HXX^{\mathsf T}H$, and $L=HYY^{\mathsf T}H$. Biased centered linear CKA and its dissimilarity are
+\begin{equation}
+\operatorname{CKA}(X,Y)=\frac{\langle K,L\rangle_F}{\|K\|_F\|L\|_F},
+\qquad D(X,Y)=1-\operatorname{CKA}(X,Y).
+\end{equation}
+Calculations use CPU float64. Zero centered Gram matrices are undefined, not replaced by artificial similarities. Global-average-pooled (GAP) and other-stage results are secondary.
+
+The paired distances $D(P_s,O_s)$ are compared with the symmetric seed reference
+\begin{equation}
+R=\frac12\left[\frac1{10}\sum_{s<t}D(P_s,P_t)+
+                    \frac1{10}\sum_{s<t}D(O_s,O_t)\right].
+\end{equation}
+The representation screen requires mean paired $D\geq R+0.02$ and at least four of five paired distances above $R$. The ten within-arm pairs share seeds; the twenty reference distances are dependent observations and receive no independent-pair standard error or significance test. Shared initialization can make paired representations closer than different-seed representations, so this reference is descriptive rather than a null distribution.
+
+Either a behavioral or a representation screen could justify further replication under the locked decision rule. Failure of both yields the recorded resource-allocation decision \texttt{STOP\_H2}. This label describes the next-step decision for this protocol and does not prove the absence of history effects.
+
+\section{Results}
+\subsection{Growth completes naturally across all seeds}
+Progressive growth reaches full depth at epochs 43--63; final checkpoints occur at epochs 123--143 (Appendix~\ref{app:growth}). All 20 progressive insertion events are natural P5 events. The two primary arms have identical global-epoch exposure within each seed and 80 common-tail epochs, but O has 105--112 total full-depth epochs versus 80 for P. This difference is part of the treatment and constrains causal interpretation.
+
+\subsection{Final behavioral separation is small}
+\label{sec:behavior}
+Mean clean accuracy is \CleanP\% for P and \CleanO\% for O, a difference of 0.052 percentage points. Both benefit from aligned cues and perform worse under wrong cues (Table~\ref{tab:behavior}). The absolute cue effects within each arm are much larger than the differences between growth schedules: the aligned-to-wrong accuracy gaps are about 14.6 and 14.5 percentage points.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{3.2pt}
+\caption{Final test results, five seeds. Arm entries are mean $\pm$ sample SD; $\Delta$ is P minus O. Accuracies and probabilities are fractions; cross-entropy (CE) is in nats. Intervals describe paired seed differences and are not adjusted for multiple endpoints.}
+\label{tab:behavior}
+\input{tables/behavior}
+\end{table}
+
+The three screened paired means are $\Delta\st=\DeltaS$, $\Delta\gw=\DeltaG$, and $\Delta\att=\DeltaAttraction$. Sign consistency is 3/5, 2/5, and 3/5, respectively, below the required 4/5; their magnitudes are also below their respective margins (Figure~\ref{fig:paired}). None passes. The clean-accuracy confound screen does not trigger. This last observation only rules out a large clean-accuracy gap under the chosen threshold; it does not establish identical optimization or prediction functions.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{figures/fig3_final_paired.pdf}
+\caption{Every seed's final P-minus-O behavioral difference. Dashed lines show the positive and negative practical margins fixed before the main results. Both size and sign-consistency requirements fail. Each panel includes zero and the full screening range.}
+\label{fig:paired}
+\end{figure}
+
+Nonzero secondary differences remain. The mean clean-to-wrong gap is larger for P by 0.00348 (descriptive interval $[0.00058,0.00638]$). P also has higher mean clean, independent, and wrong-cue cross-entropy by 0.01805, 0.02188, and 0.02014 nats. Their descriptive intervals exclude zero, but these endpoints were not alternative success criteria. They qualify any claim that the arms are identical; they do not turn the failed primary screens into positive evidence under a revised rule. Full seed-level values are in Appendix~\ref{app:seeds}.
+
+\subsection{Primary paired geometry is closer than the seed reference}
+The mean stage-2 spatial distance is $\PairedD$, compared with within-P and within-O means of 0.02849 and 0.02602 (Table~\ref{tab:geometry}). The symmetric reference is $R=\SeedReference$, giving excess $\DExcess$ instead of the required positive 0.02. No paired seed distance exceeds $R$. The representation screen therefore fails in both magnitude and consistency.
+
+\begin{table}[t]
+\centering\small
+\caption{Stage-2 spatial CKA dissimilarity $D=1-\mathrm{CKA}$. SD and ranges summarize observed distances. Within-arm rows contain dependent seed pairs, not ten independent training replicates.}
+\label{tab:geometry}
+\input{tables/geometry}
+\end{table}
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{figures/fig5_geometry.pdf}
+\caption{Primary probe geometry with all observed distances. Solid short bars mark group means. The dotted line is the symmetric P/O seed reference; the dashed line adds the locked 0.02 margin. Paired P/O distances are below the reference. DR and DZ provide additional across-seed context.}
+\label{fig:geometry}
+\end{figure}
+
+This finding is compatible with the influence of shared initialization. It does not show equal representations, equivalent functions, or identical mechanisms. In the secondary stage-2 GAP analysis, mean paired $D=0.02002$ is also below the within-P and within-O means of 0.03586 and 0.03052. Other stages have different absolute distances (Appendix~\ref{app:geometry}); those scales were not used to choose a replacement primary endpoint.
+
+\subsection{Contextual controls and resources}
+The deep-random, deep-zerores, and shallow controls have mean clean accuracies of 71.874\%, 71.422\%, and 69.716\%, respectively. These descriptive comparisons show the performance context of the primary arms. They cannot establish that progressive growth improves on one-shot growth: DR and DZ differ in earlier architecture exposure, and S remains smaller. All 25 final outcomes are retained.
+
+Recorded physical training and intermediate-development time totals 84.391 hours. Completed enclosing script invocations total 85.284 hours and include nested work, so these totals must not be added. The shared prefix is physically trained once per seed and logically belongs to P, O, and S. Per-arm wall times consequently are not fair standalone speed comparisons. P uses 876--961 block-epochs and O uses 932--1,020; block-epochs are not FLOPs because stage widths and spatial resolutions differ. Appendix~\ref{app:compute} reports the resource accounting. No energy or GPU utilization-time measurement was made.
+
+\section{Transient versus persistent effects}
+\label{sec:temporal}
+At common-tail entry, development P-minus-O means are $\DevSStart$ for $\st$, $\DevGStart$ for $\gw$, and $\DevAStart$ for $\att$. At tail end they are $\DevSEnd$, $\DevGEnd$, and $\DevAEnd$. Thus mean cue-response differences are much smaller at the later observation (Figure~\ref{fig:temporal}).
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{figures/fig6_transient.pdf}
+\caption{Secondary development-set persistence diagnostic. Colored points show five seeds and black diamonds their mean. There are exactly two behavior measurements per seed: common-tail start and end. Connecting lines guide the eye; they do not establish a monotonic trajectory, an intermediate timescale, or a causal mechanism.}
+\label{fig:temporal}
+\end{figure}
+
+These are development observations, not intermediate official-test results. Growth also uses clean development loss, so this set is not an untouched evaluation sample. The measurements support attenuation at the two observed endpoints, but do not isolate why it occurs. The common tail, learning-rate decay, unequal earlier full-depth training, and adaptation of new blocks are not separately randomized. Sparse representation drift and all-seed learning curves are retained in Appendix~\ref{app:geometry}.
+
+\section{Discussion}
+The prespecified final screens fail jointly, while the development diagnostic shows larger earlier differences. Together, the observations support a restricted statement: under this shared-prefix, identity-insertion, long-common-tail protocol, progressive growth does not produce the targeted final separation in measured cue response or primary representation geometry. The recorded \texttt{STOP\_H2} decision is therefore preserved.
+
+The strongest alternative interpretation is that the pairing and tail make persistence harder to observe: a shared checkpoint can align representations, and extended common training may reduce differences that were larger earlier. The experiment is designed to measure persistence after that tail, not to compare every training horizon. It cannot determine whether a shorter tail, another cue, a different growth order, or another optimizer would behave similarly. Those possibilities do not alter the present outcome.
+
+\section{Limitations}
+Equal sample and global-epoch exposure does not match compute, parameter age, total full-depth exposure, momentum history, or BN statistics. The study estimates the effect of the complete growth schedules, not an isolated architectural-memory mechanism. Only five seeds are available, all on one fixed dataset split; the adaptive plateau times themselves vary by seed. The small synthetic color patch is a controlled shortcut, not a comprehensive test of robustness, fairness, or natural-background invariance. CKA is a coarse geometric measure with invariances and sensitivities; its agreement with small behavioral differences is not a mechanistic identification. Exact source-image duplicates cross the train/development and train/probe boundaries. Finally, the measured final loss and $\gc$ differences prevent an unqualified equivalence claim even though the practical screens fail.
+
+Reporting this bounded negative result avoids selecting only favorable training seeds, endpoints, or timepoints. The appropriate evidence package includes the pre-result rule, every seed, secondary effects that remain, and the missing controls. New experiments would answer new questions; they are not required to change or rescue the locked interpretation of this one.
+
+\section{Conclusion}
+Starting from the same shallow checkpoint, progressive and one-shot residual growth show larger development cue-response differences at common-tail entry than at its end. After 80 shared epochs, neither the prespecified behavioral screens nor the primary stage-2 geometry screen supports persistent separation. Small loss and secondary behavioral differences remain. The result bounds this specific claim under a controlled CIFAR-100 protocol; it does not demonstrate statistical equivalence or the universal absence of growth-history effects.
+
+\section*{Reproducibility statement}
+The accompanying anonymous archive contains the manuscript source, vector figures, generated tables, per-seed evaluation records, representation summaries, reduced training histories, original training and analysis source, exact split and cue plans, and the locked protocol with its documented amendments. A numerical verifier checks the manuscript's generated quantities against the stored records. Figures and tables are regenerated without training or opening test images. Large checkpoints, prediction arrays, Gram caches, and the original image archive remain outside this compact package; therefore it supports aggregate-result reproduction rather than independent re-evaluation of all models. A prior local audit recomputed all 100 final condition/run prediction archives and 25 primary Gram comparisons and verified 110 checkpoint/snapshot hashes. These historical checks are distinguished from the manuscript build checks.
+
+\section*{Statement on AI assistance}
+An AI coding assistant was used for manuscript drafting, source checking, numerical cross-checks, and preparation of reproducibility materials. Experimental values in this manuscript are taken from the recorded run artifacts. AI assistance is not a substitute for author review and responsibility for the work.
+
+\bibliography{references}
+\bibliographystyle{tmlr}
+
+\appendix
+\input{appendix}

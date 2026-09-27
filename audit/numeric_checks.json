@@ -1,0 +1,4814 @@
+[
+  {
+    "claim": "PROGRESSIVE_P5 CLEAN.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 CLEAN.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 CLEAN.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 CLEAN.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 CLEAN.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 CLEAN.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 CLEAN.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 CLEAN.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 CLEAN.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 CLEAN.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 CLEAN.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 CLEAN.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM CLEAN.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM CLEAN.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM CLEAN.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM CLEAN.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM CLEAN.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM CLEAN.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES CLEAN.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES CLEAN.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES CLEAN.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES CLEAN.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES CLEAN.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES CLEAN.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE CLEAN.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE CLEAN.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE CLEAN.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE CLEAN.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE CLEAN.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE CLEAN.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired CLEAN.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired CLEAN.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired CLEAN.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired CLEAN.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired CLEAN.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired CLEAN.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 CLEAN.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 CLEAN.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 CLEAN.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 CLEAN.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 CLEAN.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 CLEAN.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 CLEAN.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 CLEAN.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 CLEAN.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 CLEAN.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 CLEAN.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 CLEAN.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM CLEAN.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM CLEAN.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM CLEAN.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM CLEAN.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM CLEAN.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM CLEAN.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES CLEAN.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES CLEAN.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES CLEAN.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES CLEAN.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES CLEAN.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES CLEAN.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE CLEAN.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE CLEAN.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE CLEAN.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE CLEAN.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE CLEAN.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE CLEAN.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired CLEAN.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired CLEAN.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired CLEAN.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired CLEAN.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired CLEAN.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired CLEAN.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 ALIGNED.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 ALIGNED.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 ALIGNED.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 ALIGNED.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 ALIGNED.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 ALIGNED.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 ALIGNED.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 ALIGNED.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 ALIGNED.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 ALIGNED.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 ALIGNED.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 ALIGNED.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM ALIGNED.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM ALIGNED.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM ALIGNED.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM ALIGNED.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM ALIGNED.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM ALIGNED.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES ALIGNED.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES ALIGNED.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES ALIGNED.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES ALIGNED.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES ALIGNED.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES ALIGNED.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE ALIGNED.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE ALIGNED.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE ALIGNED.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE ALIGNED.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE ALIGNED.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE ALIGNED.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired ALIGNED.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired ALIGNED.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired ALIGNED.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired ALIGNED.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired ALIGNED.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired ALIGNED.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 ALIGNED.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 ALIGNED.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 ALIGNED.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 ALIGNED.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 ALIGNED.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 ALIGNED.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 ALIGNED.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 ALIGNED.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 ALIGNED.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 ALIGNED.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 ALIGNED.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 ALIGNED.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM ALIGNED.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM ALIGNED.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM ALIGNED.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM ALIGNED.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM ALIGNED.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM ALIGNED.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES ALIGNED.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES ALIGNED.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES ALIGNED.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES ALIGNED.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES ALIGNED.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES ALIGNED.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE ALIGNED.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE ALIGNED.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE ALIGNED.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE ALIGNED.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE ALIGNED.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE ALIGNED.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired ALIGNED.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired ALIGNED.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired ALIGNED.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired ALIGNED.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired ALIGNED.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired ALIGNED.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 INDEPENDENT.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 INDEPENDENT.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 INDEPENDENT.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 INDEPENDENT.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 INDEPENDENT.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 INDEPENDENT.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 INDEPENDENT.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 INDEPENDENT.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 INDEPENDENT.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 INDEPENDENT.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 INDEPENDENT.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 INDEPENDENT.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM INDEPENDENT.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM INDEPENDENT.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM INDEPENDENT.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM INDEPENDENT.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM INDEPENDENT.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM INDEPENDENT.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES INDEPENDENT.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES INDEPENDENT.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES INDEPENDENT.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES INDEPENDENT.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES INDEPENDENT.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES INDEPENDENT.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE INDEPENDENT.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE INDEPENDENT.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE INDEPENDENT.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE INDEPENDENT.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE INDEPENDENT.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE INDEPENDENT.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired INDEPENDENT.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired INDEPENDENT.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired INDEPENDENT.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired INDEPENDENT.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired INDEPENDENT.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired INDEPENDENT.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 INDEPENDENT.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 INDEPENDENT.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 INDEPENDENT.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 INDEPENDENT.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 INDEPENDENT.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 INDEPENDENT.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 INDEPENDENT.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 INDEPENDENT.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 INDEPENDENT.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 INDEPENDENT.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 INDEPENDENT.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 INDEPENDENT.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM INDEPENDENT.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM INDEPENDENT.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM INDEPENDENT.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM INDEPENDENT.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM INDEPENDENT.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM INDEPENDENT.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES INDEPENDENT.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES INDEPENDENT.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES INDEPENDENT.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES INDEPENDENT.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES INDEPENDENT.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES INDEPENDENT.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE INDEPENDENT.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE INDEPENDENT.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE INDEPENDENT.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE INDEPENDENT.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE INDEPENDENT.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE INDEPENDENT.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired INDEPENDENT.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired INDEPENDENT.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired INDEPENDENT.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired INDEPENDENT.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired INDEPENDENT.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired INDEPENDENT.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 WRONG.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 WRONG.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 WRONG.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 WRONG.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 WRONG.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 WRONG.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 WRONG.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 WRONG.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 WRONG.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 WRONG.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 WRONG.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 WRONG.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM WRONG.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM WRONG.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM WRONG.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM WRONG.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM WRONG.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM WRONG.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES WRONG.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES WRONG.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES WRONG.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES WRONG.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES WRONG.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES WRONG.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE WRONG.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE WRONG.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE WRONG.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE WRONG.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE WRONG.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE WRONG.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired WRONG.accuracy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired WRONG.accuracy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired WRONG.accuracy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired WRONG.accuracy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired WRONG.accuracy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired WRONG.accuracy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 WRONG.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 WRONG.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 WRONG.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 WRONG.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 WRONG.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 WRONG.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 WRONG.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 WRONG.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 WRONG.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 WRONG.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 WRONG.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 WRONG.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM WRONG.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM WRONG.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM WRONG.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM WRONG.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM WRONG.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM WRONG.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES WRONG.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES WRONG.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES WRONG.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES WRONG.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES WRONG.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES WRONG.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE WRONG.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE WRONG.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE WRONG.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE WRONG.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE WRONG.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE WRONG.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired WRONG.cross_entropy values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired WRONG.cross_entropy mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired WRONG.cross_entropy sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired WRONG.cross_entropy min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired WRONG.cross_entropy max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired WRONG.cross_entropy CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 S_true values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 S_true mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 S_true sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 S_true min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 S_true max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 S_true CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 S_true values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 S_true mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 S_true sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 S_true min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 S_true max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 S_true CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM S_true values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM S_true mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM S_true sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM S_true min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM S_true max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM S_true CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES S_true values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES S_true mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES S_true sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES S_true min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES S_true max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES S_true CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE S_true values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE S_true mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE S_true sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE S_true min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE S_true max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE S_true CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired S_true values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired S_true mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired S_true sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired S_true min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired S_true max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired S_true CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 G_wrong values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 G_wrong mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 G_wrong sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 G_wrong min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 G_wrong max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 G_wrong CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 G_wrong values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 G_wrong mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 G_wrong sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 G_wrong min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 G_wrong max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 G_wrong CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM G_wrong values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM G_wrong mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM G_wrong sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM G_wrong min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM G_wrong max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM G_wrong CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES G_wrong values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES G_wrong mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES G_wrong sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES G_wrong min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES G_wrong max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES G_wrong CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE G_wrong values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE G_wrong mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE G_wrong sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE G_wrong min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE G_wrong max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE G_wrong CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired G_wrong values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired G_wrong mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired G_wrong sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired G_wrong min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired G_wrong max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired G_wrong CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 G_clean values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 G_clean mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 G_clean sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 G_clean min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 G_clean max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 G_clean CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 G_clean values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 G_clean mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 G_clean sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 G_clean min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 G_clean max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 G_clean CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM G_clean values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM G_clean mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM G_clean sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM G_clean min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM G_clean max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM G_clean CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES G_clean values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES G_clean mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES G_clean sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES G_clean min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES G_clean max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES G_clean CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE G_clean values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE G_clean mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE G_clean sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE G_clean min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE G_clean max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE G_clean CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired G_clean values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired G_clean mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired G_clean sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired G_clean min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired G_clean max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired G_clean CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 flip_rate values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 flip_rate mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 flip_rate sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 flip_rate min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 flip_rate max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 flip_rate CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 flip_rate values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 flip_rate mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 flip_rate sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 flip_rate min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 flip_rate max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 flip_rate CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM flip_rate values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM flip_rate mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM flip_rate sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM flip_rate min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM flip_rate max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM flip_rate CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES flip_rate values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES flip_rate mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES flip_rate sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES flip_rate min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES flip_rate max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES flip_rate CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE flip_rate values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE flip_rate mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE flip_rate sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE flip_rate min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE flip_rate max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE flip_rate CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired flip_rate values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired flip_rate mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired flip_rate sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired flip_rate min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired flip_rate max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired flip_rate CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 wrong_superclass_attraction values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 wrong_superclass_attraction mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 wrong_superclass_attraction sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 wrong_superclass_attraction min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 wrong_superclass_attraction max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "PROGRESSIVE_P5 wrong_superclass_attraction CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 wrong_superclass_attraction values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 wrong_superclass_attraction mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 wrong_superclass_attraction sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 wrong_superclass_attraction min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 wrong_superclass_attraction max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "ONE_SHOT_P5 wrong_superclass_attraction CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM wrong_superclass_attraction values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM wrong_superclass_attraction mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM wrong_superclass_attraction sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM wrong_superclass_attraction min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM wrong_superclass_attraction max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_RANDOM wrong_superclass_attraction CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES wrong_superclass_attraction values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES wrong_superclass_attraction mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES wrong_superclass_attraction sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES wrong_superclass_attraction min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES wrong_superclass_attraction max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "DEEP_FROM_START_ZERORES wrong_superclass_attraction CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE wrong_superclass_attraction values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE wrong_superclass_attraction mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE wrong_superclass_attraction sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE wrong_superclass_attraction min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE wrong_superclass_attraction max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "SHALLOW_CONTINUE wrong_superclass_attraction CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired wrong_superclass_attraction values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired wrong_superclass_attraction mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired wrong_superclass_attraction sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired wrong_superclass_attraction min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired wrong_superclass_attraction max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "paired wrong_superclass_attraction CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development S_true common_tail_start values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development S_true common_tail_start mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development S_true common_tail_start sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development S_true common_tail_start min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development S_true common_tail_start max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development S_true common_tail_start CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development S_true final_tail values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development S_true final_tail mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development S_true final_tail sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development S_true final_tail min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development S_true final_tail max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development S_true final_tail CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development G_wrong common_tail_start values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development G_wrong common_tail_start mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development G_wrong common_tail_start sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development G_wrong common_tail_start min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development G_wrong common_tail_start max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development G_wrong common_tail_start CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development G_wrong final_tail values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development G_wrong final_tail mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development G_wrong final_tail sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development G_wrong final_tail min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development G_wrong final_tail max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development G_wrong final_tail CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development wrong_superclass_attraction common_tail_start values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development wrong_superclass_attraction common_tail_start mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development wrong_superclass_attraction common_tail_start sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development wrong_superclass_attraction common_tail_start min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development wrong_superclass_attraction common_tail_start max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development wrong_superclass_attraction common_tail_start CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development wrong_superclass_attraction final_tail values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development wrong_superclass_attraction final_tail mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development wrong_superclass_attraction final_tail sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development wrong_superclass_attraction final_tail min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development wrong_superclass_attraction final_tail max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "development wrong_superclass_attraction final_tail CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX macro CleanP",
+    "maximum_error": 0.0,
+    "tolerance": 0.000500000001,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX macro CleanO",
+    "maximum_error": 1.4210854715202004e-14,
+    "tolerance": 0.000500000001,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX macro DeltaS",
+    "maximum_error": 4.71479857157525e-07,
+    "tolerance": 5.000001000000001e-06,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX macro DeltaG",
+    "maximum_error": 9.64939933512099e-18,
+    "tolerance": 5.000001000000001e-06,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX macro DeltaAttraction",
+    "maximum_error": 3.0357660829594124e-18,
+    "tolerance": 5.000001000000001e-06,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX macro PairedD",
+    "maximum_error": 3.536602768090813e-06,
+    "tolerance": 5.000001000000001e-06,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX macro SeedReference",
+    "maximum_error": 2.6938033011701668e-06,
+    "tolerance": 5.000001000000001e-06,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX macro DExcess",
+    "maximum_error": 8.427994669223809e-07,
+    "tolerance": 5.000001000000001e-06,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX macro DevSStart",
+    "maximum_error": 1.2498576419973928e-06,
+    "tolerance": 5.000001000000001e-06,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX macro DevSEnd",
+    "maximum_error": 1.2254193028300763e-06,
+    "tolerance": 5.000001000000001e-06,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX macro DevGStart",
+    "maximum_error": 6.938893903907228e-18,
+    "tolerance": 5.000001000000001e-06,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX macro DevGEnd",
+    "maximum_error": 1.5612511283791264e-17,
+    "tolerance": 5.000001000000001e-06,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX macro DevAStart",
+    "maximum_error": 6.938893903907228e-18,
+    "tolerance": 5.000001000000001e-06,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX macro DevAEnd",
+    "maximum_error": 0.0,
+    "tolerance": 5.000001000000001e-06,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stem/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stem/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stem/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stem/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stem/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stem/spatial CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stem/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stem/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stem/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stem/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stem/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stem/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stem/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stem/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stem/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stem/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stem/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stem/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stem/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stem/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stem/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stem/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stem/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stem/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stem/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stem/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "symmetric reference stem/spatial",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage1/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage1/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage1/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage1/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage1/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage1/spatial CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage1/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage1/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage1/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage1/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage1/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage1/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage1/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage1/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage1/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage1/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage1/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage1/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage1/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage1/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage1/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage1/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage1/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage1/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage1/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage1/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "symmetric reference stage1/spatial",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage2/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage2/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage2/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage2/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage2/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage2/spatial CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage2/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage2/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage2/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage2/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage2/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage2/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage2/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage2/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage2/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage2/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage2/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage2/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage2/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage2/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage2/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage2/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage2/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage2/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage2/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage2/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "symmetric reference stage2/spatial",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage3/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage3/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage3/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage3/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage3/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage3/spatial CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage3/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage3/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage3/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage3/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage3/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage3/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage3/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage3/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage3/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage3/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage3/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage3/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage3/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage3/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage3/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage3/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage3/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage3/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage3/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage3/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "symmetric reference stage3/spatial",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage4/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage4/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage4/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage4/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage4/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage4/spatial CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage4/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage4/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage4/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage4/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage4/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage4/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage4/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage4/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage4/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage4/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage4/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage4/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage4/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage4/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage4/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage4/spatial values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage4/spatial mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage4/spatial sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage4/spatial min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage4/spatial max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "symmetric reference stage4/spatial",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage2/gap values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage2/gap mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage2/gap sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage2/gap min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage2/gap max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired stage2/gap CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage2/gap values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage2/gap mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage2/gap sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage2/gap min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 stage2/gap max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage2/gap values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage2/gap mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage2/gap sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage2/gap min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 stage2/gap max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage2/gap values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage2/gap mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage2/gap sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage2/gap min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM stage2/gap max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage2/gap values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage2/gap mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage2/gap sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage2/gap min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES stage2/gap max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "symmetric reference stage2/gap",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired gap/gap values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired gap/gap mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired gap/gap sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired gap/gap min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired gap/gap max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry paired gap/gap CI",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 gap/gap values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 gap/gap mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 gap/gap sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 gap/gap min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within PROGRESSIVE_P5 gap/gap max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 gap/gap values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 gap/gap mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 gap/gap sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 gap/gap min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within ONE_SHOT_P5 gap/gap max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM gap/gap values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM gap/gap mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM gap/gap sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM gap/gap min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_RANDOM gap/gap max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES gap/gap values",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES gap/gap mean",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES gap/gap sd",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES gap/gap min",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "geometry within DEEP_FROM_START_ZERORES gap/gap max",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "symmetric reference gap/gap",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "block epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "full depth epochs",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "physical wall time",
+    "maximum_error": 0.0,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 0",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 1",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 2",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 3",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 4",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 5",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 6",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 7",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 8",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 9",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 10",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 11",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 12",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 13",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 14",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 15",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 16",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 17",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 18",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  },
+  {
+    "claim": "LaTeX palette 19",
+    "maximum_error": 0.0,
+    "tolerance": 0,
+    "passed": true
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "aggregate_checks": 802,
+  "rounding_checks": 627,
+  "recommendation": "STOP_H2",
+  "behavior_screen": false,
+  "representation_screen": false,
+  "new_scientific_training": false,
+  "distributed_file_hash_checks": 0
+}

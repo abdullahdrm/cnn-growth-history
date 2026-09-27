@@ -1,0 +1,31 @@
+{
+  "backend": "mps",
+  "batch_size": 128,
+  "runs": {
+    "SHALLOW_CONTINUE": {
+      "step_seconds": 0.12413580830034335,
+      "eval_batch_seconds": 0.03503508333233185,
+      "projected_epoch_seconds": 42.73862749730761,
+      "measured_seconds": 1.2413580830034334,
+      "cpu_seconds": 0.07516500000000015,
+      "forward_conv_flops_per_image": 506855424,
+      "training_conv_flops_per_image_approx": 1520566272,
+      "parameters": 4949412
+    },
+    "DEEP_FROM_START_RANDOM": {
+      "step_seconds": 0.2254799665999599,
+      "eval_batch_seconds": 0.06092643033480272,
+      "projected_epoch_seconds": 77.52188609117876,
+      "measured_seconds": 2.254799665999599,
+      "cpu_seconds": 0.10162800000000027,
+      "forward_conv_flops_per_image": 1110835200,
+      "training_conv_flops_per_image_approx": 3332505600,
+      "parameters": 11220132
+    }
+  },
+  "conservative_all25_wall_hours_range": [
+    56.526375274817845,
+    150.7370007328476
+  ],
+  "projection_note": "Full-depth epoch time used for all arms; growth25..200 + fixed80 tail; probe/report and thermal throttling extra; not measured final runtime."
+}

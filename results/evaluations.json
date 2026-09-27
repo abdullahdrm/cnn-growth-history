@@ -1,0 +1,1427 @@
+{
+  "11_PROGRESSIVE_P5": {
+    "seed": 11,
+    "method": "PROGRESSIVE_P5",
+    "n": 10000,
+    "G_wrong": 0.1431,
+    "G_clean": 0.03710000000000002,
+    "S_true": 0.16125043541688594,
+    "signed_true_probability_change": 0.15865878997513405,
+    "flip_rate": 0.2127,
+    "wrong_superclass_attraction": 0.0968,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0206,
+      "ALIGNED": 0.0047,
+      "INDEPENDENT": 0.0234,
+      "WRONG": 0.0968
+    },
+    "wrong_superclass_probability_gain": 0.0933816110611746,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7115,
+      "cross_entropy": 1.235915986605444,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8175,
+      "cross_entropy": 0.7272504635490623,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.6962,
+      "cross_entropy": 1.3090503086788365,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6744,
+      "cross_entropy": 1.4321662319964037,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "e53d7f0ffadc571f717e448e1954fceabed80ec43726b7f9c49b00a26e2a9a68"
+  },
+  "11_ONE_SHOT_P5": {
+    "seed": 11,
+    "method": "ONE_SHOT_P5",
+    "n": 10000,
+    "G_wrong": 0.14400000000000002,
+    "G_clean": 0.03310000000000002,
+    "S_true": 0.1587235959387944,
+    "signed_true_probability_change": 0.1566340640803379,
+    "flip_rate": 0.2107,
+    "wrong_superclass_attraction": 0.0946,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0194,
+      "ALIGNED": 0.0038,
+      "INDEPENDENT": 0.0205,
+      "WRONG": 0.0946
+    },
+    "wrong_superclass_probability_gain": 0.0902997725363552,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7143,
+      "cross_entropy": 1.208183751476576,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8252,
+      "cross_entropy": 0.7135079874916991,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.7022,
+      "cross_entropy": 1.279749827799932,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6812,
+      "cross_entropy": 1.3968802544229055,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "b55f82ecf4fc6c4d06f8a8aa21d1f6d5179c3300058bb4021085892750ae592a"
+  },
+  "11_DEEP_FROM_START_RANDOM": {
+    "seed": 11,
+    "method": "DEEP_FROM_START_RANDOM",
+    "n": 10000,
+    "G_wrong": 0.1382,
+    "G_clean": 0.03839999999999999,
+    "S_true": 0.15476926255615334,
+    "signed_true_probability_change": 0.15269478648655727,
+    "flip_rate": 0.2069,
+    "wrong_superclass_attraction": 0.0892,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0184,
+      "ALIGNED": 0.0038,
+      "INDEPENDENT": 0.0199,
+      "WRONG": 0.0892
+    },
+    "wrong_superclass_probability_gain": 0.08463982190724133,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7199,
+      "cross_entropy": 1.1559275596371228,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8197,
+      "cross_entropy": 0.6821694716965366,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.7067,
+      "cross_entropy": 1.2206562636807576,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6815,
+      "cross_entropy": 1.3278749787621207,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "b6d7e871c444621e672d224c4e5d65ff5f66e8a4cfd892b954dcf32be262a0f5"
+  },
+  "11_DEEP_FROM_START_ZERORES": {
+    "seed": 11,
+    "method": "DEEP_FROM_START_ZERORES",
+    "n": 10000,
+    "G_wrong": 0.14639999999999997,
+    "G_clean": 0.03809999999999991,
+    "S_true": 0.16237630794950267,
+    "signed_true_probability_change": 0.15995845716107573,
+    "flip_rate": 0.2171,
+    "wrong_superclass_attraction": 0.0997,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0181,
+      "ALIGNED": 0.0043,
+      "INDEPENDENT": 0.0212,
+      "WRONG": 0.0997
+    },
+    "wrong_superclass_probability_gain": 0.09261915525066083,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7111,
+      "cross_entropy": 1.218090931863419,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8194,
+      "cross_entropy": 0.7220583557402988,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.697,
+      "cross_entropy": 1.2890493033446997,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.673,
+      "cross_entropy": 1.3942269874618234,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "b3ee1d1c71128856f1c311fe1c8516c1607f6e9bf8afd1b5d88824fd87dcaa18"
+  },
+  "11_SHALLOW_CONTINUE": {
+    "seed": 11,
+    "method": "SHALLOW_CONTINUE",
+    "n": 10000,
+    "G_wrong": 0.1704,
+    "G_clean": 0.04820000000000002,
+    "S_true": 0.18088277225564775,
+    "signed_true_probability_change": 0.1781294804566818,
+    "flip_rate": 0.246,
+    "wrong_superclass_attraction": 0.1215,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0233,
+      "ALIGNED": 0.0043,
+      "INDEPENDENT": 0.0226,
+      "WRONG": 0.1215
+    },
+    "wrong_superclass_probability_gain": 0.11474575391979286,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.6991,
+      "cross_entropy": 1.2234494037119192,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8213,
+      "cross_entropy": 0.6518788261824658,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.6821,
+      "cross_entropy": 1.3096487857910213,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6509,
+      "cross_entropy": 1.4445337516042425,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "069362733eb34462bf18d6b5b59ed19b2329bd194d273e490b2370e59d96ecd1"
+  },
+  "22_PROGRESSIVE_P5": {
+    "seed": 22,
+    "method": "PROGRESSIVE_P5",
+    "n": 10000,
+    "G_wrong": 0.14759999999999995,
+    "G_clean": 0.036599999999999966,
+    "S_true": 0.16635281190235512,
+    "signed_true_probability_change": 0.16448084800688217,
+    "flip_rate": 0.2121,
+    "wrong_superclass_attraction": 0.0962,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0193,
+      "ALIGNED": 0.0033,
+      "INDEPENDENT": 0.0214,
+      "WRONG": 0.0962
+    },
+    "wrong_superclass_probability_gain": 0.09607741787424993,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7156,
+      "cross_entropy": 1.212765528656485,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8266,
+      "cross_entropy": 0.7130592319896715,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.6984,
+      "cross_entropy": 1.2958192132060564,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.679,
+      "cross_entropy": 1.4063938703768253,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "e13922ef88073fc2a2a220e836c44372aa3568c3eed1f4b48e564d4af939dd77"
+  },
+  "22_ONE_SHOT_P5": {
+    "seed": 22,
+    "method": "ONE_SHOT_P5",
+    "n": 10000,
+    "G_wrong": 0.1483,
+    "G_clean": 0.03720000000000001,
+    "S_true": 0.1658608854465474,
+    "signed_true_probability_change": 0.1637802691418704,
+    "flip_rate": 0.2105,
+    "wrong_superclass_attraction": 0.099,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0199,
+      "ALIGNED": 0.0038,
+      "INDEPENDENT": 0.0201,
+      "WRONG": 0.099
+    },
+    "wrong_superclass_probability_gain": 0.09399530499601738,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7127,
+      "cross_entropy": 1.198959036447455,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8238,
+      "cross_entropy": 0.6933810547705566,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.6979,
+      "cross_entropy": 1.280071434617116,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6755,
+      "cross_entropy": 1.3873351215631413,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "8dcf4a2c2a6998a4c2d0d642c01888b5bf468e7a6ba55b25af9715b9312a471f"
+  },
+  "22_DEEP_FROM_START_RANDOM": {
+    "seed": 22,
+    "method": "DEEP_FROM_START_RANDOM",
+    "n": 10000,
+    "G_wrong": 0.13429999999999997,
+    "G_clean": 0.032399999999999984,
+    "S_true": 0.1527722649686477,
+    "signed_true_probability_change": 0.15111015971775646,
+    "flip_rate": 0.2008,
+    "wrong_superclass_attraction": 0.0852,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0184,
+      "ALIGNED": 0.004,
+      "INDEPENDENT": 0.0173,
+      "WRONG": 0.0852
+    },
+    "wrong_superclass_probability_gain": 0.08210427195657932,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7176,
+      "cross_entropy": 1.170412499290038,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8195,
+      "cross_entropy": 0.6842316932169525,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.7064,
+      "cross_entropy": 1.2384749536826578,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6852,
+      "cross_entropy": 1.325376140303162,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "0f77028568dc7af920466f71b3f288c797112a87e4c8859777e1794cf651a601"
+  },
+  "22_DEEP_FROM_START_ZERORES": {
+    "seed": 22,
+    "method": "DEEP_FROM_START_ZERORES",
+    "n": 10000,
+    "G_wrong": 0.14739999999999998,
+    "G_clean": 0.0353,
+    "S_true": 0.1662211526745307,
+    "signed_true_probability_change": 0.16355190830006705,
+    "flip_rate": 0.2144,
+    "wrong_superclass_attraction": 0.0978,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0217,
+      "ALIGNED": 0.0039,
+      "INDEPENDENT": 0.0208,
+      "WRONG": 0.0978
+    },
+    "wrong_superclass_probability_gain": 0.0944375313191308,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7159,
+      "cross_entropy": 1.1831785567010382,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.828,
+      "cross_entropy": 0.6879036172353797,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.7044,
+      "cross_entropy": 1.2605547325182225,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6806,
+      "cross_entropy": 1.3594870053867847,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "3fa7be12fe800d705c5366956a503107869aa37a4f42ed7db355526adfddce25"
+  },
+  "22_SHALLOW_CONTINUE": {
+    "seed": 22,
+    "method": "SHALLOW_CONTINUE",
+    "n": 10000,
+    "G_wrong": 0.16779999999999995,
+    "G_clean": 0.040100000000000025,
+    "S_true": 0.17962105710547108,
+    "signed_true_probability_change": 0.17759779713345442,
+    "flip_rate": 0.241,
+    "wrong_superclass_attraction": 0.1144,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0199,
+      "ALIGNED": 0.0039,
+      "INDEPENDENT": 0.0217,
+      "WRONG": 0.1144
+    },
+    "wrong_superclass_probability_gain": 0.11021265404176209,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.6962,
+      "cross_entropy": 1.227681695734071,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8239,
+      "cross_entropy": 0.6574716187589935,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.6828,
+      "cross_entropy": 1.316287363366305,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6561,
+      "cross_entropy": 1.4345121527325273,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "8e0dea005107e03b5da8b0ec71ab4e0f223f450b798f68c4cf675b8c1184ced4"
+  },
+  "33_PROGRESSIVE_P5": {
+    "seed": 33,
+    "method": "PROGRESSIVE_P5",
+    "n": 10000,
+    "G_wrong": 0.14429999999999998,
+    "G_clean": 0.03820000000000001,
+    "S_true": 0.15996720371228723,
+    "signed_true_probability_change": 0.15815511925270206,
+    "flip_rate": 0.21,
+    "wrong_superclass_attraction": 0.0946,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0202,
+      "ALIGNED": 0.004,
+      "INDEPENDENT": 0.0219,
+      "WRONG": 0.0946
+    },
+    "wrong_superclass_probability_gain": 0.0911232433863087,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7156,
+      "cross_entropy": 1.237227346977645,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8217,
+      "cross_entropy": 0.7331267948989706,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.7008,
+      "cross_entropy": 1.3094244618049364,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6774,
+      "cross_entropy": 1.4196182408217337,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "732891ecdd149dcaa39818ac6f14d770ac3969a39085c69b8077783f6eac8675"
+  },
+  "33_ONE_SHOT_P5": {
+    "seed": 33,
+    "method": "ONE_SHOT_P5",
+    "n": 10000,
+    "G_wrong": 0.14169999999999994,
+    "G_clean": 0.03420000000000001,
+    "S_true": 0.16286744001179626,
+    "signed_true_probability_change": 0.1606584907527823,
+    "flip_rate": 0.2118,
+    "wrong_superclass_attraction": 0.0971,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0184,
+      "ALIGNED": 0.0036,
+      "INDEPENDENT": 0.0201,
+      "WRONG": 0.0971
+    },
+    "wrong_superclass_probability_gain": 0.09545745210966841,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7154,
+      "cross_entropy": 1.2066846166838245,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8229,
+      "cross_entropy": 0.7093593827988947,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.6995,
+      "cross_entropy": 1.2842955547381338,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6812,
+      "cross_entropy": 1.3933016588296403,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "5ad6e8ce3d2e94feeeaea886207555832b6833cf910c70c94f51f15820e38a2a"
+  },
+  "33_DEEP_FROM_START_RANDOM": {
+    "seed": 33,
+    "method": "DEEP_FROM_START_RANDOM",
+    "n": 10000,
+    "G_wrong": 0.14290000000000003,
+    "G_clean": 0.037900000000000045,
+    "S_true": 0.157496266487478,
+    "signed_true_probability_change": 0.15566201697123472,
+    "flip_rate": 0.2089,
+    "wrong_superclass_attraction": 0.0942,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0197,
+      "ALIGNED": 0.0052,
+      "INDEPENDENT": 0.0209,
+      "WRONG": 0.0942
+    },
+    "wrong_superclass_probability_gain": 0.08855271893373658,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7194,
+      "cross_entropy": 1.1565600089362724,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8244,
+      "cross_entropy": 0.6766518501794382,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.7055,
+      "cross_entropy": 1.2266843873054496,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6815,
+      "cross_entropy": 1.3352193147235698,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "ad19b5f6c52150265ccd63c347695ec7c6a1f54e54e3a6874cfa6e3449d872a8"
+  },
+  "33_DEEP_FROM_START_ZERORES": {
+    "seed": 33,
+    "method": "DEEP_FROM_START_ZERORES",
+    "n": 10000,
+    "G_wrong": 0.14270000000000005,
+    "G_clean": 0.03600000000000003,
+    "S_true": 0.161540224405664,
+    "signed_true_probability_change": 0.15917660677870477,
+    "flip_rate": 0.2102,
+    "wrong_superclass_attraction": 0.0937,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0213,
+      "ALIGNED": 0.0044,
+      "INDEPENDENT": 0.0205,
+      "WRONG": 0.0937
+    },
+    "wrong_superclass_probability_gain": 0.09111636898882107,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7165,
+      "cross_entropy": 1.198882957213377,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8232,
+      "cross_entropy": 0.7046437141445946,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.7017,
+      "cross_entropy": 1.2684487159380489,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6805,
+      "cross_entropy": 1.382150261706923,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "3eebc8307ed472f78f8e648ee6eaff49f50dd60ebed03455ebdfa3ef268c4763"
+  },
+  "33_SHALLOW_CONTINUE": {
+    "seed": 33,
+    "method": "SHALLOW_CONTINUE",
+    "n": 10000,
+    "G_wrong": 0.16620000000000001,
+    "G_clean": 0.046699999999999964,
+    "S_true": 0.17873196695602228,
+    "signed_true_probability_change": 0.17631966906209465,
+    "flip_rate": 0.2407,
+    "wrong_superclass_attraction": 0.119,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0203,
+      "ALIGNED": 0.0042,
+      "INDEPENDENT": 0.0201,
+      "WRONG": 0.119
+    },
+    "wrong_superclass_probability_gain": 0.11277819023795856,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7001,
+      "cross_entropy": 1.2218191866479526,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8196,
+      "cross_entropy": 0.649465226240372,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.6804,
+      "cross_entropy": 1.3070377685316144,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6534,
+      "cross_entropy": 1.4273163490248917,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "ea69501c0462f4ac710f50a09ce3e7d660bb816c08f142c47e183476af63cde8"
+  },
+  "44_PROGRESSIVE_P5": {
+    "seed": 44,
+    "method": "PROGRESSIVE_P5",
+    "n": 10000,
+    "G_wrong": 0.1452,
+    "G_clean": 0.0413,
+    "S_true": 0.16473738992411435,
+    "signed_true_probability_change": 0.16263385140056202,
+    "flip_rate": 0.2151,
+    "wrong_superclass_attraction": 0.0989,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.02,
+      "ALIGNED": 0.0032,
+      "INDEPENDENT": 0.0204,
+      "WRONG": 0.0989
+    },
+    "wrong_superclass_probability_gain": 0.096665983605864,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7149,
+      "cross_entropy": 1.2222341963944299,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8188,
+      "cross_entropy": 0.7166980735744317,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.7002,
+      "cross_entropy": 1.3066598516383405,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6736,
+      "cross_entropy": 1.4189122975795059,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "5a90cd0ddbf6733f00ca2a23a053c05b0dd4856b97fd673ba716d6f60cccb627"
+  },
+  "44_ONE_SHOT_P5": {
+    "seed": 44,
+    "method": "ONE_SHOT_P5",
+    "n": 10000,
+    "G_wrong": 0.14070000000000005,
+    "G_clean": 0.03650000000000009,
+    "S_true": 0.15785591874901345,
+    "signed_true_probability_change": 0.1554120340606039,
+    "flip_rate": 0.2099,
+    "wrong_superclass_attraction": 0.0985,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0211,
+      "ALIGNED": 0.0055,
+      "INDEPENDENT": 0.0233,
+      "WRONG": 0.0985
+    },
+    "wrong_superclass_probability_gain": 0.0925556391365719,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7154,
+      "cross_entropy": 1.2246347032064735,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8196,
+      "cross_entropy": 0.7259252295512533,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.6997,
+      "cross_entropy": 1.2915245415488008,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6789,
+      "cross_entropy": 1.4116763018746932,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "127714056d8b29fdc78a8ec85a9b8f1b37718c6ccd7004713d0c803888279951"
+  },
+  "44_DEEP_FROM_START_RANDOM": {
+    "seed": 44,
+    "method": "DEEP_FROM_START_RANDOM",
+    "n": 10000,
+    "G_wrong": 0.14190000000000003,
+    "G_clean": 0.03649999999999998,
+    "S_true": 0.15593899938146102,
+    "signed_true_probability_change": 0.15387656241157285,
+    "flip_rate": 0.2107,
+    "wrong_superclass_attraction": 0.0895,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0166,
+      "ALIGNED": 0.0031,
+      "INDEPENDENT": 0.0177,
+      "WRONG": 0.0895
+    },
+    "wrong_superclass_probability_gain": 0.08641619782823512,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7181,
+      "cross_entropy": 1.1647434143909434,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8235,
+      "cross_entropy": 0.6828246870531061,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.7018,
+      "cross_entropy": 1.2413226143801672,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6816,
+      "cross_entropy": 1.3307573860023603,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "0ff56405f912d4d49583c4f74218458f91703597e17e0bc557b73548e16e7021"
+  },
+  "44_DEEP_FROM_START_ZERORES": {
+    "seed": 44,
+    "method": "DEEP_FROM_START_ZERORES",
+    "n": 10000,
+    "G_wrong": 0.14870000000000005,
+    "G_clean": 0.03739999999999999,
+    "S_true": 0.16406658285139972,
+    "signed_true_probability_change": 0.16213508581845176,
+    "flip_rate": 0.2117,
+    "wrong_superclass_attraction": 0.0949,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0192,
+      "ALIGNED": 0.0035,
+      "INDEPENDENT": 0.0206,
+      "WRONG": 0.0949
+    },
+    "wrong_superclass_probability_gain": 0.09272041707230642,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7192,
+      "cross_entropy": 1.1627104260590742,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8305,
+      "cross_entropy": 0.674877436767331,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.7034,
+      "cross_entropy": 1.232937437384727,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6818,
+      "cross_entropy": 1.3392966345326944,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "8b80e363cc86080d41052bf2f7f37262ac74b36fc14ad9269f06402f41012b3a"
+  },
+  "44_SHALLOW_CONTINUE": {
+    "seed": 44,
+    "method": "SHALLOW_CONTINUE",
+    "n": 10000,
+    "G_wrong": 0.16670000000000007,
+    "G_clean": 0.04390000000000005,
+    "S_true": 0.178112726935359,
+    "signed_true_probability_change": 0.17500119511693787,
+    "flip_rate": 0.2402,
+    "wrong_superclass_attraction": 0.1138,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0208,
+      "ALIGNED": 0.0033,
+      "INDEPENDENT": 0.0224,
+      "WRONG": 0.1138
+    },
+    "wrong_superclass_probability_gain": 0.1105859002177682,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.6954,
+      "cross_entropy": 1.2324837346380868,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8182,
+      "cross_entropy": 0.663136098519687,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.678,
+      "cross_entropy": 1.3219224963505094,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6515,
+      "cross_entropy": 1.4369869549340744,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "f96cbd6723ec6c7111036319b37e32499218e31bbd83a37146ffbfe4b6d62ad0"
+  },
+  "55_PROGRESSIVE_P5": {
+    "seed": 55,
+    "method": "PROGRESSIVE_P5",
+    "n": 10000,
+    "G_wrong": 0.14890000000000003,
+    "G_clean": 0.043300000000000005,
+    "S_true": 0.160885607996961,
+    "signed_true_probability_change": 0.15923638142603974,
+    "flip_rate": 0.2112,
+    "wrong_superclass_attraction": 0.0951,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0173,
+      "ALIGNED": 0.0029,
+      "INDEPENDENT": 0.0184,
+      "WRONG": 0.0951
+    },
+    "wrong_superclass_probability_gain": 0.09107305472077994,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7171,
+      "cross_entropy": 1.2265141152941006,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8227,
+      "cross_entropy": 0.726214447668737,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.6971,
+      "cross_entropy": 1.3035718303445287,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6738,
+      "cross_entropy": 1.4072713804324668,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "fcaae3fbe7364287d0c7e5e5bfdacd49b1daa131ef9c1eca52af4e402e4c3409"
+  },
+  "55_ONE_SHOT_P5": {
+    "seed": 55,
+    "method": "ONE_SHOT_P5",
+    "n": 10000,
+    "G_wrong": 0.14979999999999993,
+    "G_clean": 0.03810000000000002,
+    "S_true": 0.16428796620573793,
+    "signed_true_probability_change": 0.16191892151472342,
+    "flip_rate": 0.2146,
+    "wrong_superclass_attraction": 0.1002,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0198,
+      "ALIGNED": 0.0036,
+      "INDEPENDENT": 0.0197,
+      "WRONG": 0.1002
+    },
+    "wrong_superclass_probability_gain": 0.09449833900218889,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7143,
+      "cross_entropy": 1.2059218074772489,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.826,
+      "cross_entropy": 0.7068525794322879,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.6969,
+      "cross_entropy": 1.2794975394594397,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6762,
+      "cross_entropy": 1.394482432011083,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "be18bd4201ee328f529f67e56dad54062ccf78c4341210de7dec7e9245cdb408"
+  },
+  "55_DEEP_FROM_START_RANDOM": {
+    "seed": 55,
+    "method": "DEEP_FROM_START_RANDOM",
+    "n": 10000,
+    "G_wrong": 0.136,
+    "G_clean": 0.033400000000000096,
+    "S_true": 0.15638597744196692,
+    "signed_true_probability_change": 0.1546841183778628,
+    "flip_rate": 0.2024,
+    "wrong_superclass_attraction": 0.0902,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0185,
+      "ALIGNED": 0.0048,
+      "INDEPENDENT": 0.0198,
+      "WRONG": 0.0902
+    },
+    "wrong_superclass_probability_gain": 0.08566324280022031,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7183,
+      "cross_entropy": 1.1620467929779075,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8209,
+      "cross_entropy": 0.6831325157021615,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.7029,
+      "cross_entropy": 1.2364465483979326,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6849,
+      "cross_entropy": 1.3342741567725864,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "c837b0702e5369aac9b97f62c94179430bba1511533ad07afeeb85fa86aa5fa1"
+  },
+  "55_DEEP_FROM_START_ZERORES": {
+    "seed": 55,
+    "method": "DEEP_FROM_START_ZERORES",
+    "n": 10000,
+    "G_wrong": 0.14769999999999994,
+    "G_clean": 0.035499999999999976,
+    "S_true": 0.16407214608200216,
+    "signed_true_probability_change": 0.16171172516139412,
+    "flip_rate": 0.2161,
+    "wrong_superclass_attraction": 0.0921,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0173,
+      "ALIGNED": 0.0033,
+      "INDEPENDENT": 0.0204,
+      "WRONG": 0.0921
+    },
+    "wrong_superclass_probability_gain": 0.08996821267213928,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.7084,
+      "cross_entropy": 1.2071081326624589,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8206,
+      "cross_entropy": 0.700733904166137,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.6917,
+      "cross_entropy": 1.2781716553343474,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6729,
+      "cross_entropy": 1.3820160858539348,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "52560698c84a5df15195f376b2b03a68cabdfb2ae93954f4a6f19a0a7082a528"
+  },
+  "55_SHALLOW_CONTINUE": {
+    "seed": 55,
+    "method": "SHALLOW_CONTINUE",
+    "n": 10000,
+    "G_wrong": 0.16479999999999995,
+    "G_clean": 0.0391999999999999,
+    "S_true": 0.1810316633844571,
+    "signed_true_probability_change": 0.17868616019603548,
+    "flip_rate": 0.2416,
+    "wrong_superclass_attraction": 0.1161,
+    "wrong_superclass_attraction_by_condition": {
+      "CLEAN": 0.0217,
+      "ALIGNED": 0.0031,
+      "INDEPENDENT": 0.0233,
+      "WRONG": 0.1161
+    },
+    "wrong_superclass_probability_gain": 0.11320319769353737,
+    "definitions": {
+      "G_wrong": "accuracy(ALIGNED) - accuracy(WRONG)",
+      "G_clean": "accuracy(CLEAN) - accuracy(WRONG)",
+      "S_true": "mean(abs(p_true(ALIGNED) - p_true(WRONG)))",
+      "flip_rate": "mean(argmax(ALIGNED) != argmax(WRONG))",
+      "wrong_superclass_attraction": "mean(coarse(argmax(WRONG)) == wrong_cue)",
+      "wrong_superclass_probability_gain": "mean(P_wrong_cue(WRONG) - P_wrong_cue(ALIGNED))"
+    },
+    "prediction_paths": {
+      "CLEAN": "[local-path]",
+      "ALIGNED": "[local-path]",
+      "INDEPENDENT": "[local-path]",
+      "WRONG": "[local-path]"
+    },
+    "CLEAN": {
+      "n": 10000,
+      "accuracy": 0.695,
+      "cross_entropy": 1.2293182359384127,
+      "cross_entropy_undefined_reason": null
+    },
+    "ALIGNED": {
+      "n": 10000,
+      "accuracy": 0.8206,
+      "cross_entropy": 0.6420450629626968,
+      "cross_entropy_undefined_reason": null
+    },
+    "INDEPENDENT": {
+      "n": 10000,
+      "accuracy": 0.68,
+      "cross_entropy": 1.3196954446837281,
+      "cross_entropy_undefined_reason": null
+    },
+    "WRONG": {
+      "n": 10000,
+      "accuracy": 0.6558,
+      "cross_entropy": 1.432189974214283,
+      "cross_entropy_undefined_reason": null
+    },
+    "checkpoint_sha256": "2ce9abe8fac3c52d7740cf918cad884101fc3a753fb85d86962f4a85ce291e70"
+  }
+}
