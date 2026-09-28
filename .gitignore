@@ -27,3 +27,15 @@ mplconfig/
 fontlist-*.json
 .pytest_cache/
 .coverage
+
+paper/
+publication/
+audit/
+review/
+*.zip
+*.npz
+*.npy
+*.pt
+*.pth
+*.bbl
+*.xdv

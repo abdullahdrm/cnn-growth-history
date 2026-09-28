@@ -251,7 +251,7 @@
     "representation_excess_margin": 0.02,
     "representation_consistent_seeds": 4,
     "clean_accuracy_comparability_margin": 0.02,
-    "policy": "Pre-result resource-allocation screens, not scientific significance. Reproducible behavior OR representation signal can warrant CONTINUE_H2; joint evidence stronger. Clean-quality differences and optimization instability qualify interpretation. No performance gate before main.",
+    "policy": "Prespecified practical final separation criteria, not significance or equivalence tests. Behavioral or representation separation is reported separately; clean performance differences qualify interpretation.",
     "ci": "paired mean t95 df4 descriptive under iid approximately normal differences; five seeds weak uncertainty",
     "seed_reference": "symmetric mean of within-PROGRESSIVE and within-ONE_SHOT distinct-seed D; pair observations dependent"
   },

@@ -1,0 +1,17 @@
+{
+  "version": "v1",
+  "date": "2026-09-28",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "prespecified_primary": "final paired behavior and stage2 spatial CKA separation criteria",
+  "prespecified_secondary": "two-timepoint development persistence measurements and secondary controls",
+  "exploratory": "all new contrasts, absolute temporal changes, decomposition, temporal CKA references, functional overlap and duplicate audit",
+  "inference": "descriptive; n=5 training seeds; fixed split; unadjusted t95 only for seed-level observations; pair references dependent",
+  "time_alignment": "tail entry and completion are phase-aligned; global epochs vary across seeds",
+  "missing_measurements": "no saved model snapshots strictly inside the common tail; no intermediate cue trajectory inferred"
+}

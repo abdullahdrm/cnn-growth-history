@@ -516,14 +516,14 @@ def _decision(manifest: dict, rows: list, behavior: dict, representation: dict, 
         else:
             verdict = "NEITHER_SCREEN_PASSED"
             detail = "Bu protokolde ilerleme esigi desteklenmedi; esdegerlik veya etkinin yoklugu kanitlanmadi."
-        recommendation = "CONTINUE_H2" if b or r else "STOP_H2"
+        recommendation = "SEPARATION_DETECTED" if b or r else "NO_SEPARATION_DETECTED"
         if confound:
             detail += " Clean accuracy farki en az 0.02: optimizasyon/performance farki yorumu karistiriyor."
     return {"manifest_status": status, "complete": complete, "verdict": verdict,
             "recommendation": recommendation, "recommendation_detail": detail,
             "behavior_screen": behavior["screen_passed"], "representation_screen": representation["screen_passed"],
             "optimization_confound": behavior["clean_accuracy_delta"]["optimization_confound_flag"],
-            "note": "Esikler kaynak/pratik etki marjlaridir; istatistiksel anlamlilik veya esdegerlik testi degildir."}
+            "note": "Prespecified practical effect margins; not significance or equivalence tests."}
 
 
 def _resource_summary(rows: list) -> list[dict]:
@@ -575,270 +575,6 @@ def _metrics_csv(summary: dict) -> str:
     return stream.getvalue()
 
 
-def _figures(root: Path, summary: dict) -> list[str]:
-    cache = root / "outputs" / ".matplotlib"
-    cache.mkdir(parents=True, exist_ok=True)
-    os.environ.setdefault("MPLCONFIGDIR", str(cache))
-    import matplotlib
-    matplotlib.use("Agg")
-    import matplotlib.pyplot as plt
-    from matplotlib.colors import ListedColormap
-
-    plt.rcParams.update({"font.size": 9, "axes.titlesize": 10, "savefig.dpi": 160})
-    directory = root / "figures"
-    directory.mkdir(parents=True, exist_ok=True)
-    files = []
-    seeds, methods = summary["expected_seeds"], summary["expected_methods"]
-    colors = ["#207567", "#c54459", "#4a68a6", "#a26912", "#776574"]
-
-    def save(fig, name):
-        fig.tight_layout()
-        for extension in ("png", "pdf"):
-            relative = f"figures/{name}.{extension}"
-            fig.savefig(root / relative, bbox_inches="tight")
-            files.append(relative)
-        plt.close(fig)
-
-    def empty(ax, message="Final veri henuz yok"):
-        ax.text(0.5, 0.5, message, ha="center", va="center", transform=ax.transAxes)
-        ax.set_xticks([])
-        ax.set_yticks([])
-
-    lookup = {row["run_id"]: row for row in summary["runs"]}
-    fig, ax = plt.subplots(figsize=(10, 4))
-    if methods and seeds:
-        coverage = np.zeros((len(methods), len(seeds)))
-        for i, method in enumerate(methods):
-            for j, seed in enumerate(seeds):
-                row = lookup[f"{seed}_{method}"]
-                coverage[i, j] = (3 if row["evaluation_complete"] else 2 if row["final_training_complete"]
-                                  else 1 if row["status"] != "NOT_RUN" else 0)
-        ax.imshow(coverage, vmin=0, vmax=3, aspect="auto",
-                  cmap=ListedColormap(["#e4e5e7", "#e1b556", "#72a4b6", "#428565"]))
-        for i, method in enumerate(methods):
-            for j, seed in enumerate(seeds):
-                row = lookup[f"{seed}_{method}"]
-                ax.text(j, i, f"{row['status']}\nepoch={_fmt(row['epoch'])}", ha="center", va="center", fontsize=7)
-        ax.set_xticks(range(len(seeds)), seeds)
-        ax.set_yticks(range(len(methods)), methods)
-        ax.set_xlabel("Seed")
-    else:
-        empty(ax, "Kilitli bes-seed / bes-kol protokolu eksik")
-    ax.set_title(f"Tamamlanma: {summary['completed_training_runs']}/25 egitim; {summary['complete_evaluation_runs']}/25 final degerlendirme")
-    save(fig, "final_completion")
-
-    fig, axes = plt.subplots(2, max(len(methods), 1), figsize=(max(12, len(methods) * 3), 6), squeeze=False)
-    for col, method in enumerate(methods or ["Protokol eksik"]):
-        for row_index, (train_key, dev_key, title) in enumerate((
-                ("train_loss", "dev_loss", "Cross-entropy"),
-                ("train_accuracy", "dev_accuracy", "Accuracy"))):
-            ax = axes[row_index, col]
-            count = 0
-            for i, seed in enumerate(seeds):
-                history = lookup.get(f"{seed}_{method}", {}).get("history", [])
-                if not isinstance(history, list):
-                    continue
-                for key, style in ((train_key, "--"), (dev_key, "-")):
-                    points = [(e.get("epoch"), e.get(key)) for e in history if isinstance(e, dict)
-                              and _number(e.get("epoch")) is not None and _number(e.get(key)) is not None]
-                    if points:
-                        ax.plot(*zip(*points), color=colors[i % len(colors)], linestyle=style,
-                                linewidth=0.9, label=f"s{seed} {'train' if style == '--' else 'dev'}")
-                        count += 1
-            if not count:
-                empty(ax, "Kayitli egitim verisi yok")
-            ax.set_title(f"{method}\n{title}", fontsize=8)
-            ax.set_xlabel("Global epoch")
-            ax.grid(alpha=0.15)
-    fig.suptitle("Gozlenen egitim gecmisi: train kesikli, clean development duz; final test degildir")
-    save(fig, "final_learning_curves")
-
-    fig, axes = plt.subplots(1, 4, figsize=(15, 4), squeeze=False)
-    for ax, condition in zip(axes[0], _CONDITIONS):
-        count = 0
-        for i, method in enumerate(methods):
-            vals = [(j, lookup[f"{seed}_{method}"]["metrics"].get(condition, {}).get("accuracy")) for j, seed in enumerate(seeds)]
-            for j, value in vals:
-                if value is not None:
-                    ax.scatter(i + (j - 2) * 0.055, value, color=colors[i % 5], s=25)
-                    count += 1
-            stats = summary["behavior"]["arms"][method][condition]["accuracy"]
-            if stats["mean"] is not None:
-                ax.plot([i - 0.18, i + 0.18], [stats["mean"]] * 2, color="black")
-        if not count:
-            empty(ax)
-        else:
-            ax.set_xticks(range(len(methods)), [m.replace("_", "\n") for m in methods], fontsize=6)
-            ax.set_ylim(0, 1)
-        ax.set_title(condition)
-        ax.set_ylabel("Final accuracy")
-        ax.grid(axis="y", alpha=0.2)
-    save(fig, "final_behavior_conditions")
-
-    fig, axes = plt.subplots(1, 4, figsize=(14, 4))
-    for ax, metric in zip(axes, (*_BEHAVIOR_THRESHOLDS, "clean_accuracy")):
-        values = [p[metric] for p in summary["behavior"]["paired_seeds"]]
-        points = [(seed, value) for seed, value in zip(seeds, values) if value is not None]
-        if points:
-            ax.scatter(*zip(*points), color=colors[0])
-            threshold = _BEHAVIOR_THRESHOLDS.get(metric, 0.02)
-            ax.axhline(threshold, color=colors[1], linestyle="--", linewidth=0.8)
-            ax.axhline(-threshold, color=colors[1], linestyle="--", linewidth=0.8)
-            ax.axhline(0, color="gray", linewidth=0.6)
-            ax.set_xticks(seeds)
-        else:
-            empty(ax)
-        ax.set_title(metric)
-        ax.set_xlabel("Seed")
-        ax.set_ylabel("PROGRESSIVE_P5 - ONE_SHOT_P5")
-    fig.suptitle("Eslesmis final davranis; kesikli cizgiler pratik marj, anlamlilik esigi degildir")
-    save(fig, "final_paired_behavior")
-
-    fig, ax = plt.subplots(figsize=(9, 4.5))
-    representation = summary["representations"]
-    groups = [[p["D"] for p in representation["paired"]],
-              [p["D"] for p in representation["within"][_PROGRESSIVE]],
-              [p["D"] for p in representation["within"][_ONE_SHOT]]]
-    count = 0
-    for i, values in enumerate(groups):
-        finite = [value for value in values if value is not None]
-        for j, value in enumerate(finite):
-            ax.scatter(i + (j - (len(finite) - 1) / 2) * 0.025, value, color=colors[i], s=30)
-        if finite:
-            ax.plot([i - 0.18, i + 0.18], [np.mean(finite)] * 2, color="black")
-            count += len(finite)
-    if representation["reference"] is not None:
-        ax.axhline(representation["reference"], color="gray", label="Simetrik within referansi")
-        ax.axhline(representation["reference"] + 0.02, color=colors[1], linestyle="--", label="Referans + 0.02")
-        ax.legend(fontsize=8)
-    if not count:
-        empty(ax, "Final stage2 spatial CKA cifti henuz yok")
-    else:
-        ax.set_xticks([0, 1, 2], ["P/O ayni seed (5)", "Within P (10 bagimli cift)", "Within O (10 bagimli cift)"])
-        ax.set_ylim(0, 1)
-    ax.set_title("Birincil temsil: stage2 spatial, D = 1 - lineer CKA")
-    ax.set_ylabel("D")
-    save(fig, "final_stage2_cka")
-
-    fig, axes = plt.subplots(1, 2, figsize=(11, 4))
-    for ax, field, title in zip(axes, ("observed_wall_seconds", "observed_cpu_seconds"), ("Kayitli wall time", "Kayitli process CPU time")):
-        points = 0
-        for i, method in enumerate(methods):
-            vals = [r[field] / 3600 for r in summary["resources"] if r["method"] == method and r[field] is not None]
-            if vals:
-                ax.scatter([i] * len(vals), vals, color=colors[i % 5])
-                points += len(vals)
-        if not points:
-            empty(ax, "Olculmus kaynak kaydi yok")
-        else:
-            ax.set_xticks(range(len(methods)), [m.replace("_", "\n") for m in methods], fontsize=7)
-        ax.set_title(title)
-        ax.set_ylabel("Saat; gozlenen kisim")
-    save(fig, "final_resources")
-    return files
-
-
-def _render_reports(root: Path, summary: dict) -> None:
-    decision, behavior, reps = summary["decision"], summary["behavior"], summary["representations"]
-    pending = not decision["complete"]
-    lines = ["# CIFAR-100 residual P5 final raporu", "",
-             f"Rapor zamani (UTC): {summary['generated_at']}", "",
-             f"**Durum: {decision['manifest_status']}; analiz: {decision['verdict']}.**",
-             f"Tamamlanan egitim: {summary['completed_training_runs']}/25. Tam final degerlendirme: {summary['complete_evaluation_runs']}/25.",
-             ""]
-    if pending:
-        lines += ["Bu bir durum raporudur. Eksik kosularin final sonuclari hesaplanmadi, tahmin edilmedi veya sifirla doldurulmadi.",
-                  "Final tavsiye beklemede (JSON null)." if decision["recommendation"] is None else decision["recommendation_detail"], ""]
-    else:
-        lines += [f"Tavsiye: **{decision['recommendation']}**. {decision['recommendation_detail']}", ""]
-    lines += ["## Deney sorusu ve kapsam", "",
-              "Birincil H2, ortak sig kontrol noktasindan baslayan PROGRESSIVE_P5 ile ONE_SHOT_P5 arasindaki egitim-yolu farkidir.",
-              "DEEP_FROM_START_RANDOM, DEEP_FROM_START_ZERORES ve SHALLOW_CONTINUE aciklayici kollardir. Sig kolun nihai mimarisi derin kollarla ayni degildir.",
-              "Davranis farki, temsil geometrisi ve parametre esitligi farkli iddialardir; CKA mekanizma kaniti sayilmaz.",
-              "", f"Kilitli seedler: {summary['expected_seeds']}",
-              f"Kilitli yontemler: {', '.join(summary['expected_methods']) or 'YOK'}", "",
-              f"Manifest config_hash: `{summary['config_hash']}`", "",
-              "## Final davranis", "",
-              "Degerler tamamlanan final degerlendirmelerden gelir. Eksik seedler ortalamaya sifir olarak girmez.",
-              "CLEAN yamasiz, ALIGNED dogru ipuculu, INDEPENDENT bagimsiz ipuculu, WRONG yanlis ust-sinif ipuculu kosuldur.",
-              "", "| Kol | n CLEAN | CLEAN acc | ALIGNED acc | INDEPENDENT acc | WRONG acc | CLEAN CE |",
-              "| --- | ---: | ---: | ---: | ---: | ---: | ---: |"]
-    for method, metrics in behavior["arms"].items():
-        values = [metrics[c]["accuracy"]["mean"] for c in _CONDITIONS]
-        lines.append(f"| {method} | {metrics['CLEAN']['accuracy']['n']} | " + " | ".join(_fmt(v) for v in values) + f" | {_fmt(metrics['CLEAN']['cross_entropy']['mean'])} |")
-    lines += ["", "Her kolun dort kosuldaki cross-entropy/accuracy, S_true, G_wrong, G_clean, flip_rate ve wrong_superclass_attraction metrikleri CSV/JSON icindedir.",
-              "Dogru/yanlis sayilari evaluator tarafindan saglanmadiysa accuracy'den yuvarlanarak uretilmez.",
-              "", "### Eslesmis davranis ekranlari", "",
-              "Yon: PROGRESSIVE_P5 - ONE_SHOT_P5. Esik, mutlak eslesmis ortalamaya uygulanir; mutlak farklarin ortalamasi kullanilmaz.",
-              "En az 4/5 seed ortalama ile ayni isarette olmali. Sifir fark ayni-isaret sayisina katilmaz. Uc davranis ekranindan biri yeterlidir.",
-              "", "| Metrik | n | Ortalama fark | SD | Betimsel %95 t araligi | Ayni isaret | Marj | Gecti |",
-              "| --- | ---: | ---: | ---: | --- | ---: | ---: | --- |"]
-    for metric, stats in behavior["screens"].items():
-        ci = stats["ci95"]
-        lines.append(f"| {metric} | {stats['n']} | {_fmt(stats['mean'])} | {_fmt(stats['sd'])} | " +
-                     (f"[{_fmt(ci[0])}, {_fmt(ci[1])}]" if ci else "YOK") +
-                     f" | {stats['same_sign_seeds']}/5 | {stats['threshold']} | {_fmt(stats['passed'])} |")
-    clean = behavior["clean_accuracy_delta"]
-    lines += ["", f"Clean accuracy eslesmis ortalama farki: {_fmt(clean['mean'])}; |fark| >= 0.02 optimizasyon karistiricisi: {_fmt(clean['optimization_confound_flag'])}.",
-              "t araligi yalniz bes seed tamamlandiginda df=4 ile hesaplanir; bagimsiz ve yaklasik normal seed farklari varsayimina dayanan betimsel bir ozet olup bes seed belirsizligi zayif belirler.",
-              "", "## Birincil stage2 spatial CKA", "",
-              "Her goruntu bir satirdir; spatial flatten, GAP ile degistirilmez. D=1-CKA. Degenerate veya eksik CKA degeri YOK olarak kalir.",
-              "", "| Seed | P/O eslesmis CKA | D |", "| --- | ---: | ---: |"]
-    for pair in reps["paired"]:
-        lines.append(f"| {pair['seed']} | {_fmt(pair['cka'])} | {_fmt(pair['D'])} |")
-    lines += ["", f"Eslesmis D ortalamasi: {_fmt(reps['paired_stats']['mean'])}, n={reps['paired_stats']['n']}/5.",
-              f"Simetrik within referansi: {_fmt(reps['reference'])}. Eslesmis ortalama - referans: {_fmt(reps['mean_paired_minus_reference'])}.",
-              f"Referansin ustundeki eslesmis seed: {reps['paired_above_reference']}/5. Temsil ekrani: {_fmt(reps['screen_passed'])}.",
-              "Referans = (within-P ortalamasi + within-O ortalamasi)/2; tam kosuda her yontemde 10 farkli-seed cifti vardir.",
-              "Ekran: eslesmis D ortalamasi referanstan en az 0.02 buyuk ve en az 4/5 eslesmis D referanstan buyuk.",
-              "Within ciftleri ayni seedleri paylasir. 20 bagimsiz deney gibi t testi veya standart hata hesaplanmaz.",
-              "Kismi CKA referansi yalniz eslesmis CKA'si bulunan ortak seedlerden uretilir; eksik ciftler varsa ekran karari verilmez.",
-              "Diger endpoint/layout ciftleri, drift ve top-PC tanilari JSON'da ikincil olarak korunur.",
-              "", "## Egitim ve kaynak denetimi", "",
-              "| Kosu | Durum | Epoch | Tail baslangic | Kayitli wall sn | Kayitli CPU sn | Zorunlu buyume |",
-              "| --- | --- | ---: | ---: | ---: | ---: | ---: |"]
-    resources = {r["run_id"]: r for r in summary["resources"]}
-    for row in summary["runs"]:
-        resource = resources[row["run_id"]]
-        lines.append(f"| {row['run_id']} | {row['status']} | {_fmt(row['epoch'])} | {_fmt(row['tail_start'])} | " +
-                     f"{_fmt(resource['observed_wall_seconds'])} | {_fmt(resource['observed_cpu_seconds'])} | {resource['forced_growth_events']} |")
-    lines += ["", "Kaynak toplamlari yalniz kayitli epochlarin gozlenen kisimlaridir; profile tahmini olculmus egitim suresi sayilmaz.",
-              "P5 eklenme zamanlari, forced_growth, son block_epochs, tail ve checkpoint bilgileri JSON'da bulunur.",
-              "Ayni ornek/epoch maruziyeti ayni FLOP veya ayni derinlikte maruziyet demek degildir. Bu farklar H2 mekanizma yorumunu sinirlar.",
-              "", "## Veri butunlugu ve eksikler", ""]
-    lines += [f"- {issue}" for issue in summary["issues"]] or ["Kayitli veri butunlugu sorunu yok."]
-    lines += ["", "## Kaynaklar ve dosyalar", "",
-              "Sinirli birincil kaynak taramasi: [LITERATURE_NOTES_TR.md](LITERATURE_NOTES_TR.md).",
-              "[CKA yontemi](https://proceedings.mlr.press/v97/kornblith19a.html) ve [CKA sinirlari](https://arxiv.org/abs/2210.16156) birlikte dikkate alindi.",
-              "Onceki projelerin deney sonuclari buraya tasinmadi; bu modul eski proje kodu import etmez.",
-              "", "- outputs/final_summary.json: kaynak hashleri, eksikler, ham seed/cift degerleri, ekranlar ve karar.",
-              "- outputs/final_metrics.csv: kosu, eslesmis davranis ve temsil cifti satirlari; bos hucre olculmeyen degerdir.",
-              "- figures/final_*.png ve .pdf: gozlenen veriler; veri yoksa acikca belirtilir.",
-              "- final_review_bundle.zip: raporlar, bu analiz ve literatur, kaynak JSON'lar, CSV/JSON ozet ve figurlar.", ""]
-    _write_text(root / "FINAL_REPORT_TR.md", "\n".join(lines))
-    handoff = ["# CIFAR-100 residual P5 devir notu", "",
-               f"Durum: {decision['manifest_status']}; analiz: {decision['verdict']}.",
-               f"Tamamlanan egitim {summary['completed_training_runs']}/25, final degerlendirme {summary['complete_evaluation_runs']}/25.",
-               f"Tavsiye: {decision['recommendation'] or 'BEKLEMEDE (null)' }.",
-               decision["recommendation_detail"] or "Kosu tamamlanmadan bilimsel tavsiye verilmez.", "",
-               "Raporu yenileme: proje kokunden `.venv/bin/python analysis.py --root .`.",
-               "Python API: `from analysis import build_report; build_report(root)`.",
-               "Bu komut egitim, veri indirme, test payload acma veya model degerlendirmesi baslatmaz; yalniz kayitli JSON artefaktlarini okur.",
-               "", "## Devralinacak durum", "",
-               "Egitim/resume icin mevcut trainer ve manifest kullanilmali; analiz modulu checkpointleri degistirmez.",
-               "Final test erisimi ve evaluator trainer sorumlulugundadir. Araya giren kosuda history/development degerleri final test yerine kullanilmaz.",
-               "Bes seed ve bes kol tamamlanmasi, son degerlendirmeler ve stage2 spatial CKA kapsamiyla birlikte kontrol edilir.",
-               "RUNNING durumunda `recommendation` null kalir. Teknik ariza yalniz manifestin acik teknik-ariza durumu ile raporlanir.",
-               "", "## Sinirlar", "",
-               "Kaynak/pratik etki esikleri anlamlilik testi degildir. Bes seed t araliklari betimseldir. Within-seed ciftleri bagimlidir.",
-               "Davranis veya temsil sinyalinden biri CONTINUE_H2 icin kaynak ayirma gerekcesi olabilir; birlikte sinyal daha gucludur.",
-               "Clean accuracy farki >=0.02 optimizasyon karistiricisi olarak belirtilir. Negatif ekran esdegerlik kaniti degildir.",
-               "", "## Eksikler", ""]
-    handoff += [f"- {issue}" for issue in summary["issues"]] or ["Kayitli eksik yok."]
-    handoff += ["", "Ayrinti: FINAL_REPORT_TR.md, outputs/final_summary.json, outputs/final_metrics.csv ve final_review_bundle.zip.", ""]
-    _write_text(root / "FINAL_HANDOFF_TR.md", "\n".join(handoff))
-
-
 def build_report(root: Path) -> dict[str, Any]:
     """Build complete or pending reports from the parent's authoritative artifacts.
 
@@ -879,14 +615,9 @@ def build_report(root: Path) -> dict[str, Any]:
                "completed_training_runs": sum(row["final_training_complete"] for row in rows),
                "complete_evaluation_runs": sum(row["evaluation_complete"] for row in rows),
                "runs": rows, "behavior": behavior, "representations": representation,
-               "resources": _resource_summary(rows), "environment": manifest.get("environment"),
-               "profile": manifest.get("profile"), "source_artifacts": provenance,
-               "issues": issues, "figures": [], "bundle": "final_review_bundle.zip"}
+               "resources": _resource_summary(rows), "source_artifacts": provenance,
+               "issues": issues}
     summary["decision"] = _decision(manifest, rows, behavior, representation, issues)
-    try:
-        summary["figures"] = _figures(root, summary)
-    except ImportError as error:
-        issues.append(f"Figur bagimliligi yok: {error}")
     # A running writer may replace a source after it was read; prevent a mixed final verdict.
     for source in provenance:
         if source["status"] == "read":
@@ -898,32 +629,6 @@ def build_report(root: Path) -> dict[str, Any]:
     summary = _jsonable(summary)
     _write_json(root / "outputs/final_summary.json", summary)
     _write_text(root / "outputs/final_metrics.csv", _metrics_csv(summary))
-    _render_reports(root, summary)
-    from report_details import supplement_report
-    supplement_report(root, summary, config, manifest, representations)
-    _write_json(root / "outputs/final_summary.json", summary)
-    members = ["FINAL_REPORT_TR.md", "FINAL_HANDOFF_TR.md", "LITERATURE_NOTES_TR.md", "analysis.py",
-               "outputs/final_summary.json", "outputs/final_metrics.csv"]
-    members += [source["path"] for source in provenance if source["status"] == "read"]
-    members += summary["figures"]
-    members += ["FINAL_PROTOCOL.md", "outputs/data_audit.json", "outputs/technical_tests.json",
-                "outputs/unit_tests.txt", "outputs/profile.json", "outputs/budget_ledger.jsonl",
-                "outputs/final_test_audit.json", "outputs/development_behavior.json", "README.md"]
-    members += [str(path.relative_to(root)) for path in sorted((root / "config").glob("*.json"))]
-    members += [str(path.relative_to(root)) for path in sorted((root / "figures").glob("*.png"))]
-    members = list(dict.fromkeys(members))
-    fd, temporary = tempfile.mkstemp(prefix="final_review_bundle.", suffix=".zip", dir=root)
-    os.close(fd)
-    try:
-        with zipfile.ZipFile(temporary, "w", compression=zipfile.ZIP_DEFLATED) as bundle:
-            for relative in members:
-                path = root / relative
-                if path.is_file():
-                    bundle.write(path, relative)
-        os.replace(temporary, root / summary["bundle"])
-    finally:
-        if os.path.exists(temporary):
-            os.unlink(temporary)
     return summary
 
 

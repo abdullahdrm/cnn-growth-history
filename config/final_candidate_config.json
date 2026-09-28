@@ -1,14 +1,266 @@
 {
   "experiment": "FINAL_CIFAR100_RESNET_P5_V1",
-  "seeds": [11, 22, 33, 44, 55],
-  "methods": ["PROGRESSIVE_P5", "ONE_SHOT_P5", "DEEP_FROM_START_RANDOM", "DEEP_FROM_START_ZERORES", "SHALLOW_CONTINUE"],
-  "architecture": {"family": "torchvision BasicBlock CIFAR ResNet", "weights": null, "base": [1, 1, 1, 1], "target": [2, 2, 2, 2], "channels": [64, 128, 256, 512], "stem": "3x3 stride1 padding1; BN ReLU; no maxpool", "num_classes": 100, "insert_order": [1, 2, 3, 4], "insertion": "bn2 weight=0 bias=0; other residual weights standard initialization"},
-  "training": {"batch_size": 128, "optimizer": "SGD", "lr": 0.1, "warmup_start_lr": 0.01, "warmup_epochs": 5, "momentum": 0.9, "nesterov": true, "weight_decay": 0.0005, "tail_epochs": 80, "tail_min_lr": 0.00001, "drop_last": false, "checkpoint_every_batches": 100, "diagnostics_every_epochs": 5, "threads": 4},
-  "growth": {"patience": 5, "min_delta": 0.0001, "monitor": "clean development cross_entropy", "monitor_start": "initialize best at completed warmup epoch5; count epoch6 onward", "force_after_epochs": 50, "first_cap_origin": 0, "reset": "post-insertion clean dev loss; bad_epochs=0", "tail_origin": "completed epoch of PROGRESSIVE fourth insertion"},
-  "data": {"source": "https://www.cs.toronto.edu/~kriz/cifar-100-python.tar.gz", "archive_md5": "eb9058c3a382ffc7106e4002c42a8d85", "train_per_class": 425, "development_per_class": 50, "probe_per_class": 25, "test_policy": "Do not extract/open test payload before all25 training runs COMPLETE", "normalization": {"mean": [0.5071, 0.4867, 0.4408], "std": [0.2675, 0.2565, 0.2761]}, "augmentation": {"crop_padding": 4, "padding_mode": "constant_zero", "horizontal_flip_p": 0.5}},
-  "cue": {"patch_size": 4, "position": [0, 0], "train_correct_probability": 0.9, "wrong_mapping": "(coarse+1)%20", "palette_rgb_uint8": [[230,25,75],[60,180,75],[255,225,25],[0,130,200],[245,130,48],[145,30,180],[70,240,240],[240,50,230],[210,245,60],[250,190,212],[0,128,128],[220,190,255],[170,110,40],[255,250,200],[128,0,0],[170,255,195],[128,128,0],[255,215,180],[0,0,128],[128,128,128]]},
-  "rng": {"split": 41001, "probe": 41002, "initialization_base": 42000, "insertion_base": 43000, "minibatch_base": 44000, "augmentation_base": 45000, "cue_base": 46000, "evaluation_cue": 47001, "policy": "Independent SeedSequence namespaces by training seed and global epoch; identical epoch plans across methods; reconstruct and hash checkpoint plan; depth cannot change any data randomness"},
-  "representations": {"probe_size": 2500, "probe_cue": "CLEAN", "primary": "stage2", "endpoints": ["stem", "stage1", "stage2", "stage3", "stage4", "gap"], "primary_layout": "spatial", "secondary_layout": "gap", "estimator": "biased centered linear Gram CKA on image rows; CPU float64; epsilon1e-12; degenerate flagged", "checkpoints": ["shared first plateau", "each growth event", "full depth", "final tail"]},
-  "analysis": {"paired_contrast": "PROGRESSIVE_P5 minus ONE_SHOT_P5", "behavior_margins": {"S_true": 0.02, "G_wrong": 0.02, "wrong_superclass_attraction": 0.03}, "behavior_consistent_seeds": 4, "representation_excess_margin": 0.02, "representation_consistent_seeds": 4, "clean_accuracy_comparability_margin": 0.02, "policy": "Pre-result resource-allocation screens, not scientific significance. Reproducible behavior OR representation signal can warrant CONTINUE_H2; joint evidence stronger. Clean-quality differences and optimization instability qualify interpretation. No performance gate before main.", "ci": "paired mean t95 df4 descriptive under iid approximately normal differences; five seeds weak uncertainty", "seed_reference": "symmetric mean of within-PROGRESSIVE and within-ONE_SHOT distinct-seed D; pair observations dependent"},
-  "technical": {"identity_atol": 0.00001, "identity_rtol": 0.00001, "profile_seed": 907, "profile_warmup_steps": 3, "profile_measured_steps": 10, "scientific_pre_main_gates": []}
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "methods": [
+    "PROGRESSIVE_P5",
+    "ONE_SHOT_P5",
+    "DEEP_FROM_START_RANDOM",
+    "DEEP_FROM_START_ZERORES",
+    "SHALLOW_CONTINUE"
+  ],
+  "architecture": {
+    "family": "torchvision BasicBlock CIFAR ResNet",
+    "weights": null,
+    "base": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "target": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "channels": [
+      64,
+      128,
+      256,
+      512
+    ],
+    "stem": "3x3 stride1 padding1; BN ReLU; no maxpool",
+    "num_classes": 100,
+    "insert_order": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "insertion": "bn2 weight=0 bias=0; other residual weights standard initialization"
+  },
+  "training": {
+    "batch_size": 128,
+    "optimizer": "SGD",
+    "lr": 0.1,
+    "warmup_start_lr": 0.01,
+    "warmup_epochs": 5,
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "tail_epochs": 80,
+    "tail_min_lr": 1e-05,
+    "drop_last": false,
+    "checkpoint_every_batches": 100,
+    "diagnostics_every_epochs": 5,
+    "threads": 4
+  },
+  "growth": {
+    "patience": 5,
+    "min_delta": 0.0001,
+    "monitor": "clean development cross_entropy",
+    "monitor_start": "initialize best at completed warmup epoch5; count epoch6 onward",
+    "force_after_epochs": 50,
+    "first_cap_origin": 0,
+    "reset": "post-insertion clean dev loss; bad_epochs=0",
+    "tail_origin": "completed epoch of PROGRESSIVE fourth insertion"
+  },
+  "data": {
+    "source": "https://www.cs.toronto.edu/~kriz/cifar-100-python.tar.gz",
+    "archive_md5": "eb9058c3a382ffc7106e4002c42a8d85",
+    "train_per_class": 425,
+    "development_per_class": 50,
+    "probe_per_class": 25,
+    "test_policy": "Do not extract/open test payload before all25 training runs COMPLETE",
+    "normalization": {
+      "mean": [
+        0.5071,
+        0.4867,
+        0.4408
+      ],
+      "std": [
+        0.2675,
+        0.2565,
+        0.2761
+      ]
+    },
+    "augmentation": {
+      "crop_padding": 4,
+      "padding_mode": "constant_zero",
+      "horizontal_flip_p": 0.5
+    }
+  },
+  "cue": {
+    "patch_size": 4,
+    "position": [
+      0,
+      0
+    ],
+    "train_correct_probability": 0.9,
+    "wrong_mapping": "(coarse+1)%20",
+    "palette_rgb_uint8": [
+      [
+        230,
+        25,
+        75
+      ],
+      [
+        60,
+        180,
+        75
+      ],
+      [
+        255,
+        225,
+        25
+      ],
+      [
+        0,
+        130,
+        200
+      ],
+      [
+        245,
+        130,
+        48
+      ],
+      [
+        145,
+        30,
+        180
+      ],
+      [
+        70,
+        240,
+        240
+      ],
+      [
+        240,
+        50,
+        230
+      ],
+      [
+        210,
+        245,
+        60
+      ],
+      [
+        250,
+        190,
+        212
+      ],
+      [
+        0,
+        128,
+        128
+      ],
+      [
+        220,
+        190,
+        255
+      ],
+      [
+        170,
+        110,
+        40
+      ],
+      [
+        255,
+        250,
+        200
+      ],
+      [
+        128,
+        0,
+        0
+      ],
+      [
+        170,
+        255,
+        195
+      ],
+      [
+        128,
+        128,
+        0
+      ],
+      [
+        255,
+        215,
+        180
+      ],
+      [
+        0,
+        0,
+        128
+      ],
+      [
+        128,
+        128,
+        128
+      ]
+    ]
+  },
+  "rng": {
+    "split": 41001,
+    "probe": 41002,
+    "initialization_base": 42000,
+    "insertion_base": 43000,
+    "minibatch_base": 44000,
+    "augmentation_base": 45000,
+    "cue_base": 46000,
+    "evaluation_cue": 47001,
+    "policy": "Independent SeedSequence namespaces by training seed and global epoch; identical epoch plans across methods; reconstruct and hash checkpoint plan; depth cannot change any data randomness"
+  },
+  "representations": {
+    "probe_size": 2500,
+    "probe_cue": "CLEAN",
+    "primary": "stage2",
+    "endpoints": [
+      "stem",
+      "stage1",
+      "stage2",
+      "stage3",
+      "stage4",
+      "gap"
+    ],
+    "primary_layout": "spatial",
+    "secondary_layout": "gap",
+    "estimator": "biased centered linear Gram CKA on image rows; CPU float64; epsilon1e-12; degenerate flagged",
+    "checkpoints": [
+      "shared first plateau",
+      "each growth event",
+      "full depth",
+      "final tail"
+    ]
+  },
+  "analysis": {
+    "paired_contrast": "PROGRESSIVE_P5 minus ONE_SHOT_P5",
+    "behavior_margins": {
+      "S_true": 0.02,
+      "G_wrong": 0.02,
+      "wrong_superclass_attraction": 0.03
+    },
+    "behavior_consistent_seeds": 4,
+    "representation_excess_margin": 0.02,
+    "representation_consistent_seeds": 4,
+    "clean_accuracy_comparability_margin": 0.02,
+    "policy": "Prespecified practical final separation criteria, not significance or equivalence tests. Behavioral or representation separation is reported separately; clean performance differences qualify interpretation.",
+    "ci": "paired mean t95 df4 descriptive under iid approximately normal differences; five seeds weak uncertainty",
+    "seed_reference": "symmetric mean of within-PROGRESSIVE and within-ONE_SHOT distinct-seed D; pair observations dependent"
+  },
+  "technical": {
+    "identity_atol": 1e-05,
+    "identity_rtol": 1e-05,
+    "profile_seed": 907,
+    "profile_warmup_steps": 3,
+    "profile_measured_steps": 10,
+    "scientific_pre_main_gates": []
+  }
 }
