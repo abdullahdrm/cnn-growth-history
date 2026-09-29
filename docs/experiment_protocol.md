@@ -80,7 +80,7 @@ After final results were seen, stored evidence was used for signed/absolute
 temporal contrasts, leave-one-seed-out sensitivity, aligned/wrong decomposition,
 direct temporal paired CKA and same-phase seed contexts, prediction disagreement,
 correctness partitions/error Jaccard, and the expanded pixel-duplicate audit.
-Code and input hashes are in tools/run_analysis.py and results/analysis_revision/v1/.
+Code and input hashes are in tools/run_analysis.py and results/analysis_revision/v2/.
 No new model training or forward inference generated these analyses.
 
 ## Limitations
@@ -98,3 +98,25 @@ train/probe (2), train/test (8), development/test (2), and within test (2).
 Other split relations have zero matches. Some identical images have conflicting
 fine labels. Splits and evaluations were retained unchanged; no semantic
 near-duplicate audit or correction is claimed.
+
+## Final comparison and control context
+
+Final P-O mean differences in CLEAN accuracy, S_true, G_wrong and wrong-superclass
+attraction are +0.00052, +0.000720, +0.000920 and -0.001560. The O-DZ explanatory
+comparison was prespecified; further control contrasts are exploratory.
+DR exceeds both grown arms in clean accuracy in all five seeds, while P-DZ clean
+CE is also positive in all five; the controls do not isolate one mechanism.
+Exploratory mean absolute development contrasts contract in P-O and DR-DZ.
+The latter is a non-growth initialization comparison, not an SGD-noise null.
+
+The two schedules as implemented differ jointly in insertion timing, block age,
+exposure and optimizer/normalization history. Opposing component effects could
+cancel. Growth is at LR 0.1 before an 80-epoch cosine tail toward 1e-5; other
+continuation regimes were not manipulated. Earlier synthetic pilots and CIFAR-10
+architecture-validity diagnostics preceded this locally locked protocol and are
+not members of the final five-seed comparison.
+
+Stage widths are 64/128/256/512, with 4,949,412 base and 11,220,132 target trainable
+parameters. Stage-2 features are 128x16x16, flattened into 32,768 columns per image.
+Tail entry is immediately after the fourth insertion at epoch g; the common tail
+trains epochs g+1 through g+80. P5 refers to patience five on CLEAN development CE.

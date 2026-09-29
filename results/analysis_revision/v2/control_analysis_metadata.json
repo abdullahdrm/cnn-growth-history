@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "inputs_sha256": {
+    "final_metrics.csv": "d0c47017cf30d0a4d7fefc44630d0056ffc304ce52acf8cdf9bf87c11841b999",
+    "development_metrics.csv": "9dee9b76fa6559f6d1b8b83f1fbbd3095495804a854d7353caedf0d11b073f66",
+    "optimization_history.csv": "68672147c0bc0ce89c5737d8bda592d23d8ade05453e1083cb81a39743367271"
+  },
+  "code_sha256": "27604cfd730367128ab1864967cbeb9d87aae8933acb68142ded52e4130ed161",
+  "outputs_sha256": {
+    "temporal_arm_pairs.json": "7c19bed5fd2591a5a78c56f0b1731b4fd41a88407a3132d6fd7b9170e69ed274",
+    "control_contrasts.json": "cb92e8be269dec98fbcce800b451ac7822e08adb2cfd473761ca5c8fca69b697",
+    "temporal_arm_pairs.csv": "c0a42be9d467702419ec9ec67f6a7a2558df6d9ed99a2fbfad4aceb716fd7625",
+    "control_contrasts.csv": "fb2e69534a6e231b27e20268fb28172eeaffa5554f6f41bf272bb15a800f6949",
+    "optimization_windows.json": "34c4a01fceecbda444adc5e412c3ccb675a7108f69bfd44f3a9056f3000b3064"
+  },
+  "temporal_control_contrasts": "Exploratory, based on prespecified two-endpoint measurements",
+  "training_executed": false,
+  "model_forward_pass_executed": false
+}

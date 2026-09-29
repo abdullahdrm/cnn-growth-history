@@ -23,13 +23,15 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--results",type=Path,required=True)
     ap.add_argument("--output",type=Path,required=True)
+    ap.add_argument("--final-metrics",type=Path,required=True)
     args=ap.parse_args();root=args.results;out=args.output;out.mkdir(parents=True,exist_ok=True)
     def read(name):return json.loads((root/name).read_text())
     def rows(name):
         with (root/name).open() as f:return list(csv.DictReader(f))
     temporal=read("temporal_summary.json");pairs=rows("temporal_paired.csv")
     geometry=read("representation_summary.json");functional=read("functional_summary.json")
-    final=rows("final_metrics.csv");hist=rows("optimization_history.csv");exposure=rows("growth_exposure.csv")
+    with args.final_metrics.open() as f:final=list(csv.DictReader(f))
+    hist=rows("optimization_history.csv");exposure=rows("growth_exposure.csv")
     plt.rcParams.update({"font.family":"DejaVu Serif","font.size":8.5,"axes.titlesize":9,
         "axes.labelsize":8.5,"legend.fontsize":7,"xtick.labelsize":7.5,"ytick.labelsize":7.5,
         "pdf.fonttype":42,"ps.fonttype":42,"axes.spines.top":False,"axes.spines.right":False,
@@ -47,7 +49,7 @@ def main():
     fig=plt.figure(figsize=(7,3.2));gs=fig.add_gridspec(1,2,width_ratios=[1.12,1],wspace=.3)
     ax=fig.add_subplot(gs[0]);ax.set(xlim=(0,10),ylim=(0,10));ax.axis("off")
     boxes=[(2,8.2,6,1.3,"Same trained shallow\ncheckpoint [1,1,1,1]", "#eaf0f3"),
-           (.1,4.8,4.5,2,"Progressive\nOne identity block\nper P5 event","#e1f1ef"),
+           (.1,4.8,4.5,2,"Progressive\nOne identity block\nper patience-five event","#e1f1ef"),
            (5.4,4.8,4.5,2,"One-shot\nAll four identity\nblocks at first event","#fae8df"),
            (1,1,8,2,"Same target [2,2,2,2]\n80 common full-depth epochs\nUnequal earlier block exposure","#eaf0f3")]
     for x,y,w,h,s,c in boxes:
@@ -67,15 +69,15 @@ def main():
     ax.set(yticks=range(5),yticklabels=[str(s) for s in SEEDS],ylabel="Training seed",xlabel="Completed global epoch",xlim=(0,150),ylim=(-.6,4.6),title="Progressive insertion epochs")
     ax.text(.98,.99,"Shading: common tail",ha="right",va="top",transform=ax.transAxes,fontsize=7)
     save(fig,"fig1_design")
-    # 2: final paired cue differences, original margins as subtle context only.
+    # 2: final paired cue differences on their observed scales.
     fig,axes=plt.subplots(1,3,figsize=(7,2.4))
     for ax,metric,label,margin in zip(axes,METRICS,LABELS,[.02,.02,.03]):
         vals=[float(next(r[metric]for r in final if int(r['seed'])==s and r['arm']==P))-float(next(r[metric]for r in final if int(r['seed'])==s and r['arm']==O))for s in SEEDS]
         refzero(ax)
-        for m in [-margin,margin]:ax.axhline(m,color=".75",lw=.8,ls=":")
         ax.scatter(range(5),np.array(vals)*1,c=COLORS,s=25)
         ax.plot([-0.2,4.2],[np.mean(vals)]*2,color="black",lw=.8)
-        ax.set(xticks=range(5),xticklabels=SEEDS,xlabel="Training seed",title=label,ylim=(-margin*1.12,margin*1.12))
+        limit=max(abs(x) for x in vals)*1.3
+        ax.set(xticks=range(5),xticklabels=SEEDS,xlabel="Training seed",title=label,ylim=(-limit,limit))
     axes[0].set_ylabel("Final test: progressive minus one-shot")
     fig.tight_layout();save(fig,"fig2_final_cue")
     # 3: absolute change and the signed ALIGNED/WRONG gap decomposition.

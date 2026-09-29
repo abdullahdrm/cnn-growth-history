@@ -1,95 +1,90 @@
-# Persistence of growth-schedule differences in residual networks
+# Progressive and one-shot residual growth on CIFAR-100
 
-When residual networks reach the same final architecture through different growth
-schedules, how persistent are their behavioral and representational differences?
+Do two growth schedules from the same trained shallow checkpoint produce different
+final cue response and representation geometry? This study pairs progressive
+block insertion with one-shot insertion across five seeds, growing a residual
+network from [1,1,1,1] to [2,2,2,2]. Three contextual arms give 25 completed runs.
+A controlled superclass-color patch supports CLEAN, ALIGNED, INDEPENDENT and
+WRONG evaluations after a common 80-epoch full-depth training tail.
 
-This paired CIFAR-100 experiment compares progressive block insertion and one-shot
-insertion from the exact same trained shallow checkpoint. Five seeds grow a
-[1,1,1,1] residual network to [2,2,2,2], followed by an 80-epoch common full-depth
-tail. A controlled superclass-color cue permits CLEAN, ALIGNED, INDEPENDENT and
-WRONG evaluations. Three contextual arms bring the total to 25 completed runs.
-
-Final clean accuracy is 71.494% versus 71.442%. The prespecified final behavioral
-and stage-2 spatial CKA separation criteria are unmet. Larger early development
-cue differences attenuate descriptively during the observed tail interval.
-The smaller early aligned-to-wrong gap mainly reflects lower aligned accuracy,
-rather than improved wrong-cue accuracy. Final paired predictions still disagree
-on 23.126% of clean test images, below within-arm across-seed reference means.
-These results do not establish equivalence or a causal removal of history.
+Final clean accuracy is 71.494% versus 71.442%. Mean differences in the three
+principal cue measures are small and the prespecified final separation criteria
+are not met. Early cue contrasts become descriptively smaller, but a similar
+pattern occurs in a non-growth initialization comparison. Final paired predictions
+disagree on 23.126% of clean images. These observations concern the implemented
+schedules under the tested optimization regime; they do not establish equivalence.
 
 ![Paired schedules](figures/fig1_design.png)
 
 ## Structure
 
-- src/: model, data, schedules, checkpointing, evaluation and numerical analysis
-- tests/: scientific correctness and synthetic continuation checks
-- tools/: isolated reproduction launcher, stored-array analysis and figure tools
-- config/: numerical settings, fixed splits and cue plans
-- results/: compact final and exploratory outputs, including raw-input hashes
-- figures/: vector PDFs and PNG previews
-- docs/: [protocol](docs/experiment_protocol.md) and [reproduction details](docs/reproducibility.md)
+- src/: scientific model, data, training, checkpoint and analysis code
+- tests/: metric, schedule and continuation correctness checks
+- tools/: reproduction, recorded-data analysis and figure commands
+- config/: numerical settings, fixed split indices and cue plans
+- results/: original final measurements and derived analysis_revision/v2 outputs
+- figures/: vector PDF figures and PNG previews
+- docs/: experiment_protocol.md and reproducibility.md
 
-Large datasets, checkpoints, prediction archives and Gram caches are excluded.
+Datasets, checkpoints, raw probabilities and Gram caches are excluded.
 No software license has yet been selected.
 
 ## Setup
 
-The known working environment is Python 3.12.13, torch 2.14.0, torchvision 0.29.0,
+Known working versions: Python 3.12.13, torch 2.14.0, torchvision 0.29.0,
 NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.1 and Pillow 12.3.0.
 
     python3.12 -m venv .venv
     source .venv/bin/activate
     python -m pip install -r requirements.txt
+
+Metric and recorded-data analysis checks, without model execution:
+
+    PYTHONPATH=src:tools python -m unittest discover -s tests -p 'test_revision_analysis.py' -v
+    PYTHONPATH=src:tools python -m unittest discover -s tests -p 'test_analysis.py' -v
+
+For an independent reproduction, the synthetic smoke command verifies identity
+insertion and CKA without training. The full correctness suite also takes
+synthetic optimizer steps to check continuation; these are separate from the
+recorded-data commands above.
+
     python tools/smoke.py
     PYTHONPATH=src python -m unittest discover -s tests -v
 
-The smoke command uses synthetic images, verifies four identity insertions and
-CKA, and performs no training. Some correctness tests take synthetic optimizer
-steps to verify checkpoint continuation. The original experiment used MPS
-float32; cross-hardware bitwise equality is not guaranteed. The launcher uses
-POSIX locking and supports Unix-like systems.
+## Reproduce results and figures
 
-## Reproduce numerical summaries and figures
-
-These commands use compact recorded results, without models or data downloads:
+These commands use recorded measurements and execute no models:
 
     python tools/summarize_results.py --results results --output runs/summary.json
-    python tools/generate_figures.py --results results/analysis_revision/v1 --output runs/figures
-
-To recompute the exploratory analyses from a complete original artifact directory:
-
-    python tools/run_analysis.py --project-root /path/to/complete-experiment --output runs/analysis_revision
-
-That directory must contain original predictions, Grams, histories, split indices
-and original CIFAR files; these large inputs are not included here. The command
-records input hashes and performs neither training nor model forward inference.
+    python tools/analyze_controls.py --results results/analysis_revision/v2 --final-metrics results/final_metrics.csv --output runs/controls
+    python tools/generate_figures.py --results results/analysis_revision/v2 --final-metrics results/final_metrics.csv --output runs/figures
 
 ## Independent experiment reproduction
 
-The following commands start a new reproduction in a separate directory. They
-do not resume or overwrite the compact released results.
+The following commands create a separate reproduction; they are not required
+for regenerating the recorded figures or tables.
 
     python tools/download_data.py --work-dir runs/reproduction
     python tools/run_experiment.py --work-dir runs/reproduction --prepare --device mps
     python tools/run_experiment.py --work-dir runs/reproduction --run-all --device mps
 
-The download verifies the official checksum and initially extracts train/meta
-only. Preparation performs synthetic correctness checks and a short hardware
-profile; the full run is expensive. Repeat the same --run-all command to resume
-using unchanged source/configuration/backend. Check progress without training:
+Preparation includes synthetic checks and a hardware profile. The full experiment
+trains models. Repeat the unchanged --run-all command to resume. Check status or
+finalize completed runs with:
 
     python tools/run_experiment.py --work-dir runs/reproduction --status
-
-For final evaluation and numerical analysis after every run has completed:
-
     python tools/run_experiment.py --work-dir runs/reproduction --finalize --device mps
+
+The original backend was MPS float32; cross-device bitwise agreement is not
+guaranteed. The launcher uses POSIX locking. See docs/reproducibility.md for
+artifact requirements and checkpoint-resume behavior.
 
 ## Limitations
 
-This is one dataset, split, architecture family and artificial cue, with five
-paired seeds. Exposure, block ages and optimizer histories differ. Development
-data determine growth timing and are reused for the persistence diagnostic.
-Only two cue endpoints are available; across-seed pair references are dependent.
-Exact-pixel duplicates cross several data splits, including train/test.
-The [protocol](docs/experiment_protocol.md) distinguishes prespecified evidence
-from exploratory contrasts and details these limits.
+The experiment uses high-LR growth followed by an 80-epoch cosine tail, one
+dataset/split, one residual architecture family, five paired seeds and one
+artificial cue. The schedules bundle insertion timing, block ages, full-depth
+exposure and optimizer/normalization history. Development data also select growth
+times; only two cue endpoints are stored. Different-seed pair references share
+models and are descriptive. Exact pixel duplicates cross some data splits.
+The protocol separates prespecified evidence from exploratory analyses.

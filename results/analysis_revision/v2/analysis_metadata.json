@@ -1,6 +1,6 @@
 {
-  "version": "v1",
-  "date": "2026-09-28",
+  "version": 2,
+  "date": "2026-09-29",
   "seeds": [
     11,
     22,
@@ -13,5 +13,10 @@
   "exploratory": "all new contrasts, absolute temporal changes, decomposition, temporal CKA references, functional overlap and duplicate audit",
   "inference": "descriptive; n=5 training seeds; fixed split; unadjusted t95 only for seed-level observations; pair references dependent",
   "time_alignment": "tail entry and completion are phase-aligned; global epochs vary across seeds",
-  "missing_measurements": "no saved model snapshots strictly inside the common tail; no intermediate cue trajectory inferred"
+  "missing_measurements": "no saved model snapshots strictly inside the common tail; no intermediate cue trajectory inferred",
+  "additional_exploratory": [
+    "All arm-pair absolute temporal comparisons including DR-DZ",
+    "Descriptive final control contrasts beyond the prespecified O-DZ comparison",
+    "Serial learning-window summaries"
+  ]
 }

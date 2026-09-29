@@ -15,7 +15,7 @@ def main():
     for k,margin in [('S_true',.02),('G_wrong',.02),('wrong_superclass_attraction',.03)]:
         d=final[k]['paired'];consistent=sum(np.sign(v)==np.sign(d['mean']) for v in d['values'])
         screens[k]=bool(abs(d['mean'])>=margin and consistent>=4)
-    with (a.results/'analysis_revision/v1/representation_pairs.csv').open() as f:reps=list(csv.DictReader(f))
+    with (a.results/'analysis_revision/v2/representation_pairs.csv').open() as f:reps=list(csv.DictReader(f))
     # Endpoint labels are preserved by the analysis pipeline.
     end=[r for r in reps if r['time']=='final_tail']
     assert len(end)==45, 'Expected final paired and seed-context geometry'
